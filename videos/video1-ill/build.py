@@ -25,6 +25,14 @@ for i, d in enumerate(DUR):
     t += d
 END = round(t + 3.0, 2)
 
+WORDS = json.load(open(os.path.join(HERE, "words.json"))) if os.path.exists(os.path.join(HERE, "words.json")) else None
+
+def WT(i, k, frac=0.0):
+    """absolute start time of the k-th spoken word of line i (falls back to a fraction of the line)"""
+    if WORDS and k < len(WORDS[i]):
+        return round(start[i] + WORDS[i][k][1], 3)
+    return T(i, frac)
+
 def T(i, frac=0.0, off=0.0):
     """absolute time at a fraction of voice line i"""
     return round(start[i] + frac * DUR[i] + off, 3)
@@ -51,21 +59,21 @@ SHOTS = [
     (T(4, 0),         "s09_baba_room",    1.15, 512, 990),
     (T(4, .55),       "s03_baba_face",    1.0,  512, 700),
     (T(5, 0),         "s03_baba_face",    1.6,  512, 500),
-    (T(5, .45),       "s10_hair",         1.0,  512, 768),
-    (T(5, .78),       "s11_photo",        1.0,  512, 733),
+    (WT(5, 6, .45),   "s10_hair",         1.0,  512, 768),
+    (WT(5, 9, .78),   "s11_photo",        1.0,  512, 733),
     (T(6, 0),         "s12_bedroom_night", 1.0, 512, 900),
-    (T(6, .42),       "s13_clock",        1.0,  512, 733),
+    (WT(6, 6, .42) - .1, "s13_clock",        1.0,  512, 733),
     (T(6, .75),       "s13_clock",        1.6,  512, 733),
     (T(7, 0),         "s14_window",       1.0,  546, 700),
     (T(8, 0),         "s01_sana_fear",    1.5,  512, 665),
     (T(8, .5),        "s14_window",       1.7,  546, 614),
     (T(9, 0),         "s15_pillow",       1.0,  512, 800),
     (T(9, .33),       "s04_ammi_face",    1.0,  512, 700),
-    (T(9, .55),       "s15_pillow",       1.8,  563, 1313),
+    (WT(9, 7, .55),   "s15_pillow",       1.8,  563, 1313),
     (T(10, 0),        "s16_fire",         1.0,  512, 768),
     (T(10, .55),      "s16_fire",         1.6,  512, 785),
     (T(11, 0),        "s17_faraz_house",  1.0,  512, 768),
-    (T(11, .68),      "s17_faraz_house",  1.8,  409, 512),
+    (WT(11, 6, .68),  "s17_faraz_house",  1.8,  409, 512),
     (T(12, 0),        "s18_faraz_floor",  1.0,  512, 700),
     (T(12, .35),      "s18_faraz_floor",  1.8,  477, 341),
     (T(12, .7),       "s19_wrist",        1.0,  512, 700),
@@ -74,7 +82,7 @@ SHOTS = [
     (T(14, 0),        "s13_clock",        1.25, 512, 733),
     (T(14, .3),       "s12_bedroom_night", 1.6, 324, 818),
     (T(14, .55),      "s01_sana_fear",    1.0,  512, 700),
-    (T(14, .78),      "s20_figure",       1.0,  512, 768),
+    (WT(14, 14, .78), "s20_figure",       1.0,  512, 768),
     (T(15, 0),        "s20_figure",       2.0,  256, 222),
     (T(15, .42),      "s05_taweez",       1.3,  512, 768),
 ]
@@ -82,12 +90,12 @@ ENDCARD = T(15, .62)           # dark end card with the question + Part 2
 
 # (time, colour, peak) - quick light flashes on the scares (like lightning)
 FLASHES = [(T(0, .78), "#fff", .6), (T(4, .55), "#ff6a1a", .35), (T(7, 0), "#fff", .7), (T(8, .5), "#fff", .45),
-           (T(11, .68), RED, .6), (T(12, .7), "#fff", .4), (T(14, .78), "#fff", .7), (T(15, 0), RED, .5)]
+           (WT(11, 6, .68), RED, .6), (T(12, .7), "#fff", .4), (WT(14, 14, .78), "#fff", .7), (T(15, 0), RED, .5)]
 # (time, word, size) - big red words that punch in over the picture
-POPS = [(T(0, .86), "JAAN", 170), (T(2, .22), "MANA", 170), (T(5, .5), "BAAL", 170), (T(5, .82), "TASVEER", 150),
-        (T(7, .05), "SANAAA...", 130), (T(9, .6), "KAALA TAWEEZ", 104), (T(10, .5), "AAG", 190),
-        (T(11, .72), "CHEEKH!", 160), (T(14, .9), "ANDAR", 170)]
-COUNT = [(T(6, .5), "1"), (T(6, .6), "2"), (T(6, .7), "3")]
+POPS = [(WT(0, 11, .86), "JAAN", 170), (WT(2, 3, .22), "MANA", 170), (WT(5, 7, .5), "BAAL", 170), (WT(5, 10, .82), "TASVEER", 150),
+        (T(7, .05), "SANAAA...", 130), (WT(9, 9, .6), "KAALA TAWEEZ", 104), (WT(10, 3, .5), "AAG", 190),
+        (WT(11, 6, .72), "CHEEKH!", 160), (WT(14, 17, .9), "ANDAR", 170)]
+COUNT = [(WT(6, 3, .5), "1"), (WT(6, 4, .6), "2"), (WT(6, 6, .7), "3")]
 # (time, text) - small time stamp, top-left
 STAMPS = [(T(1, 0), "RAAT 10:40 PM"), (T(2, 0), "AGLE DIN"), (T(4, 0), "SHEHAR SE BAHAR"), (T(6, 0), "TEEN DIN BAAD"), (T(7, 0), "RAAT 3:13 AM"),
           (T(9, 0), "SUBAH 7:05 AM"), (T(11, 0), "USI WAQT"), (T(14, 0), "RAAT 3:13 AM")]
@@ -182,23 +190,39 @@ def weight(g):
     s = " ".join(g)
     return len(s) + 6 * s.count("...")
 
+# Roman caption words that the Urdu voice says as more than one word
+MULTI = {"maine": 2, "3:13": 5, "uski": 2}
+def chunk_times(i, gs):
+    """start time of each caption chunk of line i, from the voice's own word timings"""
+    ws = WORDS[i] if WORDS else []
+    counts = [[MULTI.get(re.sub(r"[^\w:]", "", w.replace("*", "")).lower(), 1) for w in g] for g in gs]
+    if ws and sum(map(sum, counts)) == len(ws):
+        out, k = [], 0
+        for c in counts:
+            out.append(start[i] + ws[k][1]); k += sum(c)
+        return out
+    if WORDS:
+        print("caption fallback (word count mismatch) on line", i, sum(map(sum, counts)), len(ws))
+    tot = sum(weight(g) for g in gs); out, t0 = [], start[i]
+    for g in gs:
+        out.append(t0); t0 += DUR[i] * weight(g) / tot
+    return out
+
 def caption_comp():
     items, js, k = [], "", 0
     for i, (_, roman) in enumerate(LINES):
         gs = chunks(roman)
-        tot = sum(weight(g) for g in gs)
-        t0 = start[i]
-        for g in gs:
-            gd = DUR[i] * weight(g) / tot
+        ts = chunk_times(i, gs) + [start[i] + DUR[i]]
+        for n, g in enumerate(gs):
             html = re.sub(r"\*([^*]+)\*", lambda m: f'<span class="hl">{m.group(1)}</span>', " ".join(g)).replace("*", "")
-            s, e = round(t0, 3), round(t0 + gd, 3)
+            s = round(max(start[i], ts[n] - .04), 3)
+            e = ts[n + 1] if n + 1 < len(gs) else (start[i + 1] - .02 if i + 1 < len(start) else ts[n + 1] + .3)
+            e = round(min(e, ENDCARD), 3)
             if s >= ENDCARD:
                 break
-            e = min(e, ENDCARD)
             items.append(f'<div id="cap{k}" class="cap" style="opacity:0">{html}</div>')
             js += (f'tl.fromTo("#cap{k}",{{opacity:0,y:10}},{{opacity:1,y:0,duration:.08,ease:"power2.out"}},{s});\n'
-                   f'tl.set("#cap{k}",{{opacity:0}},{max(s + .15, e - .02):.3f});\n')
-            t0 += gd
+                   f'tl.set("#cap{k}",{{opacity:0}},{max(s + .15, e - .05):.3f});\n')
             k += 1
     html = f"""<template>
 <style>{FONTFACE}
