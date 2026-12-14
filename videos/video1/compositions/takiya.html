@@ -1,0 +1,56 @@
+<template>
+<style>
+@font-face{font-family:'Cinzel Decorative';font-weight:900;src:url('assets/fonts/cinzel-900.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:800;src:url('assets/fonts/poppins-800.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('assets/fonts/poppins-600.woff2') format('woff2')}
+
+#root{position:absolute;inset:0;overflow:hidden;background:#07040a}
+</style>
+<div id="root" data-composition-id="takiya" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div id="takiya-stage" class="clip" data-start="0" data-duration="11.965" style="position:absolute;inset:0">
+<svg id="takiya-bg" viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;left:0;top:0;"><defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="smoke" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2226"/><stop offset="1" stop-color="#120a0c"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d58b"/><stop offset=".55" stop-color="#d9a84e"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+<radialGradient id="bgr" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#4a0d18"/><stop offset=".55" stop-color="#1c060b"/><stop offset="1" stop-color="#070304"/></radialGradient>
+</defs><rect width="1080" height="1920" fill="#2a2430"/><rect x="0" y="0" width="1080" height="900" fill="#3b3346"/><rect x="560" y="200" width="380" height="460" fill="#9fb6c9" opacity=".55"/><rect x="40" y="1180" width="1000" height="480" rx="30" fill="#5b3a4e"/><rect x="40" y="1180" width="1000" height="120" rx="30" fill="#e9e0d4"/></svg><div id="takiya-cam" style="position:absolute;inset:0"><svg id="takiya-tz" viewBox="0 0 400 420" width="420" height="441" overflow="visible" style="position:absolute;left:330px;top:1020px;overflow:visible;opacity:0"><defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="smoke" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2226"/><stop offset="1" stop-color="#120a0c"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d58b"/><stop offset=".55" stop-color="#d9a84e"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+<radialGradient id="bgr" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#4a0d18"/><stop offset=".55" stop-color="#1c060b"/><stop offset="1" stop-color="#070304"/></radialGradient>
+</defs><g transform="translate(0,0) scale(1)">
+ <ellipse cx="200" cy="240" rx="150" ry="170" fill="#ff2e3f" opacity=".35" filter="url(#softglow)"/>
+ <path d="M120,0 Q150,90 200,118 M280,0 Q250,90 200,118" stroke="#1d0205" stroke-width="16" fill="none" stroke-linecap="round"/>
+ <path d="M120,0 Q150,90 200,118 M280,0 Q250,90 200,118" stroke="#c4121f" stroke-width="10" fill="none" stroke-linecap="round"/>
+ <path d="M120,0 Q150,90 200,118" stroke="#ff6b6b" stroke-width="2" stroke-dasharray="6 10" fill="none"/>
+ <g transform="rotate(8 200 240)">
+  <circle cx="200" cy="124" r="16" fill="#c4121f" stroke="#1d0205" stroke-width="4"/>
+  <rect x="108" y="130" width="184" height="236" rx="28" fill="url(#leather)" stroke="#000" stroke-width="5"/>
+  <rect x="124" y="146" width="152" height="204" rx="18" fill="none" stroke="url(#gold)" stroke-width="5" stroke-dasharray="12 8"/>
+  <g transform="translate(200,250)">
+   <circle r="66" fill="none" stroke="#ff2e3f" stroke-width="3" opacity=".55"/>
+   <circle cx="0" cy="-78" r="6" fill="#ff2e3f"/><circle cx="0" cy="82" r="6" fill="#ff2e3f"/><circle cx="-82" cy="4" r="6" fill="#ff2e3f"/><circle cx="82" cy="4" r="6" fill="#ff2e3f"/>
+   <path d="M0,44 C-76,0 -60,-60 0,-30 C60,-60 76,0 0,44Z" fill="#5e0610" stroke="#ff2e3f" stroke-width="7" filter="url(#glow)"/>
+   <path d="M-4,-26 L8,-8 L-6,6 L6,22 L0,40" fill="none" stroke="#0b0304" stroke-width="7" stroke-linejoin="round"/>
+   <path d="M-4,-26 L8,-8 L-6,6 L6,22 L0,40" fill="none" stroke="#ff2e3f" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+ </g>
+</g></svg><div id="takiya-pillow" style="position:absolute;left:250px;top:1090px;width:580px;height:250px;background:#f4ede2;border-radius:90px;box-shadow:inset 0 -30px 40px rgba(0,0,0,.12),0 20px 40px rgba(0,0,0,.4)"></div><img id="takiya-ammi" src="assets/chars/saas_darr.png" alt="" style="position:absolute;left:520px;top:300px;width:520px;height:971px;"></div><div id="takiya-vig" data-layout-ignore style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)"></div>
+</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#takiya-ammi",{opacity:0,x:120},{opacity:1,x:0,duration:1.0,ease:"expo.out"},0.1);
+tl.fromTo("#takiya-pillow",{y:0,rotation:0},{y:-520,x:260,rotation:24,duration:.7,ease:"power3.inOut"},4.017);
+tl.fromTo("#takiya-tz",{opacity:0},{opacity:1,duration:.3},4.22);
+tl.fromTo("#takiya-cam",{scale:1},{scale:1.35,duration:1.4,ease:"power2.inOut",transformOrigin:"50% 62%"},4.32);
+
+window.__timelines["takiya"] = tl;
+</script>
+</template>

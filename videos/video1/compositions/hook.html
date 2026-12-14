@@ -1,0 +1,56 @@
+<template>
+<style>
+@font-face{font-family:'Cinzel Decorative';font-weight:900;src:url('assets/fonts/cinzel-900.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:800;src:url('assets/fonts/poppins-800.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('assets/fonts/poppins-600.woff2') format('woff2')}
+
+#root{position:absolute;inset:0;overflow:hidden;background:#07040a}
+</style>
+<div id="root" data-composition-id="hook" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div id="hook-stage" class="clip" data-start="0" data-duration="8.335" style="position:absolute;inset:0">
+<svg id="hook-bg" viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;left:0;top:0;"><defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="smoke" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2226"/><stop offset="1" stop-color="#120a0c"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d58b"/><stop offset=".55" stop-color="#d9a84e"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+<radialGradient id="bgr" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#4a0d18"/><stop offset=".55" stop-color="#1c060b"/><stop offset="1" stop-color="#070304"/></radialGradient>
+</defs><rect width="1080" height="1920" fill="#0b0306"/><ellipse cx="540" cy="860" rx="520" ry="620" fill="#4a0712" opacity=".55" filter="url(#softglow)"/></svg><div id="hook-cam" style="position:absolute;inset:0"><svg id="hook-tz" viewBox="0 0 400 420" width="700" height="735" overflow="visible" style="position:absolute;left:190px;top:470px;overflow:visible;"><defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="smoke" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2226"/><stop offset="1" stop-color="#120a0c"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d58b"/><stop offset=".55" stop-color="#d9a84e"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+<radialGradient id="bgr" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#4a0d18"/><stop offset=".55" stop-color="#1c060b"/><stop offset="1" stop-color="#070304"/></radialGradient>
+</defs><g transform="translate(0,0) scale(1)">
+ <ellipse cx="200" cy="240" rx="150" ry="170" fill="#ff2e3f" opacity=".35" filter="url(#softglow)"/>
+ <path d="M120,0 Q150,90 200,118 M280,0 Q250,90 200,118" stroke="#1d0205" stroke-width="16" fill="none" stroke-linecap="round"/>
+ <path d="M120,0 Q150,90 200,118 M280,0 Q250,90 200,118" stroke="#c4121f" stroke-width="10" fill="none" stroke-linecap="round"/>
+ <path d="M120,0 Q150,90 200,118" stroke="#ff6b6b" stroke-width="2" stroke-dasharray="6 10" fill="none"/>
+ <g transform="rotate(-6 200 240)">
+  <circle cx="200" cy="124" r="16" fill="#c4121f" stroke="#1d0205" stroke-width="4"/>
+  <rect x="108" y="130" width="184" height="236" rx="28" fill="url(#leather)" stroke="#000" stroke-width="5"/>
+  <rect x="124" y="146" width="152" height="204" rx="18" fill="none" stroke="url(#gold)" stroke-width="5" stroke-dasharray="12 8"/>
+  <g transform="translate(200,250)">
+   <circle r="66" fill="none" stroke="#ff2e3f" stroke-width="3" opacity=".55"/>
+   <circle cx="0" cy="-78" r="6" fill="#ff2e3f"/><circle cx="0" cy="82" r="6" fill="#ff2e3f"/><circle cx="-82" cy="4" r="6" fill="#ff2e3f"/><circle cx="82" cy="4" r="6" fill="#ff2e3f"/>
+   <path d="M0,44 C-76,0 -60,-60 0,-30 C60,-60 76,0 0,44Z" fill="#5e0610" stroke="#ff2e3f" stroke-width="7" filter="url(#glow)"/>
+   <path d="M-4,-26 L8,-8 L-6,6 L6,22 L0,40" fill="none" stroke="#0b0304" stroke-width="7" stroke-linejoin="round"/>
+   <path d="M-4,-26 L8,-8 L-6,6 L6,22 L0,40" fill="none" stroke="#ff2e3f" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+ </g>
+</g></svg><img id="hook-ladki" src="assets/chars/biwi_darr.png" alt="" style="position:absolute;left:40px;top:1020px;width:420px;height:784px;opacity:.0"></div><div id="hook-kicker" style="position:absolute;left:0;right:0;top:360px;text-align:center;font:800 46px Poppins;letter-spacing:.16em;color:#d9a84e">RAAT 3:13 KA SACH</div><div id="hook-vig" data-layout-ignore style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)"></div>
+</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#hook-cam",{scale:1.0},{scale:1.12,duration:8.34,ease:"power1.inOut",transformOrigin:"50% 40%"},0);
+tl.fromTo("#hook-tz",{rotation:-4},{rotation:4,duration:1.6,ease:"sine.inOut",yoyo:true,repeat:4,transformOrigin:"50% 0%"},0);
+tl.fromTo("#hook-ladki",{opacity:0,x:-60},{opacity:.9,x:0,duration:1.2,ease:"power3.out"},2.4);
+tl.fromTo("#hook-kicker",{opacity:1},{opacity:0,duration:.4,ease:"power2.in"},7.74);
+
+window.__timelines["hook"] = tl;
+</script>
+</template>

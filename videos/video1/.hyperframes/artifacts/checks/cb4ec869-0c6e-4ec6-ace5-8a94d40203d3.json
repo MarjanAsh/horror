@@ -1,0 +1,761 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "audio_src_not_found",
+        "severity": "error",
+        "message": "<audio> element references file(s) not found in the project: assets/audio/mix.wav. The rendered video will be silent.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/video1/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add the file \"assets/audio/mix.wav\" to the project directory, or update the src attribute to point to an existing file."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#andar-saaya\" runs from 3.9s to 6.1s, past its enclosing clip's window (0s to 4.8s), so it is still animating when the beat ends.",
+        "selector": "#andar-saaya",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/video1/compositions/andar.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 4.8s, or extend the enclosing clip's data-duration to cover 6.1s."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#cheekh-wrist\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#cheekh-wrist",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/video1/compositions/cheekh.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 7.15s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#gali-faraz2\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#gali-faraz2",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/video1/compositions/gali.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 15.022s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      }
+    ],
+    "filesScanned": 12
+  },
+  "runtime": {
+    "ok": false,
+    "errorCount": 3,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/audio/mix.wav",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "118.86",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:43829/assets/audio/mix.wav"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/audio/mix.wav",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "118.86",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:43829/assets/audio/mix.wav"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/audio/mix.wav",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "118.86",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:43829/assets/audio/mix.wav"
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "1 media element(s) failed to load (mix), so their slot vs. source fit was not checked. A longer --timeout will not help: check that the source exists and plays in Chrome.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "118.86",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 2,
+    "warningCount": 5,
+    "infoCount": 6,
+    "findings": [
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 6.603,
+        "selector": "#hook-kicker",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 256.31,
+          "top": 252,
+          "right": 823.69,
+          "bottom": 316,
+          "width": 567.38,
+          "height": 64
+        },
+        "containerSelector": "#hook-vig",
+        "text": "RAAT 3:13 KA SACH",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 9.001
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 256.31,
+          "y": 252,
+          "width": 567.38,
+          "height": 64
+        },
+        "firstSeen": 6.603,
+        "lastSeen": 6.603,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.603
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 59.43,
+        "selector": "#clock-digits2",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 570.53,
+          "top": 959.93,
+          "right": 909.99,
+          "bottom": 1209.92,
+          "width": 339.46,
+          "height": 249.99
+        },
+        "containerSelector": "#clock-vig",
+        "text": "3:13",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 54.746,
+          "end": 66.387
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/clock.html",
+        "bbox": {
+          "x": 570.53,
+          "y": 959.93,
+          "width": 339.46,
+          "height": 249.99
+        },
+        "firstSeen": 59.43,
+        "lastSeen": 59.43,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          59.43
+        ]
+      },
+      {
+        "selector": "#hook-kicker",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 256.31,
+          "y": 252,
+          "width": 567.38,
+          "height": 64
+        },
+        "time": 6.603,
+        "rect": {
+          "left": 256.31,
+          "top": 252,
+          "right": 823.69,
+          "bottom": 316,
+          "width": 567.38,
+          "height": 64
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "RAAT 3:13 KA SACH",
+        "message": "<div> \"RAAT 3:13 KA SACH\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.603,
+        "lastSeen": 6.603,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.603
+        ]
+      },
+      {
+        "selector": "#captions",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-track-index": "2",
+          "data-track-kind": "captions",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-hf-authored-duration": "118.86"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 330.19,
+          "y": 1148,
+          "width": 419.61,
+          "height": 107
+        },
+        "time": 6.603,
+        "rect": {
+          "left": 330.19,
+          "top": 1148,
+          "right": 749.8,
+          "bottom": 1255,
+          "width": 419.61,
+          "height": 107
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "kisi ki jaan",
+        "message": "<div> \"kisi ki jaan\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.603,
+        "lastSeen": 112.257,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          6.603,
+          19.81,
+          33.017,
+          46.223,
+          59.43,
+          72.637,
+          85.843,
+          99.05,
+          112.257
+        ]
+      },
+      {
+        "selector": "#clock-digits2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/clock.html",
+        "bbox": {
+          "x": 570.53,
+          "y": 959.93,
+          "width": 339.46,
+          "height": 249.99
+        },
+        "time": 59.43,
+        "rect": {
+          "left": 570.53,
+          "top": 959.93,
+          "right": 909.99,
+          "bottom": 1209.92,
+          "width": 339.46,
+          "height": 249.99
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3:13",
+        "message": "<div> \"3:13\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 59.43,
+        "lastSeen": 59.43,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          59.43
+        ]
+      },
+      {
+        "selector": "#cta-q",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 109.73,
+          "y": 651,
+          "width": 860.52,
+          "height": 113
+        },
+        "time": 118.827,
+        "rect": {
+          "left": 109.73,
+          "top": 651,
+          "right": 970.25,
+          "bottom": 764,
+          "width": 860.52,
+          "height": 113
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "AWAAZ THI? KIS KI",
+        "message": "<div> \"AWAAZ THI? KIS KI\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 118.827,
+        "lastSeen": 118.827,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          118.827
+        ]
+      },
+      {
+        "selector": "#cta-btn",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 272.48,
+          "y": 958,
+          "width": 535.04,
+          "height": 73
+        },
+        "time": 118.827,
+        "rect": {
+          "left": 272.48,
+          "top": 958,
+          "right": 807.52,
+          "bottom": 1031,
+          "width": 535.04,
+          "height": 73
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "COMMENT • PART 2",
+        "message": "<div> \"COMMENT • PART 2\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 118.827,
+        "lastSeen": 118.827,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          118.827
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "info",
+        "time": 85.843,
+        "selector": "#cap37",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 287.83,
+          "top": 1148,
+          "right": 792.17,
+          "bottom": 1255,
+          "width": 504.34,
+          "height": 107
+        },
+        "containerSelector": "#takiya-tz > g:nth-of-type(1) > g:nth-of-type(1) > rect:nth-of-type(2)",
+        "text": "bandha hua.",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 415.09,
+          "top": 1157.17,
+          "right": 661.5,
+          "bottom": 1466.29,
+          "width": 246.4,
+          "height": 309.12
+        },
+        "lifetime": {
+          "start": 0,
+          "end": 118.86
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 287.83,
+          "y": 1148,
+          "width": 504.34,
+          "height": 107
+        },
+        "firstSeen": 85.843,
+        "lastSeen": 85.843,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          85.843
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 118.827,
+        "selector": "#cta-q",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 109.73,
+          "top": 651,
+          "right": 970.25,
+          "bottom": 764,
+          "width": 860.52,
+          "height": 113
+        },
+        "containerSelector": "#cta-vig",
+        "text": "AWAAZ THI?",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 111.36,
+          "end": 118.86
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 109.73,
+          "y": 651,
+          "width": 860.52,
+          "height": 113
+        },
+        "firstSeen": 118.827,
+        "lastSeen": 118.827,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          118.827
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 118.827,
+        "selector": "#cta-q > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 428.86,
+          "top": 651,
+          "right": 727.98,
+          "bottom": 764,
+          "width": 299.12,
+          "height": 113
+        },
+        "containerSelector": "#cta-vig",
+        "text": "KIS KI",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 111.36,
+          "end": 118.86
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 428.86,
+          "y": 651,
+          "width": 299.12,
+          "height": 113
+        },
+        "firstSeen": 118.827,
+        "lastSeen": 118.827,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          118.827
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 118.827,
+        "selector": "#cta-btn",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 272.48,
+          "top": 958,
+          "right": 807.52,
+          "bottom": 1031,
+          "width": 535.04,
+          "height": 73
+        },
+        "containerSelector": "#cta-vig",
+        "text": "COMMENT • PART 2",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 111.36,
+          "end": 118.86
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 272.48,
+          "y": 958,
+          "width": 535.04,
+          "height": 73
+        },
+        "firstSeen": 118.827,
+        "lastSeen": 118.827,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          118.827
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 118.827,
+        "selector": "#cta-handle",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 338.08,
+          "top": 1092,
+          "right": 741.92,
+          "bottom": 1153,
+          "width": 403.84,
+          "height": 61
+        },
+        "containerSelector": "#cta-vig",
+        "text": "@ishqkataweez",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 111.36,
+          "end": 118.86
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 338.08,
+          "y": 1092,
+          "width": 403.84,
+          "height": 61
+        },
+        "firstSeen": 118.827,
+        "lastSeen": 118.827,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          118.827
+        ]
+      },
+      {
+        "code": "canvas_covered",
+        "severity": "info",
+        "time": 118.827,
+        "selector": "#cta > div:nth-of-type(1)",
+        "message": "An opaque element covers the canvas above every other visible clip, so the frame shows only it.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "fixHint": "Move the full-frame element below the content (earlier in the DOM or a lower z-index / track), or mark a deliberate full-frame card with data-layout-allow-occlusion.",
+        "dataAttributes": {
+          "data-hf-inner-root": "true",
+          "data-hf-authored-id": "root",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-layout-allow-overflow": "",
+          "data-layout-allow-overlap": ""
+        },
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 118.827,
+        "lastSeen": 118.827,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          118.827
+        ]
+      }
+    ],
+    "duration": 118.86,
+    "samples": [
+      6.603,
+      19.81,
+      33.017,
+      46.223,
+      59.43,
+      72.637,
+      85.843,
+      99.05,
+      112.257,
+      118.827
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 13,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      6.603,
+      33.017,
+      59.43,
+      85.843,
+      112.257
+    ],
+    "checked": 8,
+    "passed": 8
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 is covered by #hook > div:nth-of-type(1): an opaque element over the canvas hides every other clip, and the first frame is the thumbnail on social players. Move it below the content; see canvas_covered.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ],
+    "enabled": true,
+    "step": 0.1980000000000075,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

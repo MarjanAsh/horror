@@ -1,0 +1,56 @@
+<template>
+<style>
+@font-face{font-family:'Cinzel Decorative';font-weight:900;src:url('assets/fonts/cinzel-900.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:800;src:url('assets/fonts/poppins-800.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('assets/fonts/poppins-600.woff2') format('woff2')}
+
+#root{position:absolute;inset:0;overflow:hidden;background:#07040a}
+</style>
+<div id="root" data-composition-id="aag" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div id="aag-stage" class="clip" data-start="0" data-duration="4.997" style="position:absolute;inset:0">
+<svg id="aag-bg" viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;left:0;top:0;"><defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="smoke" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2226"/><stop offset="1" stop-color="#120a0c"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d58b"/><stop offset=".55" stop-color="#d9a84e"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+<radialGradient id="bgr" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#4a0d18"/><stop offset=".55" stop-color="#1c060b"/><stop offset="1" stop-color="#070304"/></radialGradient>
+</defs><rect width="1080" height="1920" fill="#0a0503"/><ellipse cx="540" cy="1320" rx="560" ry="520" fill="#7a2408" opacity=".6" filter="url(#softglow)"/><rect x="200" y="1480" width="680" height="90" rx="20" fill="#2a1a12"/></svg><div id="aag-cam" style="position:absolute;inset:0"><svg id="aag-tz" viewBox="0 0 400 420" width="360" height="378" overflow="visible" style="position:absolute;left:360px;top:500px;overflow:visible;"><defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="smoke" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2226"/><stop offset="1" stop-color="#120a0c"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d58b"/><stop offset=".55" stop-color="#d9a84e"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+<radialGradient id="bgr" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#4a0d18"/><stop offset=".55" stop-color="#1c060b"/><stop offset="1" stop-color="#070304"/></radialGradient>
+</defs><g transform="translate(0,0) scale(1)">
+ <ellipse cx="200" cy="240" rx="150" ry="170" fill="#ff2e3f" opacity=".35" filter="url(#softglow)"/>
+ <path d="M120,0 Q150,90 200,118 M280,0 Q250,90 200,118" stroke="#1d0205" stroke-width="16" fill="none" stroke-linecap="round"/>
+ <path d="M120,0 Q150,90 200,118 M280,0 Q250,90 200,118" stroke="#c4121f" stroke-width="10" fill="none" stroke-linecap="round"/>
+ <path d="M120,0 Q150,90 200,118" stroke="#ff6b6b" stroke-width="2" stroke-dasharray="6 10" fill="none"/>
+ <g transform="rotate(-10 200 240)">
+  <circle cx="200" cy="124" r="16" fill="#c4121f" stroke="#1d0205" stroke-width="4"/>
+  <rect x="108" y="130" width="184" height="236" rx="28" fill="url(#leather)" stroke="#000" stroke-width="5"/>
+  <rect x="124" y="146" width="152" height="204" rx="18" fill="none" stroke="url(#gold)" stroke-width="5" stroke-dasharray="12 8"/>
+  <g transform="translate(200,250)">
+   <circle r="66" fill="none" stroke="#ff2e3f" stroke-width="3" opacity=".55"/>
+   <circle cx="0" cy="-78" r="6" fill="#ff2e3f"/><circle cx="0" cy="82" r="6" fill="#ff2e3f"/><circle cx="-82" cy="4" r="6" fill="#ff2e3f"/><circle cx="82" cy="4" r="6" fill="#ff2e3f"/>
+   <path d="M0,44 C-76,0 -60,-60 0,-30 C60,-60 76,0 0,44Z" fill="#5e0610" stroke="#ff2e3f" stroke-width="7" filter="url(#glow)"/>
+   <path d="M-4,-26 L8,-8 L-6,6 L6,22 L0,40" fill="none" stroke="#0b0304" stroke-width="7" stroke-linejoin="round"/>
+   <path d="M-4,-26 L8,-8 L-6,6 L6,22 L0,40" fill="none" stroke="#ff2e3f" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+ </g>
+</g></svg><div class="aag-fl" style="position:absolute;left:299px;top:1175px;width:120px;height:325px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ffcc4d,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:358px;top:1233px;width:120px;height:267px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff3d1f,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:405px;top:1074px;width:120px;height:426px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff6a1a,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:465px;top:1212px;width:120px;height:288px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ffcc4d,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:550px;top:1177px;width:120px;height:323px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff3d1f,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:619px;top:1214px;width:120px;height:286px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff9a2e,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:650px;top:1053px;width:120px;height:447px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff9a2e,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:741px;top:1169px;width:120px;height:331px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff9a2e,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:804px;top:1200px;width:120px;height:300px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff6a1a,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div></div><div id="aag-vig" data-layout-ignore style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)"></div>
+</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#aag-tz",{y:-200,rotation:-20},{y:640,rotation:30,duration:1.1,ease:"power2.in"},0.7);
+tl.fromTo("#aag-tz",{filter:"brightness(1)"},{filter:"brightness(0.15)",duration:1.0},1.6);
+tl.fromTo("#aag-cam",{scale:1.05},{scale:1.15,duration:5.00,ease:"power1.inOut",transformOrigin:"50% 70%"},0);
+tl.fromTo(".aag-fl",{scaleY:.85,scaleX:1},{scaleY:1.12,scaleX:.9,duration:.16,ease:"sine.inOut",yoyo:true,repeat:30,stagger:{each:.05}},0);
+
+window.__timelines["aag"] = tl;
+</script>
+</template>
