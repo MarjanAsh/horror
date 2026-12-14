@@ -1,13 +1,12 @@
 <template>
 <style>
-@font-face{font-family:'Cinzel Decorative';font-weight:900;src:url('assets/fonts/cinzel-900.woff2') format('woff2')}
 @font-face{font-family:'Poppins';font-weight:800;src:url('assets/fonts/poppins-800.woff2') format('woff2')}
 @font-face{font-family:'Poppins';font-weight:600;src:url('assets/fonts/poppins-600.woff2') format('woff2')}
 
 #root{position:absolute;inset:0;overflow:hidden;background:#07040a}
 </style>
 <div id="root" data-composition-id="clock" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
-<div id="clock-stage" class="clip" data-start="0" data-duration="6.065" style="position:absolute;inset:0">
+<div id="clock-stage" class="clip" data-start="0" data-duration="7.087" style="position:absolute;inset:0">
 <div id="clock-shk" style="position:absolute;inset:0">
 <svg id="clock-bg" viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;left:0;top:0;"><defs>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
@@ -19,35 +18,35 @@
 <radialGradient id="bgr" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#4a0d18"/><stop offset=".55" stop-color="#1c060b"/><stop offset="1" stop-color="#070304"/></radialGradient>
 </defs><rect width="1080" height="1920" fill="#0c0a16"/><rect x="560" y="330" width="380" height="520" fill="#1d2a4a"/><rect x="560" y="330" width="380" height="520" fill="none" stroke="#2a2036" stroke-width="22"/><line x1="750" y1="330" x2="750" y2="850" stroke="#2a2036" stroke-width="14"/><line x1="560" y1="590" x2="940" y2="590" stroke="#2a2036" stroke-width="14"/><circle cx="840" cy="440" r="56" fill="#f3e9dc" opacity=".85" filter="url(#glow)"/><rect x="0" y="1380" width="1080" height="540" fill="#140f1e"/><rect x="60" y="1240" width="620" height="260" rx="20" fill="#3a2a40"/><rect x="80" y="1200" width="200" height="90" rx="40" fill="#e9e0d4"/></svg><div id="clock-cam" style="position:absolute;inset:0"><img id="clock-sana" src="assets/chars/biwi_darr.png" alt="" style="position:absolute;left:80px;top:900px;width:470px;height:877px;"><div id="clock-clock" style="position:absolute;left:400px;top:960px;width:520px;height:250px;background:#0a0608;border:8px solid #2b1f26;border-radius:26px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 80px rgba(255,46,63,.35)"><span id="clock-digits" style="font:800 160px Poppins;color:#ff2e3f;letter-spacing:.02em;text-shadow:0 0 30px #ff2e3f">3:12</span></div><div id="clock-digits2" style="position:absolute;left:400px;top:960px;width:520px;height:250px;display:flex;align-items:center;justify-content:center;font:800 160px Poppins;color:#ff2e3f;text-shadow:0 0 40px #ff2e3f;opacity:0;border:8px solid transparent">3:13</div></div><div id="clock-vig" data-layout-ignore style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)"></div>
 </div>
-<div id="clock-pop0" style="position:absolute;left:0;right:0;top:390px;text-align:center;font:800 240px/1 Poppins;color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">1</div><div id="clock-pop1" style="position:absolute;left:0;right:0;top:390px;text-align:center;font:800 240px/1 Poppins;color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">2</div><div id="clock-pop2" style="position:absolute;left:0;right:0;top:390px;text-align:center;font:800 240px/1 Poppins;color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">3</div><div id="clock-stamp" style="position:absolute;left:70px;top:210px;font:600 34px Poppins;letter-spacing:.08em;color:#f3e9dc;opacity:.85;text-shadow:0 2px 8px #000">TEEN DIN BAAD</div><div id="clock-fx" data-layout-ignore style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>
+<div id="clock-pop0" style="position:absolute;left:0;right:0;top:390px;text-align:center;font:800 240px/1 Poppins;color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">1</div><div id="clock-pop1" style="position:absolute;left:0;right:0;top:390px;text-align:center;font:800 240px/1 Poppins;color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">2</div><div id="clock-pop2" style="position:absolute;left:0;right:0;top:390px;text-align:center;font:800 240px/1 Poppins;color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">3</div><div id="clock-stamp" style="position:absolute;left:100px;top:300px;font:600 34px Poppins;letter-spacing:.08em;color:#f3e9dc;opacity:.85;text-shadow:0 2px 8px #000">TEEN DIN BAAD</div><div id="clock-fx" data-layout-ignore style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>
 </div>
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
-tl.fromTo("#clock-digits",{opacity:1},{opacity:0,duration:.05},3.759);
-tl.fromTo("#clock-digits2",{opacity:0,scale:1.3},{opacity:1,scale:1,duration:.25,ease:"expo.out"},3.759);
-tl.to("#clock-shk",{x:10.0,y:-5.0,duration:0.04,ease:"none"},3.759);
-tl.to("#clock-shk",{x:-8.3,y:4.2,duration:0.04,ease:"none"},3.799);
-tl.to("#clock-shk",{x:6.7,y:-3.3,duration:0.04,ease:"none"},3.839);
-tl.to("#clock-shk",{x:-5.0,y:2.5,duration:0.04,ease:"none"},3.879);
-tl.to("#clock-shk",{x:3.3,y:-1.7,duration:0.04,ease:"none"},3.919);
-tl.to("#clock-shk",{x:-1.7,y:0.8,duration:0.04,ease:"none"},3.959);
-tl.to("#clock-shk",{x:0,y:0,duration:0.04,ease:"none"},3.999);
+tl.fromTo("#clock-digits",{opacity:1},{opacity:0,duration:.05},4.372);
+tl.fromTo("#clock-digits2",{opacity:0,scale:1.3},{opacity:1,scale:1,duration:.25,ease:"expo.out"},4.372);
+tl.to("#clock-shk",{x:10.0,y:-5.0,duration:0.04,ease:"none"},4.372);
+tl.to("#clock-shk",{x:-8.3,y:4.2,duration:0.04,ease:"none"},4.412);
+tl.to("#clock-shk",{x:6.7,y:-3.3,duration:0.04,ease:"none"},4.452);
+tl.to("#clock-shk",{x:-5.0,y:2.5,duration:0.04,ease:"none"},4.492);
+tl.to("#clock-shk",{x:3.3,y:-1.7,duration:0.04,ease:"none"},4.532);
+tl.to("#clock-shk",{x:-1.7,y:0.8,duration:0.04,ease:"none"},4.572);
+tl.to("#clock-shk",{x:0,y:0,duration:0.04,ease:"none"},4.612);
 tl.set("#clock-cam",{transformOrigin:"0 0"},0);
 tl.set("#clock-cam",{scale:1.35,x:-189.0,y:-672.0},0.000);
-tl.to("#clock-cam",{scale:1.418,x:-225.5,y:-801.6,duration:2.010,ease:"none"},0.000);
-tl.set("#clock-cam",{scale:2.2,x:-153.0,y:-1690.9},2.030);
-tl.to("#clock-cam",{scale:2.310,x:-187.7,y:-1815.7,duration:1.421,ease:"none"},2.030);
-tl.set("#clock-cam",{scale:1.9,x:-714.0,y:-1255.1},3.471);
-tl.to("#clock-cam",{scale:1.995,x:-776.7,y:-1358.2,duration:1.709,ease:"none"},3.471);
-tl.set("#clock-cam",{scale:1.35,x:-189.0,y:-672.0},5.200);
-tl.to("#clock-cam",{scale:1.418,x:-225.5,y:-801.6,duration:0.845,ease:"none"},5.200);
-tl.fromTo("#clock-pop0",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},0.415);
-tl.to("#clock-pop0",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},1.115);
-tl.fromTo("#clock-pop1",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},0.877);
-tl.to("#clock-pop1",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},1.577);
-tl.fromTo("#clock-pop2",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},1.338);
-tl.to("#clock-pop2",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},2.038);
+tl.to("#clock-cam",{scale:1.418,x:-225.5,y:-801.6,duration:2.316,ease:"none"},0.000);
+tl.set("#clock-cam",{scale:2.2,x:-153.0,y:-1690.9},2.336);
+tl.to("#clock-cam",{scale:2.310,x:-187.7,y:-1815.7,duration:1.677,ease:"none"},2.336);
+tl.set("#clock-cam",{scale:1.9,x:-714.0,y:-1255.1},4.033);
+tl.to("#clock-cam",{scale:1.995,x:-776.7,y:-1358.2,duration:2.016,ease:"none"},4.033);
+tl.set("#clock-cam",{scale:1.35,x:-189.0,y:-672.0},6.069);
+tl.to("#clock-cam",{scale:1.418,x:-225.5,y:-801.6,duration:0.998,ease:"none"},6.069);
+tl.fromTo("#clock-pop0",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},0.436);
+tl.to("#clock-pop0",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},1.136);
+tl.fromTo("#clock-pop1",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},0.979);
+tl.to("#clock-pop1",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},1.679);
+tl.fromTo("#clock-pop2",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},1.522);
+tl.to("#clock-pop2",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},2.222);
 
 window.__timelines["clock"] = tl;
 </script>

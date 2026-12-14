@@ -1,13 +1,12 @@
 <template>
 <style>
-@font-face{font-family:'Cinzel Decorative';font-weight:900;src:url('assets/fonts/cinzel-900.woff2') format('woff2')}
 @font-face{font-family:'Poppins';font-weight:800;src:url('assets/fonts/poppins-800.woff2') format('woff2')}
 @font-face{font-family:'Poppins';font-weight:600;src:url('assets/fonts/poppins-600.woff2') format('woff2')}
 
 #root{position:absolute;inset:0;overflow:hidden;background:#07040a}
 </style>
 <div id="root" data-composition-id="takiya" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
-<div id="takiya-stage" class="clip" data-start="0" data-duration="7.51" style="position:absolute;inset:0">
+<div id="takiya-stage" class="clip" data-start="0" data-duration="7.658" style="position:absolute;inset:0">
 <div id="takiya-shk" style="position:absolute;inset:0">
 <svg id="takiya-bg" viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;left:0;top:0;"><defs>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
@@ -44,23 +43,23 @@
  </g>
 </g></svg><div id="takiya-pillow" style="position:absolute;left:250px;top:1090px;width:580px;height:250px;background:#f4ede2;border-radius:90px;box-shadow:inset 0 -30px 40px rgba(0,0,0,.12),0 20px 40px rgba(0,0,0,.4)"></div><img id="takiya-ammi" src="assets/chars/saas_darr.png" alt="" style="position:absolute;left:520px;top:300px;width:520px;height:971px;"></div><div id="takiya-vig" data-layout-ignore style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)"></div>
 </div>
-<div id="takiya-pop0" style="position:absolute;left:0;right:0;top:560px;text-align:center;font:900 96px/1 'Cinzel Decorative';color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">KAALA TAWEEZ</div><div id="takiya-stamp" style="position:absolute;left:70px;top:210px;font:600 34px Poppins;letter-spacing:.08em;color:#f3e9dc;opacity:.85;text-shadow:0 2px 8px #000">SUBAH 7:05 AM</div><div id="takiya-fx" data-layout-ignore style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>
+<div id="takiya-pop0" style="position:absolute;left:0;right:0;top:560px;text-align:center;font:800 96px/1 Poppins;color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">KAALA TAWEEZ</div><div id="takiya-stamp" style="position:absolute;left:100px;top:300px;font:600 34px Poppins;letter-spacing:.08em;color:#f3e9dc;opacity:.85;text-shadow:0 2px 8px #000">SUBAH 7:05 AM</div><div id="takiya-fx" data-layout-ignore style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>
 </div>
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
 tl.fromTo("#takiya-ammi",{opacity:0,x:120},{opacity:1,x:0,duration:1.0,ease:"expo.out"},0.1);
-tl.fromTo("#takiya-pillow",{y:0,rotation:0},{y:-520,x:260,rotation:24,duration:.7,ease:"power3.inOut"},2.663);
-tl.fromTo("#takiya-tz",{opacity:0},{opacity:1,duration:.3},2.86);
+tl.fromTo("#takiya-pillow",{y:0,rotation:0},{y:-520,x:260,rotation:24,duration:.7,ease:"power3.inOut"},2.712);
+tl.fromTo("#takiya-tz",{opacity:0},{opacity:1,duration:.3},2.91);
 tl.set("#takiya-cam",{transformOrigin:"0 0"},0);
 tl.set("#takiya-cam",{scale:2.0,x:-1020.0,y:-313.9},0.000);
-tl.to("#takiya-cam",{scale:2.100,x:-1098.0,y:-369.9,duration:2.428,ease:"none"},0.000);
-tl.set("#takiya-cam",{scale:1.0,x:0,y:0},2.448);
-tl.to("#takiya-cam",{scale:1.050,x:-27.0,y:-96.0,duration:1.412,ease:"none"},2.448);
-tl.set("#takiya-cam",{scale:2.0,x:-540.0,y:-1673.6},3.880);
-tl.to("#takiya-cam",{scale:2.100,x:-594.0,y:-1797.6,duration:3.610,ease:"none"},3.880);
-tl.fromTo("#takiya-pop0",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},4.238);
-tl.to("#takiya-pop0",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},4.938);
+tl.to("#takiya-cam",{scale:2.100,x:-1098.0,y:-369.9,duration:2.472,ease:"none"},0.000);
+tl.set("#takiya-cam",{scale:1.0,x:0,y:0},2.492);
+tl.to("#takiya-cam",{scale:1.050,x:-27.0,y:-96.0,duration:1.442,ease:"none"},2.492);
+tl.set("#takiya-cam",{scale:2.0,x:-540.0,y:-1673.6},3.954);
+tl.to("#takiya-cam",{scale:2.100,x:-594.0,y:-1797.6,duration:3.684,ease:"none"},3.954);
+tl.fromTo("#takiya-pop0",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},4.319);
+tl.to("#takiya-pop0",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},5.019);
 
 window.__timelines["takiya"] = tl;
 </script>

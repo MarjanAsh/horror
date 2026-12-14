@@ -45,7 +45,6 @@ def L(i, sid, off=0.0):
     return round(start[i] - B[sid][0] + off, 3)
 
 FONTFACE = """
-@font-face{font-family:'Cinzel Decorative';font-weight:900;src:url('assets/fonts/cinzel-900.woff2') format('woff2')}
 @font-face{font-family:'Poppins';font-weight:800;src:url('assets/fonts/poppins-800.woff2') format('woff2')}
 @font-face{font-family:'Poppins';font-weight:600;src:url('assets/fonts/poppins-600.woff2') format('woff2')}
 """
@@ -160,7 +159,7 @@ def scene_baba(sid):
           f'tl.fromTo("#{sid}-baba",{{opacity:0,y:40}},{{opacity:1,y:0,duration:1.4,ease:"expo.out"}},0.2);\n'
           + "".join(flicker(f"#{sid}-bg .flame{k}", 0, d, .5, 1, .13 + k * .04) for k in range(3)) +
           f'tl.fromTo("#{sid}-hair",{{opacity:0,y:40,rotation:-8}},{{opacity:1,y:0,rotation:0,duration:.6,ease:"expo.out"}},{LF(5,sid,.55)});\n'
-          f'tl.fromTo("#{sid}-photo",{{opacity:0,y:60,rotation:12}},{{opacity:1,y:0,rotation:5,duration:.6,ease:"expo.out"}},{LF(5,sid,.86)});\n')
+          f'tl.fromTo("#{sid}-photo",{{opacity:0,y:60,rotation:12}},{{opacity:1,y:0,rotation:5,duration:.45,ease:"expo.out"}},{LF(5,sid,.79)});\n')
     return body, js
 
 def bedroom(clock=True):
@@ -199,7 +198,7 @@ def scene_voice(sid):
              f'<div style="position:absolute;left:{600+300*120/300-6}px;top:{380+300*150/600*1.0}px"></div></div>')
     body += char(f"{sid}-sana", "biwi_darr", 90, 960, 560)
     body += '</div>'
-    body += (f'<div id="{sid}-name" style="position:absolute;left:0;right:0;top:300px;text-align:center;font:900 150px \'Cinzel Decorative\';'
+    body += (f'<div id="{sid}-name" style="position:absolute;left:0;right:0;top:300px;text-align:center;font:800 130px Poppins;'
              f'color:{RED};text-shadow:0 0 40px {RED};opacity:0">SANAAA…</div>')
     body += vignette(f"{sid}-vig")
     js = (f'tl.fromTo("#{sid}-cam",{{scale:1.12}},{{scale:1.0,duration:1.2,ease:"expo.out"}},0);\n'
@@ -312,7 +311,7 @@ def scene_cta(sid):
     body += char(f"{sid}-saaya", "bhoot_shaitani", 140, 260, 800, "opacity:.9")
     body += f'<div id="{sid}-card" style="position:absolute;inset:0">'
     body += taweez_svg(f"{sid}-tz", 400, 330, 280, rot=-6)
-    body += (f'<div id="{sid}-q" style="position:absolute;left:170px;right:170px;top:640px;text-align:center;font:900 76px/1.15 \'Cinzel Decorative\';color:{IVORY}">'
+    body += (f'<div id="{sid}-q" style="position:absolute;left:170px;right:170px;top:640px;text-align:center;font:800 72px/1.15 Poppins;color:{IVORY}">'
              f'AWAAZ <span style="color:{RED};text-shadow:0 0 30px {RED}">KIS KI</span> THI?</div>')
     body += (f'<div id="{sid}-btn" style="position:absolute;left:230px;width:620px;top:960px;padding:24px 0;text-align:center;background:{RED};'
              f'border-radius:16px;font:800 46px Poppins;color:#fff;letter-spacing:.04em">COMMENT • PART 2</div>')
@@ -334,17 +333,17 @@ def face(x, y, w):
 
 _l = lambda x, y, w: face(x, y, w)
 EXTRA = {
- "hook": {"stamp": "RAAT 3:13 AM", "shots": [(0, 1.0, 540, 900), (LF(0, "hook", .42), 1.9, 540, 960), (LF(0, "hook", .72), 2.0, *_l(40, 1020, 420))],
+ "hook": {"shots": [(0, 1.0, 540, 900), (LF(0, "hook", .42), 1.9, 540, 960), (LF(0, "hook", .72), 2.0, *_l(40, 1020, 420))],
           "pops": [(LF(0, "hook", .86), "JAAN")]},
  "gali": {"stamp": "RAAT 10:40 PM", "shots": [(0, 1.0, 540, 1000), (LF(1, "gali", .12), 2.0, *_l(30, 640, 520)), (LF(1, "gali", .62), 1.15, 540, 1050),
           (L(2, "gali"), 2.0, *_l(560, 660, 500)), (LF(2, "gali", .6), 1.0, 540, 1000), (L(3, "gali"), 2.2, *_l(30, 640, 520)), (LF(3, "gali", .7), 1.0, 540, 1000)],
           "pops": [(LF(2, "gali", .25), "MANA")]},
  "baba": {"stamp": "SHEHAR SE BAHAR", "shots": [(0, 1.0, 540, 1000), (LF(4, "baba", .5), 2.0, *_l(190, 420, 700)), (L(5, "baba"), 2.3, 190, 1450),
-          (LF(5, "baba", .56), 1.7, 260, 1430), (LF(5, "baba", .87), 1.7, 805, 1445)],
-          "pops": [(LF(5, "baba", .6), "BAAL"), (LF(5, "baba", .9), "TASVEER")], "flashes": [(0, "#ff6a1a", .35)]},
+          (LF(5, "baba", .56), 1.7, 260, 1430), (LF(5, "baba", .8), 1.7, 805, 1445)],
+          "pops": [(LF(5, "baba", .6), "BAAL"), (LF(5, "baba", .82), "TASVEER")], "flashes": [(0, "#ff6a1a", .35)]},
  "clock": {"stamp": "TEEN DIN BAAD", "shots": [(0, 1.35, 540, 1300), (LF(6, "clock", .3), 2.2, *_l(80, 900, 470)), (LF(6, "clock", .55), 1.9, 660, 1085), (LF(6, "clock", .85), 1.35, 540, 1300)],
           "pops": [(LF(6, "clock", .02), "1"), (LF(6, "clock", .1), "2"), (LF(6, "clock", .18), "3")], "pop_size": 240, "pop_y": 390, "pop_font": "800 {sz}px/1 Poppins"},
- "voice": {"stamp": "RAAT 3:13 AM", "shots": [(0, 1.9, 750, 600), (L(8, "voice"), 2.4, *_l(90, 960, 560))], "flashes": [0.0, L(8, "voice")]},
+ "voice": {"shots": [(0, 1.9, 750, 600), (L(8, "voice"), 2.4, *_l(90, 960, 560))], "flashes": [0.0, L(8, "voice")]},
  "takiya": {"stamp": "SUBAH 7:05 AM", "shots": [(0, 2.0, *_l(520, 300, 520)), (LF(9, "takiya", .3), 1.0, 540, 1000), (LF(9, "takiya", .5), 2.0, 540, 1240)],
            "pops": [(LF(9, "takiya", .55), "KAALA TAWEEZ")], "pop_size": 96, "pop_y": 560},
  "aag": {"shots": [(0, 1.0, 540, 1000), (LF(10, "aag", .5), 1.25, 540, 1600)], "pops": [(LF(10, "aag", .45), "AAG")], "flashes": [(0, "#ff6a1a", .45)]},
@@ -403,13 +402,13 @@ def write_scene(sid, body, js):
         js += cuts_js(sid, ex["shots"])
     for k, (t, word) in enumerate(ex.get("pops", [])):
         over += (f'<div id="{sid}-pop{k}" style="position:absolute;left:0;right:0;top:{ex.get("pop_y", 640)}px;text-align:center;'
-                 f'font:{ex.get("pop_font", "900 {sz}px/1 \'Cinzel Decorative\'").format(sz=ex.get("pop_size", 150))};color:{RED};-webkit-text-stroke:4px #000;paint-order:stroke fill;'
+                 f'font:{ex.get("pop_font", "800 {sz}px/1 Poppins").format(sz=ex.get("pop_size", 150))};color:{RED};-webkit-text-stroke:4px #000;paint-order:stroke fill;'
                  f'text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">{word}</div>')
         js += pop_js(sid, k, t)
     for t in ex.get("flashes", []):
         js += flash_js(sid, t[0], *t[1:]) if isinstance(t, tuple) else flash_js(sid, t)
     if ex.get("stamp"):
-        over += (f'<div id="{sid}-stamp" style="position:absolute;left:70px;top:210px;font:600 34px Poppins;letter-spacing:.08em;'
+        over += (f'<div id="{sid}-stamp" style="position:absolute;left:100px;top:300px;font:600 34px Poppins;letter-spacing:.08em;'
                  f'color:{IVORY};opacity:.85;text-shadow:0 2px 8px #000">{ex["stamp"]}</div>')
     over += f'<div id="{sid}-fx" data-layout-ignore style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>'
     html = f"""<template>
