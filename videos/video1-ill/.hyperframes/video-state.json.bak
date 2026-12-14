@@ -1765,9 +1765,9 @@
   },
   "renders": {
     "latest": {
-      "id": "ea63ddfd-8802-4b36-9078-a59016c4bbe5",
-      "completedAt": 1797269471361,
-      "output": "/home/user/horror/videos/video1-ill/video1-taweez-part1-illustrated.mp4",
+      "id": "c8c7c3d3-a8c5-4a01-937e-f1b95d841f87",
+      "completedAt": 1797270465989,
+      "output": "/home/user/horror/videos/video1-ill/video1-taweez-part1-illustrated-v2.mp4",
       "status": "completed",
       "revision": null
     },
