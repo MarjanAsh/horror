@@ -290,38 +290,37 @@
           "data-track-kind": "captions",
           "data-width": "1080",
           "data-height": "1920",
-          "data-hf-authored-duration": "72.55"
+          "data-hf-authored-duration": "77.0"
         },
         "sourceFile": "compositions/captions.html",
         "bbox": {
-          "x": 296.48,
+          "x": 297.77,
           "y": 1152,
-          "width": 487.04,
-          "height": 92.02
+          "width": 484.45,
+          "height": 84
         },
-        "time": 12.092,
+        "time": 38.5,
         "rect": {
-          "left": 296.48,
+          "left": 297.77,
           "top": 1152,
-          "right": 783.52,
-          "bottom": 1244.02,
-          "width": 487.04,
-          "height": 92.02
+          "right": 782.22,
+          "bottom": 1236,
+          "width": 484.45,
+          "height": 84
         },
         "code": "outside_safe_zone",
         "severity": "warning",
-        "text": "kar diya. Meri mangni ho",
-        "message": "<div> \"kar diya. Meri mangni ho\" is outside the safe area: TikTok (right edge).",
+        "text": "Ek subah Ammi",
+        "message": "<div> \"Ek subah Ammi\" is outside the safe area: TikTok (right edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 12.092,
-        "lastSeen": 52.397,
-        "occurrences": 4,
+        "firstSeen": 38.5,
+        "lastSeen": 64.167,
+        "occurrences": 3,
         "heldMs": 0,
         "times": [
-          12.092,
-          20.153,
-          36.275,
-          52.397
+          38.5,
+          55.611,
+          64.167
         ]
       },
       {
@@ -330,16 +329,16 @@
         "sourceFile": "compositions/shots.html",
         "bbox": {
           "x": 216.89,
-          "y": 686,
+          "y": 687.21,
           "width": 646.22,
           "height": 230.19
         },
-        "time": 68.519,
+        "time": 72.722,
         "rect": {
           "left": 216.89,
-          "top": 686,
+          "top": 687.21,
           "right": 863.11,
-          "bottom": 916.19,
+          "bottom": 917.4,
           "width": 646.22,
           "height": 230.19
         },
@@ -348,28 +347,28 @@
         "text": "AWAAZ THI? KIS KI",
         "message": "<div> \"AWAAZ THI? KIS KI\" is outside the safe area: TikTok (right edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 68.519,
-        "lastSeen": 72.517,
+        "firstSeen": 72.722,
+        "lastSeen": 76.967,
         "occurrences": 2,
         "heldMs": 0,
         "times": [
-          68.519,
-          72.517
+          72.722,
+          76.967
         ]
       }
     ],
-    "duration": 72.55,
+    "duration": 77,
     "samples": [
-      4.031,
-      12.092,
-      20.153,
-      28.214,
-      36.275,
-      44.336,
-      52.397,
-      60.458,
-      68.519,
-      72.517
+      4.278,
+      12.833,
+      21.389,
+      29.944,
+      38.5,
+      47.056,
+      55.611,
+      64.167,
+      72.722,
+      76.967
     ],
     "transitionSamples": [],
     "transitionSamplesDropped": 0,
@@ -399,14 +398,14 @@
     "findings": [],
     "enabled": true,
     "samples": [
-      4.031,
-      20.153,
-      36.275,
-      52.397,
-      68.519
+      4.278,
+      21.389,
+      38.5,
+      55.611,
+      72.722
     ],
-    "checked": 9,
-    "passed": 9
+    "checked": 7,
+    "passed": 7
   },
   "craft": {
     "ok": true,
@@ -415,8 +414,8 @@
     "infoCount": 0,
     "findings": [],
     "enabled": true,
-    "step": 0.125,
-    "samples": 581
+    "step": 0.12899999999999778,
+    "samples": 599
   },
   "audio": {
     "ok": true,
