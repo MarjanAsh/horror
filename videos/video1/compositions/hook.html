@@ -7,7 +7,8 @@
 #root{position:absolute;inset:0;overflow:hidden;background:#07040a}
 </style>
 <div id="root" data-composition-id="hook" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
-<div id="hook-stage" class="clip" data-start="0" data-duration="8.335" style="position:absolute;inset:0">
+<div id="hook-stage" class="clip" data-start="0" data-duration="4.916" style="position:absolute;inset:0">
+<div id="hook-shk" style="position:absolute;inset:0">
 <svg id="hook-bg" viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;left:0;top:0;"><defs>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -43,13 +44,23 @@
  </g>
 </g></svg><img id="hook-ladki" src="assets/chars/biwi_darr.png" alt="" style="position:absolute;left:40px;top:1020px;width:420px;height:784px;opacity:.0"></div><div id="hook-kicker" style="position:absolute;left:0;right:0;top:360px;text-align:center;font:800 46px Poppins;letter-spacing:.16em;color:#d9a84e">RAAT 3:13 KA SACH</div><div id="hook-vig" data-layout-ignore style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)"></div>
 </div>
+<div id="hook-pop0" style="position:absolute;left:0;right:0;top:640px;text-align:center;font:900 150px/1 'Cinzel Decorative';color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">JAAN</div><div id="hook-stamp" style="position:absolute;left:70px;top:210px;font:600 34px Poppins;letter-spacing:.08em;color:#f3e9dc;opacity:.85;text-shadow:0 2px 8px #000">RAAT 3:13 AM</div><div id="hook-fx" data-layout-ignore style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>
+</div>
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
-tl.fromTo("#hook-cam",{scale:1.0},{scale:1.12,duration:8.34,ease:"power1.inOut",transformOrigin:"50% 40%"},0);
-tl.fromTo("#hook-tz",{rotation:-4},{rotation:4,duration:1.6,ease:"sine.inOut",yoyo:true,repeat:4,transformOrigin:"50% 0%"},0);
-tl.fromTo("#hook-ladki",{opacity:0,x:-60},{opacity:.9,x:0,duration:1.2,ease:"power3.out"},2.4);
-tl.fromTo("#hook-kicker",{opacity:1},{opacity:0,duration:.4,ease:"power2.in"},7.74);
+tl.fromTo("#hook-tz",{rotation:-4},{rotation:4,duration:1.6,ease:"sine.inOut",yoyo:true,repeat:2,transformOrigin:"50% 0%"},0);
+tl.fromTo("#hook-ladki",{opacity:0,x:-60},{opacity:.9,x:0,duration:1.2,ease:"power3.out"},2.1);
+tl.fromTo("#hook-kicker",{opacity:1},{opacity:0,duration:.4,ease:"power2.in"},4.32);
+tl.set("#hook-cam",{transformOrigin:"0 0"},0);
+tl.set("#hook-cam",{scale:1.0,x:0,y:0},0.000);
+tl.to("#hook-cam",{scale:1.050,x:-27.0,y:-96.0,duration:2.269,ease:"none"},0.000);
+tl.set("#hook-cam",{scale:1.9,x:-486.0,y:-1017.6},2.289);
+tl.to("#hook-cam",{scale:1.995,x:-537.3,y:-1108.8,duration:1.401,ease:"none"},2.289);
+tl.set("#hook-cam",{scale:2.0,x:0,y:-1653.8},3.710);
+tl.to("#hook-cam",{scale:2.100,x:0,y:-1776.8,duration:1.186,ease:"none"},3.710);
+tl.fromTo("#hook-pop0",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},4.373);
+tl.to("#hook-pop0",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},5.073);
 
 window.__timelines["hook"] = tl;
 </script>

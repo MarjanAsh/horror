@@ -7,7 +7,8 @@
 #root{position:absolute;inset:0;overflow:hidden;background:#07040a}
 </style>
 <div id="root" data-composition-id="aag" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
-<div id="aag-stage" class="clip" data-start="0" data-duration="4.997" style="position:absolute;inset:0">
+<div id="aag-stage" class="clip" data-start="0" data-duration="3.158" style="position:absolute;inset:0">
+<div id="aag-shk" style="position:absolute;inset:0">
 <svg id="aag-bg" viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;left:0;top:0;"><defs>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -43,13 +44,23 @@
  </g>
 </g></svg><div class="aag-fl" style="position:absolute;left:299px;top:1175px;width:120px;height:325px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ffcc4d,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:358px;top:1233px;width:120px;height:267px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff3d1f,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:405px;top:1074px;width:120px;height:426px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff6a1a,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:465px;top:1212px;width:120px;height:288px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ffcc4d,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:550px;top:1177px;width:120px;height:323px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff3d1f,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:619px;top:1214px;width:120px;height:286px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff9a2e,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:650px;top:1053px;width:120px;height:447px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff9a2e,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:741px;top:1169px;width:120px;height:331px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff9a2e,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div><div class="aag-fl" style="position:absolute;left:804px;top:1200px;width:120px;height:300px;background:radial-gradient(ellipse 50% 60% at 50% 70%,#ff6a1a,rgba(255,80,20,0) 70%);border-radius:50% 50% 40% 40%;transform-origin:50% 100%"></div></div><div id="aag-vig" data-layout-ignore style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)"></div>
 </div>
+<div id="aag-pop0" style="position:absolute;left:0;right:0;top:640px;text-align:center;font:900 150px/1 'Cinzel Decorative';color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">AAG</div><div id="aag-fx" data-layout-ignore style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>
+</div>
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
 tl.fromTo("#aag-tz",{y:-200,rotation:-20},{y:640,rotation:30,duration:1.1,ease:"power2.in"},0.7);
 tl.fromTo("#aag-tz",{filter:"brightness(1)"},{filter:"brightness(0.15)",duration:1.0},1.6);
-tl.fromTo("#aag-cam",{scale:1.05},{scale:1.15,duration:5.00,ease:"power1.inOut",transformOrigin:"50% 70%"},0);
-tl.fromTo(".aag-fl",{scaleY:.85,scaleX:1},{scaleY:1.12,scaleX:.9,duration:.16,ease:"sine.inOut",yoyo:true,repeat:30,stagger:{each:.05}},0);
+tl.fromTo(".aag-fl",{scaleY:.85,scaleX:1},{scaleY:1.12,scaleX:.9,duration:.16,ease:"sine.inOut",yoyo:true,repeat:18,stagger:{each:.05}},0);
+tl.set("#aag-cam",{transformOrigin:"0 0"},0);
+tl.set("#aag-cam",{scale:1.0,x:0,y:0},0.000);
+tl.to("#aag-cam",{scale:1.050,x:-27.0,y:-96.0,duration:1.709,ease:"none"},0.000);
+tl.set("#aag-cam",{scale:1.25,x:-135.0,y:-480.0},1.729);
+tl.to("#aag-cam",{scale:1.312,x:-168.8,y:-600.0,duration:1.409,ease:"none"},1.729);
+tl.fromTo("#aag-pop0",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},1.586);
+tl.to("#aag-pop0",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},2.286);
+tl.set("#aag-fx",{background:"#ff6a1a",opacity:0.45},0.000);
+tl.to("#aag-fx",{opacity:0,duration:.22,ease:"power2.out"},0.066);
 
 window.__timelines["aag"] = tl;
 </script>

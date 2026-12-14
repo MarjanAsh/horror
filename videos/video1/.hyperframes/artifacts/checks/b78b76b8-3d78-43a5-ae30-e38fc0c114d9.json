@@ -1,0 +1,485 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP to on \"#baba-pop1\" runs from 14.7s to 14.82s, past its enclosing clip's window (0s to 14.73s), so it is still animating when the beat ends.",
+        "selector": "#baba-pop1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/video1/compositions/baba.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 14.73s, or extend the enclosing clip's data-duration to cover 14.82s."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP to on \"#gali-faraz2\" runs from 16.13s to 17.03s, past its enclosing clip's window (0s to 16.89s), so it is still animating when the beat ends.",
+        "selector": "#gali-faraz2",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/video1/compositions/gali.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 16.89s, or extend the enclosing clip's data-duration to cover 17.03s."
+      }
+    ],
+    "filesScanned": 12
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#hook-stamp",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hook.html",
+        "bbox": {
+          "x": 70,
+          "y": 211,
+          "width": 255.83,
+          "height": 48
+        },
+        "time": 6.333,
+        "rect": {
+          "left": 70,
+          "top": 211,
+          "right": 325.83,
+          "bottom": 259,
+          "width": 255.83,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "RAAT 3:13 AM",
+        "message": "<div> \"RAAT 3:13 AM\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.333,
+        "lastSeen": 6.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.333
+        ]
+      },
+      {
+        "selector": "#gali-stamp",
+        "dataAttributes": {},
+        "sourceFile": "compositions/gali.html",
+        "bbox": {
+          "x": 70,
+          "y": 211,
+          "width": 280.55,
+          "height": 48
+        },
+        "time": 18.998,
+        "rect": {
+          "left": 70,
+          "top": 211,
+          "right": 350.55,
+          "bottom": 259,
+          "width": 280.55,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "RAAT 10:40 PM",
+        "message": "<div> \"RAAT 10:40 PM\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 18.998,
+        "lastSeen": 18.998,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.998
+        ]
+      },
+      {
+        "selector": "#captions",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-track-index": "2",
+          "data-track-kind": "captions",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-hf-authored-duration": "113.99"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 255.89,
+          "y": 1109,
+          "width": 568.2,
+          "height": 99
+        },
+        "time": 18.998,
+        "rect": {
+          "left": 255.89,
+          "top": 1109,
+          "right": 824.09,
+          "bottom": 1208,
+          "width": 568.2,
+          "height": 99
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Meri mangni ho",
+        "message": "<div> \"Meri mangni ho\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 18.998,
+        "lastSeen": 107.657,
+        "occurrences": 7,
+        "heldMs": 0,
+        "times": [
+          18.998,
+          44.329,
+          56.995,
+          69.661,
+          82.326,
+          94.992,
+          107.657
+        ]
+      },
+      {
+        "selector": "#baba-stamp",
+        "dataAttributes": {},
+        "sourceFile": "compositions/baba.html",
+        "bbox": {
+          "x": 70,
+          "y": 211,
+          "width": 346.19,
+          "height": 48
+        },
+        "time": 31.664,
+        "rect": {
+          "left": 70,
+          "top": 211,
+          "right": 416.19,
+          "bottom": 259,
+          "width": 346.19,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "SHEHAR SE BAHAR",
+        "message": "<div> \"SHEHAR SE BAHAR\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 31.664,
+        "lastSeen": 31.664,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.664
+        ]
+      },
+      {
+        "selector": "#clock-digits",
+        "dataAttributes": {},
+        "sourceFile": "compositions/clock.html",
+        "bbox": {
+          "x": 967.64,
+          "y": 439.89,
+          "width": 112.36,
+          "height": 506.44
+        },
+        "time": 44.329,
+        "rect": {
+          "left": 967.64,
+          "top": 439.89,
+          "right": 1080,
+          "bottom": 946.33,
+          "width": 112.36,
+          "height": 506.44
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3:12",
+        "message": "<span> \"3:12\" is outside the safe area: TikTok (right edge), Instagram Reels (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 44.329,
+        "lastSeen": 44.329,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          44.329
+        ]
+      },
+      {
+        "selector": "#clock-stamp",
+        "dataAttributes": {},
+        "sourceFile": "compositions/clock.html",
+        "bbox": {
+          "x": 70,
+          "y": 211,
+          "width": 286.08,
+          "height": 48
+        },
+        "time": 44.329,
+        "rect": {
+          "left": 70,
+          "top": 211,
+          "right": 356.08,
+          "bottom": 259,
+          "width": 286.08,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "TEEN DIN BAAD",
+        "message": "<div> \"TEEN DIN BAAD\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 44.329,
+        "lastSeen": 44.329,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          44.329
+        ]
+      },
+      {
+        "selector": "#takiya-stamp",
+        "dataAttributes": {},
+        "sourceFile": "compositions/takiya.html",
+        "bbox": {
+          "x": 70,
+          "y": 211,
+          "width": 292.89,
+          "height": 48
+        },
+        "time": 56.995,
+        "rect": {
+          "left": 70,
+          "top": 211,
+          "right": 362.89,
+          "bottom": 259,
+          "width": 292.89,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "SUBAH 7:05 AM",
+        "message": "<div> \"SUBAH 7:05 AM\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 56.995,
+        "lastSeen": 56.995,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          56.995
+        ]
+      },
+      {
+        "selector": "#cheekh-stamp",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cheekh.html",
+        "bbox": {
+          "x": 70,
+          "y": 211,
+          "width": 189.25,
+          "height": 48
+        },
+        "time": 82.326,
+        "rect": {
+          "left": 70,
+          "top": 211,
+          "right": 259.25,
+          "bottom": 259,
+          "width": 189.25,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "USI WAQT",
+        "message": "<div> \"USI WAQT\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 82.326,
+        "lastSeen": 82.326,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          82.326
+        ]
+      },
+      {
+        "selector": "#andar-stamp",
+        "dataAttributes": {},
+        "sourceFile": "compositions/andar.html",
+        "bbox": {
+          "x": 70,
+          "y": 211,
+          "width": 255.83,
+          "height": 48
+        },
+        "time": 94.992,
+        "rect": {
+          "left": 70,
+          "top": 211,
+          "right": 325.83,
+          "bottom": 259,
+          "width": 255.83,
+          "height": 48
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "RAAT 3:13 AM",
+        "message": "<div> \"RAAT 3:13 AM\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 94.992,
+        "lastSeen": 94.992,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          94.992
+        ]
+      },
+      {
+        "code": "text_over_line",
+        "severity": "info",
+        "time": 69.661,
+        "selector": "#cap38",
+        "message": "Visible SVG stroke crosses through readable text.",
+        "rect": {
+          "left": 278.55,
+          "top": 1109,
+          "right": 801.45,
+          "bottom": 1208,
+          "width": 522.9,
+          "height": 99
+        },
+        "containerSelector": "#aag-tz > g:nth-of-type(1) > path:nth-of-type(3)",
+        "text": "Ammi ne usay",
+        "fixHint": "Offset the label clear of the stroke, place the label on an opaque pill above the SVG, or mark intentional overlays with data-layout-allow-occlusion.",
+        "containerRect": {
+          "left": 562.64,
+          "top": 1074.95,
+          "right": 581.02,
+          "bottom": 1207.26,
+          "width": 18.38,
+          "height": 132.31
+        },
+        "lifetime": {
+          "start": 0,
+          "end": 113.99
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 278.55,
+          "y": 1109,
+          "width": 522.9,
+          "height": 99
+        },
+        "firstSeen": 69.661,
+        "lastSeen": 69.661,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          69.661
+        ]
+      }
+    ],
+    "duration": 113.99,
+    "samples": [
+      6.333,
+      18.998,
+      31.664,
+      44.329,
+      56.995,
+      69.661,
+      82.326,
+      94.992,
+      107.657,
+      113.957
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 10,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      6.333,
+      31.664,
+      56.995,
+      82.326,
+      107.657
+    ],
+    "checked": 11,
+    "passed": 11
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.1900000000000004,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

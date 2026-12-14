@@ -7,7 +7,8 @@
 #root{position:absolute;inset:0;overflow:hidden;background:#07040a}
 </style>
 <div id="root" data-composition-id="cta" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
-<div id="cta-stage" class="clip" data-start="0" data-duration="11.045" style="position:absolute;inset:0">
+<div id="cta-stage" class="clip" data-start="0" data-duration="8.329" style="position:absolute;inset:0">
+<div id="cta-shk" style="position:absolute;inset:0">
 <svg id="cta-bg" viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;left:0;top:0;"><defs>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -43,15 +44,19 @@
  </g>
 </g></svg><div id="cta-q" style="position:absolute;left:170px;right:170px;top:640px;text-align:center;font:900 76px/1.15 'Cinzel Decorative';color:#f3e9dc">AWAAZ <span style="color:#ff2e3f;text-shadow:0 0 30px #ff2e3f">KIS KI</span> THI?</div><div id="cta-btn" style="position:absolute;left:230px;width:620px;top:960px;padding:24px 0;text-align:center;background:#ff2e3f;border-radius:16px;font:800 46px Poppins;color:#fff;letter-spacing:.04em">COMMENT • PART 2</div><div id="cta-handle" style="position:absolute;left:0;right:0;top:1090px;text-align:center;font:800 44px Poppins;color:#d9a84e;letter-spacing:.06em">@ishqkataweez</div></div><div id="cta-vig" data-layout-ignore style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)"></div>
 </div>
+<div id="cta-fx" data-layout-ignore style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>
+</div>
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
-tl.fromTo("#cta-saaya",{scale:1},{scale:1.25,duration:4.98,ease:"power1.in",transformOrigin:"50% 30%"},0);
-tl.to("#cta-saaya",{opacity:0,duration:.5,ease:"power2.in"},4.68);
-tl.fromTo("#cta-tz",{opacity:0,scale:.3},{opacity:1,scale:1,duration:.6,ease:"expo.out"},4.98);
-tl.fromTo("#cta-q",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:.3},5.28);
-tl.fromTo("#cta-btn",{opacity:0,scale:1.3},{opacity:1,scale:1,duration:.35,ease:"expo.out"},5.78);
-tl.fromTo("#cta-handle",{opacity:0},{opacity:1,duration:.3},6.08);
+tl.fromTo("#cta-saaya",{scale:1},{scale:1.25,duration:3.67,ease:"power1.in",transformOrigin:"50% 30%"},0);
+tl.to("#cta-saaya",{opacity:0,duration:.5,ease:"power2.in"},3.37);
+tl.fromTo("#cta-tz",{opacity:0,scale:.3},{opacity:1,scale:1,duration:.6,ease:"expo.out"},3.67);
+tl.fromTo("#cta-q",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:.3},3.97);
+tl.fromTo("#cta-btn",{opacity:0,scale:1.3},{opacity:1,scale:1,duration:.35,ease:"expo.out"},4.47);
+tl.fromTo("#cta-handle",{opacity:0},{opacity:1,duration:.3},4.77);
+tl.set("#cta-fx",{background:"#fff",opacity:0.55},3.668);
+tl.to("#cta-fx",{opacity:0,duration:.22,ease:"power2.out"},3.734);
 
 window.__timelines["cta"] = tl;
 </script>

@@ -16,13 +16,13 @@ LINES = json.load(open(os.path.join(HERE, "lines.json")))
 DUR = json.load(open(os.path.join(HERE, "timing.json")))  # seconds per line wav
 
 # ---- line timing -----------------------------------------------------------
-GAP = {7: 0.55, 8: 0.35, 10: 0.7, 11: 0.6, 14: 1.1, 15: 0.8}
-start, t = [], 0.6
+GAP = {7: 0.3, 8: 0.2, 10: 0.35, 11: 0.3, 14: 0.6, 15: 0.45}
+start, t = [], 0.3
 for i, d in enumerate(DUR):
-    t += GAP.get(i, 0.45) if i else 0
+    t += GAP.get(i, 0.18) if i else 0
     start.append(round(t, 3))
     t += d
-END = round(t + 3.2, 2)
+END = round(t + 2.6, 2)
 
 # scene -> first line index
 SCENES = [("hook", 0), ("gali", 1), ("baba", 4), ("clock", 6), ("voice", 7), ("takiya", 9),
@@ -266,7 +266,7 @@ def scene_cheekh(sid):
     body += f'<div id="{sid}-flash" style="position:absolute;inset:0;background:{RED};opacity:0;mix-blend-mode:screen"></div>'
     body += (f'<div id="{sid}-in" style="position:absolute;inset:0;background:#1a0d12;opacity:0">'
              f'<div style="position:absolute;left:0;right:0;top:1380px;height:540px;background:#24141a"></div>'
-             f'<div id="{sid}-fwrap" style="position:absolute;left:260px;top:780px;width:560px;height:1045px">'
+             f'<div id="{sid}-fwrap" style="position:absolute;left:260px;top:930px;width:560px;height:1045px">'
              + char(f"{sid}-faraz", "miya_darr", 0, 0, 560, "transform:rotate(-80deg)") + '</div>' +
              f'<div id="{sid}-wrist" style="position:absolute;left:240px;top:250px;width:600px;height:600px;border-radius:50%;overflow:hidden;'
              f'background:#2a1a20;border:10px solid {RED};box-shadow:0 0 60px rgba(255,46,63,.6);opacity:0">'
@@ -292,7 +292,7 @@ def scene_andar(sid):
     body = svgbg(f"{sid}-bg", bedroom())
     body += f'<div id="{sid}-cam" style="position:absolute;inset:0">'
     body += char(f"{sid}-saaya", "bhoot_shaitani", 420, 300, 640, "opacity:0")
-    body += char(f"{sid}-sana", "biwi_darr", 60, 990, 520)
+    body += char(f"{sid}-sana", "biwi_darr", 60, 1100, 520)
     body += (f'<div id="{sid}-clock" style="position:absolute;left:0;right:0;top:330px;text-align:center;font:800 120px Poppins;color:{RED};'
              f'text-shadow:0 0 30px {RED}">3:13</div>')
     body += '</div>' + vignette(f"{sid}-vig")
@@ -327,18 +327,101 @@ def scene_cta(sid):
           f'tl.fromTo("#{sid}-handle",{{opacity:0}},{{opacity:1,duration:.3}},{t2+1.1:.2f});\n')
     return body, js
 
+
+# ---- per-scene cut lists, pop words, flashes, time stamps ----
+def face(x, y, w):
+    return (x + w * .5, y + w * 1120 / 600 * .268)
+
+_l = lambda x, y, w: face(x, y, w)
+EXTRA = {
+ "hook": {"stamp": "RAAT 3:13 AM", "shots": [(0, 1.0, 540, 900), (LF(0, "hook", .42), 1.9, 540, 960), (LF(0, "hook", .72), 2.0, *_l(40, 1020, 420))],
+          "pops": [(LF(0, "hook", .86), "JAAN")]},
+ "gali": {"stamp": "RAAT 10:40 PM", "shots": [(0, 1.0, 540, 1000), (LF(1, "gali", .12), 2.0, *_l(30, 640, 520)), (LF(1, "gali", .62), 1.15, 540, 1050),
+          (L(2, "gali"), 2.0, *_l(560, 660, 500)), (LF(2, "gali", .6), 1.0, 540, 1000), (L(3, "gali"), 2.2, *_l(30, 640, 520)), (LF(3, "gali", .7), 1.0, 540, 1000)],
+          "pops": [(LF(2, "gali", .25), "MANA")]},
+ "baba": {"stamp": "SHEHAR SE BAHAR", "shots": [(0, 1.0, 540, 1000), (LF(4, "baba", .5), 2.0, *_l(190, 420, 700)), (L(5, "baba"), 2.3, 190, 1450),
+          (LF(5, "baba", .56), 1.7, 260, 1430), (LF(5, "baba", .87), 1.7, 805, 1445)],
+          "pops": [(LF(5, "baba", .6), "BAAL"), (LF(5, "baba", .9), "TASVEER")], "flashes": [(0, "#ff6a1a", .35)]},
+ "clock": {"stamp": "TEEN DIN BAAD", "shots": [(0, 1.35, 540, 1300), (LF(6, "clock", .3), 2.2, *_l(80, 900, 470)), (LF(6, "clock", .55), 1.9, 660, 1085), (LF(6, "clock", .85), 1.35, 540, 1300)],
+          "pops": [(LF(6, "clock", .02), "1"), (LF(6, "clock", .1), "2"), (LF(6, "clock", .18), "3")], "pop_size": 240, "pop_y": 390, "pop_font": "800 {sz}px/1 Poppins"},
+ "voice": {"stamp": "RAAT 3:13 AM", "shots": [(0, 1.9, 750, 600), (L(8, "voice"), 2.4, *_l(90, 960, 560))], "flashes": [0.0, L(8, "voice")]},
+ "takiya": {"stamp": "SUBAH 7:05 AM", "shots": [(0, 2.0, *_l(520, 300, 520)), (LF(9, "takiya", .3), 1.0, 540, 1000), (LF(9, "takiya", .5), 2.0, 540, 1240)],
+           "pops": [(LF(9, "takiya", .55), "KAALA TAWEEZ")], "pop_size": 96, "pop_y": 560},
+ "aag": {"shots": [(0, 1.0, 540, 1000), (LF(10, "aag", .5), 1.25, 540, 1600)], "pops": [(LF(10, "aag", .45), "AAG")], "flashes": [(0, "#ff6a1a", .45)]},
+ "cheekh": {"stamp": "USI WAQT", "pops": [(LF(11, "cheekh", .72), "CHEEKH!")], "flashes": [(LF(11, "cheekh", .72), "#ff2e3f", .7), L(12, "cheekh"), L(13, "cheekh")]},
+ "andar": {"stamp": "RAAT 3:13 AM", "shots": [(0, 1.0, 540, 1000), (LF(14, "andar", .3), 2.2, *_l(60, 1100, 520)), (LF(14, "andar", .62), 1.0, 540, 1000),
+           (LF(14, "andar", .62) + 1.4, 2.0, *_l(420, 300, 640))], "pops": [(LF(14, "andar", .9), "ANDAR")],
+           "flashes": [LF(14, "andar", .62), LF(14, "andar", .62) + 1.4]},
+ "cta": {"flashes": [LF(15, "cta", .62)]},
+}
+
 BUILDERS = {"hook": scene_hook, "gali": scene_gali, "baba": scene_baba, "clock": scene_clock, "voice": scene_voice,
             "takiya": scene_takiya, "aag": scene_aag, "cheekh": scene_cheekh, "andar": scene_andar, "cta": scene_cta}
 
+# ---- reel-style cutting: hard cuts between framings, slow drift inside each shot ----
+def frame_xy(s, fx, fy):
+    tx = min(0, max(W - W * s, W / 2 - fx * s))
+    ty = min(0, max(H - H * s, H * .42 - fy * s))
+    return round(tx, 1), round(ty, 1)
+
+def cuts_js(sid, shots):
+    """shots: [(t, scale, focus_x, focus_y)] -> hard cut to each framing, then a slow 5% push"""
+    js = f'tl.set("#{sid}-cam",{{transformOrigin:"0 0"}},0);\n'
+    d = B[sid][1]
+    shots = sorted(shots)
+    for k, (t, sc, fx, fy) in enumerate(shots):
+        t = max(0, t)
+        nxt = shots[k + 1][0] if k + 1 < len(shots) else d
+        tx, ty = frame_xy(sc, fx, fy)
+        sc2 = sc * 1.05
+        tx2, ty2 = frame_xy(sc2, fx, fy)
+        js += f'tl.set("#{sid}-cam",{{scale:{sc},x:{tx},y:{ty}}},{t:.3f});\n'
+        js += f'tl.to("#{sid}-cam",{{scale:{sc2:.3f},x:{tx2},y:{ty2},duration:{max(.1, nxt - t - .02):.3f},ease:"none"}},{t:.3f});\n'
+    return js
+
+def flash_js(sid, t, color="#fff", peak=.55):
+    return (f'tl.set("#{sid}-fx",{{background:"{color}",opacity:{peak}}},{t:.3f});\n'
+            f'tl.to("#{sid}-fx",{{opacity:0,duration:.22,ease:"power2.out"}},{t + .066:.3f});\n')
+
+def pop_js(sid, k, t, hold=.7):
+    return (f'tl.fromTo("#{sid}-pop{k}",{{opacity:0,scale:1.6}},{{opacity:1,scale:1,duration:.14,ease:"expo.out"}},{t:.3f});\n'
+            f'tl.to("#{sid}-pop{k}",{{opacity:0,scale:.9,duration:.12,ease:"power2.in"}},{t + hold:.3f});\n')
+
 def write_scene(sid, body, js):
     s, d = B[sid]
+    keep = []
+    for line in js.splitlines():
+        if re.match(r'tl\.fromTo\("#\w+-cam",\{scale', line):
+            continue  # old slow camera move -> replaced by cuts
+        if re.match(r'tl\.to\("#\w+-cam",\{x:', line):
+            line = line.replace(f'"#{sid}-cam"', f'"#{sid}-shk"')  # shakes move the outer wrapper
+        keep.append(line)
+    js = "\n".join(keep) + "\n"
+    ex = EXTRA.get(sid, {})
+    over = ""
+    if ex.get("shots") and f'id="{sid}-cam"' in body:
+        js += cuts_js(sid, ex["shots"])
+    for k, (t, word) in enumerate(ex.get("pops", [])):
+        over += (f'<div id="{sid}-pop{k}" style="position:absolute;left:0;right:0;top:{ex.get("pop_y", 640)}px;text-align:center;'
+                 f'font:{ex.get("pop_font", "900 {sz}px/1 \'Cinzel Decorative\'").format(sz=ex.get("pop_size", 150))};color:{RED};-webkit-text-stroke:4px #000;paint-order:stroke fill;'
+                 f'text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">{word}</div>')
+        js += pop_js(sid, k, t)
+    for t in ex.get("flashes", []):
+        js += flash_js(sid, t[0], *t[1:]) if isinstance(t, tuple) else flash_js(sid, t)
+    if ex.get("stamp"):
+        over += (f'<div id="{sid}-stamp" style="position:absolute;left:70px;top:210px;font:600 34px Poppins;letter-spacing:.08em;'
+                 f'color:{IVORY};opacity:.85;text-shadow:0 2px 8px #000">{ex["stamp"]}</div>')
+    over += f'<div id="{sid}-fx" data-layout-ignore style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>'
     html = f"""<template>
 <style>{FONTFACE}
 #root{{position:absolute;inset:0;overflow:hidden;background:#07040a}}
 </style>
 <div id="root" data-composition-id="{sid}" data-width="{W}" data-height="{H}" data-layout-allow-overflow data-layout-allow-overlap>
 <div id="{sid}-stage" class="clip" data-start="0" data-duration="{d}" style="position:absolute;inset:0">
+<div id="{sid}-shk" style="position:absolute;inset:0">
 {body}
+</div>
+{over}
 </div>
 </div>
 <script>

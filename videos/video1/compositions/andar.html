@@ -7,7 +7,8 @@
 #root{position:absolute;inset:0;overflow:hidden;background:#07040a}
 </style>
 <div id="root" data-composition-id="andar" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
-<div id="andar-stage" class="clip" data-start="0" data-duration="13.36" style="position:absolute;inset:0">
+<div id="andar-stage" class="clip" data-start="0" data-duration="9.194" style="position:absolute;inset:0">
+<div id="andar-shk" style="position:absolute;inset:0">
 <svg id="andar-bg" viewBox="0 0 1080 1920" width="1080" height="1920" style="position:absolute;left:0;top:0;"><defs>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -16,24 +17,40 @@
 <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2226"/><stop offset="1" stop-color="#120a0c"/></linearGradient>
 <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d58b"/><stop offset=".55" stop-color="#d9a84e"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
 <radialGradient id="bgr" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#4a0d18"/><stop offset=".55" stop-color="#1c060b"/><stop offset="1" stop-color="#070304"/></radialGradient>
-</defs><rect width="1080" height="1920" fill="#0c0a16"/><rect x="560" y="330" width="380" height="520" fill="#1d2a4a"/><rect x="560" y="330" width="380" height="520" fill="none" stroke="#2a2036" stroke-width="22"/><line x1="750" y1="330" x2="750" y2="850" stroke="#2a2036" stroke-width="14"/><line x1="560" y1="590" x2="940" y2="590" stroke="#2a2036" stroke-width="14"/><circle cx="840" cy="440" r="56" fill="#f3e9dc" opacity=".85" filter="url(#glow)"/><rect x="0" y="1380" width="1080" height="540" fill="#140f1e"/><rect x="60" y="1240" width="620" height="260" rx="20" fill="#3a2a40"/><rect x="80" y="1200" width="200" height="90" rx="40" fill="#e9e0d4"/></svg><div id="andar-cam" style="position:absolute;inset:0"><img id="andar-saaya" src="assets/chars/bhoot_shaitani.png" alt="" style="position:absolute;left:420px;top:300px;width:640px;height:1195px;opacity:0"><img id="andar-sana" src="assets/chars/biwi_darr.png" alt="" style="position:absolute;left:60px;top:990px;width:520px;height:971px;"><div id="andar-clock" style="position:absolute;left:0;right:0;top:330px;text-align:center;font:800 120px Poppins;color:#ff2e3f;text-shadow:0 0 30px #ff2e3f">3:13</div></div><div id="andar-vig" data-layout-ignore style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)"></div>
+</defs><rect width="1080" height="1920" fill="#0c0a16"/><rect x="560" y="330" width="380" height="520" fill="#1d2a4a"/><rect x="560" y="330" width="380" height="520" fill="none" stroke="#2a2036" stroke-width="22"/><line x1="750" y1="330" x2="750" y2="850" stroke="#2a2036" stroke-width="14"/><line x1="560" y1="590" x2="940" y2="590" stroke="#2a2036" stroke-width="14"/><circle cx="840" cy="440" r="56" fill="#f3e9dc" opacity=".85" filter="url(#glow)"/><rect x="0" y="1380" width="1080" height="540" fill="#140f1e"/><rect x="60" y="1240" width="620" height="260" rx="20" fill="#3a2a40"/><rect x="80" y="1200" width="200" height="90" rx="40" fill="#e9e0d4"/></svg><div id="andar-cam" style="position:absolute;inset:0"><img id="andar-saaya" src="assets/chars/bhoot_shaitani.png" alt="" style="position:absolute;left:420px;top:300px;width:640px;height:1195px;opacity:0"><img id="andar-sana" src="assets/chars/biwi_darr.png" alt="" style="position:absolute;left:60px;top:1100px;width:520px;height:971px;"><div id="andar-clock" style="position:absolute;left:0;right:0;top:330px;text-align:center;font:800 120px Poppins;color:#ff2e3f;text-shadow:0 0 30px #ff2e3f">3:13</div></div><div id="andar-vig" data-layout-ignore style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%)"></div>
+</div>
+<div id="andar-pop0" style="position:absolute;left:0;right:0;top:640px;text-align:center;font:900 150px/1 'Cinzel Decorative';color:#ff2e3f;-webkit-text-stroke:4px #000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,46,63,.8);opacity:0">ANDAR</div><div id="andar-stamp" style="position:absolute;left:70px;top:210px;font:600 34px Poppins;letter-spacing:.08em;color:#f3e9dc;opacity:.85;text-shadow:0 2px 8px #000">RAAT 3:13 AM</div><div id="andar-fx" data-layout-ignore style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>
 </div>
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
 tl.fromTo("#andar-clock",{opacity:0},{opacity:1,duration:.2},0.1);
-tl.to("#andar-clock",{opacity:0,duration:.3},7.69);
-tl.fromTo("#andar-saaya",{opacity:0,y:40},{opacity:.92,y:0,duration:1.6,ease:"power2.inOut"},8.09);
-tl.fromTo("#andar-cam",{scale:1},{scale:1.2,duration:13.36,ease:"power1.in",transformOrigin:"55% 40%"},0);
-tl.to("#andar-cam",{x:10.0,y:-5.0,duration:0.04,ease:"none"},9.687);
-tl.to("#andar-cam",{x:-8.8,y:4.4,duration:0.04,ease:"none"},9.727);
-tl.to("#andar-cam",{x:7.5,y:-3.8,duration:0.04,ease:"none"},9.767);
-tl.to("#andar-cam",{x:-6.2,y:3.1,duration:0.04,ease:"none"},9.807);
-tl.to("#andar-cam",{x:5.0,y:-2.5,duration:0.04,ease:"none"},9.847);
-tl.to("#andar-cam",{x:-3.8,y:1.9,duration:0.04,ease:"none"},9.887);
-tl.to("#andar-cam",{x:2.5,y:-1.2,duration:0.04,ease:"none"},9.927);
-tl.to("#andar-cam",{x:-1.2,y:0.6,duration:0.04,ease:"none"},9.967);
-tl.to("#andar-cam",{x:0,y:0,duration:0.04,ease:"none"},10.007);
+tl.to("#andar-clock",{opacity:0,duration:.3},5.32);
+tl.fromTo("#andar-saaya",{opacity:0,y:40},{opacity:.92,y:0,duration:1.6,ease:"power2.inOut"},5.72);
+tl.to("#andar-shk",{x:10.0,y:-5.0,duration:0.04,ease:"none"},7.321);
+tl.to("#andar-shk",{x:-8.8,y:4.4,duration:0.04,ease:"none"},7.361);
+tl.to("#andar-shk",{x:7.5,y:-3.8,duration:0.04,ease:"none"},7.401);
+tl.to("#andar-shk",{x:-6.2,y:3.1,duration:0.04,ease:"none"},7.441);
+tl.to("#andar-shk",{x:5.0,y:-2.5,duration:0.04,ease:"none"},7.481);
+tl.to("#andar-shk",{x:-3.8,y:1.9,duration:0.04,ease:"none"},7.521);
+tl.to("#andar-shk",{x:2.5,y:-1.2,duration:0.04,ease:"none"},7.561);
+tl.to("#andar-shk",{x:-1.2,y:0.6,duration:0.04,ease:"none"},7.601);
+tl.to("#andar-shk",{x:0,y:0,duration:0.04,ease:"none"},7.641);
+tl.set("#andar-cam",{transformOrigin:"0 0"},0);
+tl.set("#andar-cam",{scale:1.0,x:0,y:0},0.000);
+tl.to("#andar-cam",{scale:1.050,x:-27.0,y:-96.0,duration:2.903,ease:"none"},0.000);
+tl.set("#andar-cam",{scale:2.2,x:-164.0,y:-2185.9},2.923);
+tl.to("#andar-cam",{scale:2.310,x:-199.2,y:-2335.5,duration:2.778,ease:"none"},2.923);
+tl.set("#andar-cam",{scale:1.0,x:0,y:0},5.721);
+tl.to("#andar-cam",{scale:1.050,x:-27.0,y:-96.0,duration:1.380,ease:"none"},5.721);
+tl.set("#andar-cam",{scale:2.0,x:-940.0,y:-433.9},7.121);
+tl.to("#andar-cam",{scale:2.100,x:-1014.0,y:-496.0,duration:2.053,ease:"none"},7.121);
+tl.fromTo("#andar-pop0",{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.14,ease:"expo.out"},8.170);
+tl.to("#andar-pop0",{opacity:0,scale:.9,duration:.12,ease:"power2.in"},8.870);
+tl.set("#andar-fx",{background:"#fff",opacity:0.55},5.721);
+tl.to("#andar-fx",{opacity:0,duration:.22,ease:"power2.out"},5.787);
+tl.set("#andar-fx",{background:"#fff",opacity:0.55},7.121);
+tl.to("#andar-fx",{opacity:0,duration:.22,ease:"power2.out"},7.187);
 
 window.__timelines["andar"] = tl;
 </script>
