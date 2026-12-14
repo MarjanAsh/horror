@@ -1320,5 +1320,16 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "ea63ddfd-8802-4b36-9078-a59016c4bbe5",
+      "completedAt": 1797269471361,
+      "output": "/home/user/horror/videos/video1-ill/video1-taweez-part1-illustrated.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
 }
