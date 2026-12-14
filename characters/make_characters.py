@@ -11,7 +11,12 @@ def face_parts(expr, cx=150, cy=150, eye_dx=30, pupil="#1d1d1d", extra=""):
     lx, rx = cx - eye_dx, cx + eye_dx
     s = []
     # eyes
-    if expr == "hasna":
+    if expr == "shaitani":
+        for x in (lx, rx):
+            s.append(f'<path d="M{x-17},{cy-2} Q{x},{cy-12} {x+17},{cy-2} Q{x},{cy+12} {x-17},{cy-2}Z" fill="#fff" stroke="{INK}" stroke-width="3"/>')
+            s.append(f'<circle cx="{x}" cy="{cy-1}" r="6" fill="{pupil}"/>')
+            s.append(f'<path d="M{x-19},{cy-6} Q{x},{cy-14} {x+19},{cy-6}" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>')
+    elif expr == "hasna":
         for x in (lx, rx):
             s.append(f'<path d="M{x-15},{cy+4} Q{x},{cy-16} {x+15},{cy+4}" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>')
     else:
@@ -24,7 +29,7 @@ def face_parts(expr, cx=150, cy=150, eye_dx=30, pupil="#1d1d1d", extra=""):
             s.append(f'<circle cx="{px}" cy="{cy+2}" r="{pr}" fill="{pupil}"/>')
             s.append(f'<circle cx="{px+2.5}" cy="{cy-1}" r="{max(1.5,pr/3)}" fill="#fff"/>')
     # brows
-    if expr == "gussa":
+    if expr in ("gussa", "shaitani"):
         s.append(f'<path d="M{lx-18},{cy-30} L{lx+14},{cy-20}" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>')
         s.append(f'<path d="M{rx+18},{cy-30} L{rx-14},{cy-20}" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>')
     elif expr == "darr":
@@ -49,6 +54,9 @@ def face_parts(expr, cx=150, cy=150, eye_dx=30, pupil="#1d1d1d", extra=""):
         s.append(f'<ellipse cx="{cx}" cy="{my+19}" rx="9" ry="5" fill="#e8636f"/>')
     elif expr == "darr":
         s.append(f'<ellipse cx="{cx}" cy="{my+6}" rx="10" ry="14" fill="#7a1f2b" stroke="{INK}" stroke-width="3"/>')
+    elif expr == "shaitani":
+        s.append(f'<path d="M{cx-32},{my-8} Q{cx},{my+30} {cx+32},{my-8} Q{cx},{my+8} {cx-32},{my-8}Z" fill="#fff" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>')
+        s.append("".join(f'<path d="M{cx+d},{my+2} L{cx+d},{my+12}" stroke="{INK}" stroke-width="2"/>' for d in (-16,-6,4,14)))
     elif expr == "gussa":
         s.append(f'<path d="M{cx-18},{my+8} Q{cx},{my-4} {cx+18},{my+8}" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
     return "".join(s) + extra
@@ -140,8 +148,32 @@ def saas(expr):
     wrinkles = '<path d="M92,182 q6,6 4,12" stroke="#8a5a3a" stroke-width="2" fill="none"/><path d="M208,182 q-6,6 -4,12" stroke="#8a5a3a" stroke-width="2" fill="none"/>'
     return dupatta + body(skin, "#5E7D4A", "#E3D9C6", accent="#8B2E3C") + head_base(skin) + hair + face_parts(expr) + wrinkles + glasses + fx(expr)
 
-CHARS = {"biwi": biwi, "miya": miya, "bhoot": bhoot, "saas": saas}
+
+def jadugar(expr):
+    """Kala jadu wala baba: hooded robe, kohl eyes, red pupils, putla (voodoo doll) in hand."""
+    skin = "#B07A52"
+    hood_back = '<path d="M52,215 Q40,36 150,28 Q260,36 248,215 L258,270 Q150,248 42,270Z" fill="#1a1216" stroke="#1d1d1d" stroke-width="3"/>'
+    cloak = ('<path d="M92,236 Q150,220 208,236 L252,540 Q150,558 48,540Z" fill="#22161c" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round"/>'
+             '<path d="M138,240 L130,548 L170,548 L162,240Z" fill="#5b0f1a"/>'
+             '<path d="M96,250 L40,400 L84,414 L118,300Z" fill="#22161c" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round"/>'
+             '<path d="M204,250 L260,400 L216,414 L182,300Z" fill="#22161c" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round"/>'
+             f'<circle cx="62" cy="410" r="16" fill="{skin}" stroke="#1d1d1d" stroke-width="3"/><circle cx="238" cy="410" r="16" fill="{skin}" stroke="#1d1d1d" stroke-width="3"/>'
+             '<circle cx="56" cy="404" r="5" fill="#d4a24c" stroke="#1d1d1d" stroke-width="1.5"/><circle cx="56" cy="404" r="2.4" fill="#d62839"/>')
+    doll = ('<g transform="translate(238,372)"><circle cx="0" cy="-14" r="14" fill="#b08a5a" stroke="#1d1d1d" stroke-width="2.5"/>'
+            '<path d="M-6,-18 l5,5 m0,-5 l-5,5 M2,-18 l5,5 m0,-5 l-5,5" stroke="#1d1d1d" stroke-width="2"/>'
+            '<path d="M-22,4 L22,4 L22,14 L8,14 L8,40 L-8,40 L-8,14 L-22,14Z" fill="#b08a5a" stroke="#1d1d1d" stroke-width="2.5" stroke-linejoin="round"/>'
+            '<path d="M-14,-40 L-4,-16 M12,-6 L2,10 M-18,22 L-2,22" stroke="#9aa3ad" stroke-width="2.5"/>'
+            '<circle cx="-14" cy="-40" r="4" fill="#d62839"/><circle cx="12" cy="-6" r="4" fill="#d62839"/><circle cx="-18" cy="22" r="4" fill="#d62839"/></g>')
+    beard = ('<path d="M82,168 Q86,296 150,306 Q214,296 218,168 Q204,214 150,214 Q96,214 82,168Z" fill="#cfcfcf" stroke="#1d1d1d" stroke-width="3"/>'
+             '<path d="M124,190 Q150,176 176,190 Q150,198 124,190Z" fill="#bdbdbd" stroke="#1d1d1d" stroke-width="2"/>')
+    kohl = '<path d="M104,170 Q120,178 136,170" stroke="#000" stroke-width="5" fill="none"/><path d="M164,170 Q180,178 196,170" stroke="#000" stroke-width="5" fill="none"/>'
+    hood_front = ('<path d="M72,176 Q66,58 150,54 Q234,58 228,176" fill="none" stroke="#2c1f26" stroke-width="22" stroke-linecap="round"/>'
+                  '<ellipse cx="150" cy="96" rx="68" ry="26" fill="#000" opacity=".35"/>')
+    return hood_back + cloak + head_base(skin) + beard + face_parts(expr, pupil="#d62839") + kohl + hood_front + doll + fx(expr)
+
+CHARS = {"biwi": biwi, "miya": miya, "bhoot": bhoot, "saas": saas, "jadugar": jadugar}
 EXPRS = ["normal", "darr", "hasna", "gussa"]
+EXTRA = {"jadugar": ["shaitani"], "bhoot": ["shaitani"]}
 
 def svg(inner):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">{inner}</svg>'
@@ -149,7 +181,7 @@ def svg(inner):
 if __name__ == "__main__":
     os.makedirs(os.path.join(OUT, "svg"), exist_ok=True)
     for name, fn in CHARS.items():
-        for e in EXPRS:
+        for e in EXPRS + EXTRA.get(name, []):
             with open(os.path.join(OUT, "svg", f"{name}_{e}.svg"), "w") as f:
                 f.write(svg(fn(e)))
-    print("written", len(CHARS) * len(EXPRS), "svgs")
+    print("written svgs")

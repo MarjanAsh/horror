@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="preconnect" href="https://fonts.gstatic.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@900&family=Noto+Nastaliq+Urdu:wght@700&family=Poppins:wght@600;800&display=block" rel="stylesheet"><style>html,body{margin:0;background:transparent}</style></head><body><svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150"><defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="smoke" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2226"/><stop offset="1" stop-color="#120a0c"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d58b"/><stop offset=".55" stop-color="#d9a84e"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+<radialGradient id="bgr" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#4a0d18"/><stop offset=".55" stop-color="#1c060b"/><stop offset="1" stop-color="#070304"/></radialGradient>
+</defs><circle cx="75" cy="75" r="72" fill="#0b0507" opacity=".9" stroke="#ff2e3f" stroke-width="4"/>
+<g transform="translate(5,12) scale(0.35)">
+ <ellipse cx="200" cy="240" rx="150" ry="170" fill="#ff2e3f" opacity=".35" filter="url(#softglow)"/>
+ <path d="M120,0 Q150,90 200,118 M280,0 Q250,90 200,118" stroke="#1d0205" stroke-width="16" fill="none" stroke-linecap="round"/>
+ <path d="M120,0 Q150,90 200,118 M280,0 Q250,90 200,118" stroke="#c4121f" stroke-width="10" fill="none" stroke-linecap="round"/>
+ <path d="M120,0 Q150,90 200,118" stroke="#ff6b6b" stroke-width="2" stroke-dasharray="6 10" fill="none"/>
+ <g transform="rotate(-6 200 240)">
+  <circle cx="200" cy="124" r="16" fill="#c4121f" stroke="#1d0205" stroke-width="4"/>
+  <rect x="108" y="130" width="184" height="236" rx="28" fill="url(#leather)" stroke="#000" stroke-width="5"/>
+  <rect x="124" y="146" width="152" height="204" rx="18" fill="none" stroke="url(#gold)" stroke-width="5" stroke-dasharray="12 8"/>
+  <g transform="translate(200,250)">
+   <circle r="66" fill="none" stroke="#ff2e3f" stroke-width="3" opacity=".55"/>
+   <circle cx="0" cy="-78" r="6" fill="#ff2e3f"/><circle cx="0" cy="82" r="6" fill="#ff2e3f"/><circle cx="-82" cy="4" r="6" fill="#ff2e3f"/><circle cx="82" cy="4" r="6" fill="#ff2e3f"/>
+   <path d="M0,44 C-76,0 -60,-60 0,-30 C60,-60 76,0 0,44Z" fill="#5e0610" stroke="#ff2e3f" stroke-width="7" filter="url(#glow)"/>
+   <path d="M-4,-26 L8,-8 L-6,6 L6,22 L0,40" fill="none" stroke="#0b0304" stroke-width="7" stroke-linejoin="round"/>
+   <path d="M-4,-26 L8,-8 L-6,6 L6,22 L0,40" fill="none" stroke="#ff2e3f" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+ </g>
+</g></svg></body></html>

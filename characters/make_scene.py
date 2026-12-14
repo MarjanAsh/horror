@@ -42,19 +42,7 @@ scene = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" widt
  <text x="540" y="1640" fill="#fff">Ye... ye <tspan fill="#e03131">bhoot</tspan></text>
  <text x="540" y="1740" fill="#fff">ne khaya hai.</text>
 </g>
-<text x="1030" y="1880" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#fff" opacity=".6">@miyabiwiaurbhoot</text>
+<text x="1030" y="1880" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#fff" opacity=".6">@ishqkataweez</text>
 </svg>'''
 open(os.path.join(D, "scene_m1.svg"), "w").write(scene)
 
-# Channel avatar (round profile picture)
-from make_characters import biwi
-avatar = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
-<defs><radialGradient id="bg" cx=".5" cy=".35" r=".7"><stop offset="0" stop-color="#2c3d66"/><stop offset="1" stop-color="#0d1220"/></radialGradient>
-<clipPath id="c"><circle cx="400" cy="400" r="400"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="800" height="800" fill="url(#bg)"/>
-<circle cx="400" cy="250" r="120" fill="#f4eccb" opacity=".9"/>
-{place(bhoot("hasna"), 250, 40, 1.0)}
-{place(miya("darr"), 60, 250, 1.15)}
-{place(biwi("darr"), 395, 250, 1.15)}
-</g></svg>'''
-open(os.path.join(D, "avatar.svg"), "w").write(avatar)

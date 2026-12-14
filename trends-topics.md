@@ -1,3 +1,5 @@
+> **Update:** Channel ka naam ab **Ishq Ka Taweez** (@ishqkataweez) hai: relationship, horror aur kala jadu. Naya description, branding aur naye topics `brand/youtube-kit.md` mein hain. Neeche ka trend data ab bhi kaam ka hai.
+
 # Trends, Topics aur Channel Naam
 
 *Research ki tareekh: 14 December 2026*
