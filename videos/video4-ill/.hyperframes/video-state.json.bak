@@ -368,10 +368,33 @@
   },
   "snapshots": {
     "latest": {
-      "revision": null,
-      "id": "e455223f-9c4b-4868-9086-a5f84297307d-31"
+      "revision": "5bc05b8e-8d11-4b8d-bdf9-6ad1ed28301e",
+      "id": "74c5368e-420f-4f83-aeb3-8bc0853e1089-0"
     },
-    "revisions": {},
+    "revisions": {
+      "5bc05b8e-8d11-4b8d-bdf9-6ad1ed28301e": [
+        {
+          "scope": "full",
+          "id": "74c5368e-420f-4f83-aeb3-8bc0853e1089-0",
+          "image": "/tmp/claude-0/s/507081822697/scratchpad/p4/snap2/frame-00-at-65s.png",
+          "time": 65,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797333506666,
+          "contentHash": "5793ab9d265b8d6d499d50f9ffe9e6d9e4fce6735f6b237bcfd43d8929791522",
+          "revision": "5bc05b8e-8d11-4b8d-bdf9-6ad1ed28301e",
+          "inputFingerprint": "69c18f8f5d38b7c8bf95444d58afd7b1c62048e89a7c80c540fefbbc04a7e776",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
     "unversioned": [
       {
         "scope": "full",
