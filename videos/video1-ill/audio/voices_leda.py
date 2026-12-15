@@ -18,11 +18,12 @@ import numpy as np, parselmouth
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-SRC = os.path.join(ROOT, "..", "video1", "audio", "voice_slow")
+SRC = os.path.join(ROOT, "..", "video1", "audio", "voice_whisper")
 SR = 48000
-TEMPO = 1.35
+TEMPO = 1.0
 TARGET = 182.0
-PITCH = {11: 257.0, 12: 242.0, 14: 247.0}   # measured median pitch (Hz) of the off takes
+PITCH = {}   # measured median pitch (Hz) of any take that needs correcting (none in the whisper take)
+SHORTEN = False   # the whisper take is already at a natural pace; keep its pauses
 MAXGAP, KEEPGAP, XF = 0.36, 0.26, 0.02
 LEAD, TAIL = 0.04, 0.12
 
@@ -90,12 +91,13 @@ timing = []
 os.makedirs(os.path.join(HERE, "voice"), exist_ok=True)
 for i in range(16):
     x = decode(os.path.join(SRC, f"l{i:02d}.wav"))
-    if i == 7:                                   # ghost call: untouched apart from trim + level
-        y = x
+    if i == 7:                                   # ghost call: a soft echo, nothing else
+        y = ff(x, "apad=pad_dur=0.5,aecho=0.8:0.6:90|180:0.25|0.12")
     else:
-        y = shorten_pauses(x)
+        y = shorten_pauses(x) if SHORTEN else x
         r = TARGET / PITCH[i] if i in PITCH else 1.0
-        y = ff(y, f"rubberband=tempo={TEMPO}:pitch={r:.4f}:formant=preserved:pitchq=quality:transients=smooth:detector=soft")
+        if TEMPO != 1.0 or r != 1.0:
+            y = ff(y, f"rubberband=tempo={TEMPO}:pitch={r:.4f}:formant=preserved:pitchq=quality:transients=smooth:detector=soft")
     a, b = edges(y)
     a = max(0, a - LEAD); b = min(len(y) / SR, b + TAIL)
     y = y[int(a * SR):int(b * SR)]

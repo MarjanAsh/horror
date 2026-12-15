@@ -90,8 +90,14 @@ mix = voice * 1.0 + amb + sfx * .55
 mix /= max(1e-6, np.abs(mix).max()) / .89
 tmp = os.path.join(HERE, "mix_raw.wav")
 open(tmp + ".f32", "wb").write(mix.astype(np.float32).tobytes())
+# two steps: measure, then one gain to -15 LUFS with a peak limiter (single-pass loudnorm fell short
+# on the whisper voice, whose peaks sit far above its average level)
+import re
+meas = subprocess.run(["ffmpeg", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", tmp + ".f32", "-af", "pan=stereo|c0=c0|c1=c0,ebur128",
+                       "-f", "null", "-"], capture_output=True, text=True).stderr
+gain = -15.0 - float(re.findall(r"I:\s+(-?[\d.]+) LUFS", meas)[-1])
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", tmp + ".f32",
-                "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "2",
+                "-af", f"pan=stereo|c0=c0|c1=c0,volume={gain:.2f}dB,alimiter=limit=0.80:attack=3:release=60:level=false", "-ar", str(SR),
                 os.path.join(ROOT, "assets", "audio", "mix.wav")], check=True)
 os.remove(tmp + ".f32")
 print("mix ok", END)

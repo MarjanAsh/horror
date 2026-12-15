@@ -290,37 +290,36 @@
           "data-track-kind": "captions",
           "data-width": "1080",
           "data-height": "1920",
-          "data-hf-authored-duration": "77.0"
+          "data-hf-authored-duration": "69.55"
         },
         "sourceFile": "compositions/captions.html",
         "bbox": {
-          "x": 297.77,
+          "x": 293.97,
           "y": 1152,
-          "width": 484.45,
+          "width": 492.06,
           "height": 84
         },
-        "time": 38.5,
+        "time": 27.047,
         "rect": {
-          "left": 297.77,
+          "left": 293.97,
           "top": 1152,
-          "right": 782.22,
+          "right": 786.03,
           "bottom": 1236,
-          "width": 484.45,
+          "width": 492.06,
           "height": 84
         },
         "code": "outside_safe_zone",
         "severity": "warning",
-        "text": "Ek subah Ammi",
-        "message": "<div> \"Ek subah Ammi\" is outside the safe area: TikTok (right edge).",
+        "text": "Teen din baad...",
+        "message": "<div> \"Teen din baad...\" is outside the safe area: TikTok (right edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 38.5,
-        "lastSeen": 64.167,
-        "occurrences": 3,
+        "firstSeen": 27.047,
+        "lastSeen": 57.958,
+        "occurrences": 2,
         "heldMs": 0,
         "times": [
-          38.5,
-          55.611,
-          64.167
+          27.047,
+          57.958
         ]
       },
       {
@@ -329,16 +328,16 @@
         "sourceFile": "compositions/shots.html",
         "bbox": {
           "x": 216.89,
-          "y": 687.21,
+          "y": 686,
           "width": 646.22,
           "height": 230.19
         },
-        "time": 72.722,
+        "time": 65.686,
         "rect": {
           "left": 216.89,
-          "top": 687.21,
+          "top": 686,
           "right": 863.11,
-          "bottom": 917.4,
+          "bottom": 916.19,
           "width": 646.22,
           "height": 230.19
         },
@@ -347,28 +346,28 @@
         "text": "AWAAZ THI? KIS KI",
         "message": "<div> \"AWAAZ THI? KIS KI\" is outside the safe area: TikTok (right edge).",
         "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
-        "firstSeen": 72.722,
-        "lastSeen": 76.967,
+        "firstSeen": 65.686,
+        "lastSeen": 69.517,
         "occurrences": 2,
         "heldMs": 0,
         "times": [
-          72.722,
-          76.967
+          65.686,
+          69.517
         ]
       }
     ],
-    "duration": 77,
+    "duration": 69.55,
     "samples": [
-      4.278,
-      12.833,
-      21.389,
-      29.944,
-      38.5,
-      47.056,
-      55.611,
-      64.167,
-      72.722,
-      76.967
+      3.864,
+      11.592,
+      19.319,
+      27.047,
+      34.775,
+      42.503,
+      50.231,
+      57.958,
+      65.686,
+      69.517
     ],
     "transitionSamples": [],
     "transitionSamplesDropped": 0,
@@ -393,19 +392,45 @@
   "contrast": {
     "ok": true,
     "errorCount": 0,
-    "warningCount": 0,
+    "warningCount": 1,
     "infoCount": 0,
-    "findings": [],
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.66:1; WCAG AA requires 3:1.",
+        "text": "Faraz",
+        "fg": "rgb(0,0,0)",
+        "bg": "rgb(105,74,66)",
+        "ratio": 2.66,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(160,160,160)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(30) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 512.9375,
+          "y": 1152,
+          "width": 172.5,
+          "height": 84
+        },
+        "time": 34.775,
+        "times": [
+          34.775
+        ]
+      }
+    ],
     "enabled": true,
     "samples": [
-      4.278,
-      21.389,
-      38.5,
-      55.611,
-      72.722
+      3.864,
+      19.319,
+      34.775,
+      50.231,
+      65.686
     ],
-    "checked": 7,
-    "passed": 7
+    "checked": 9,
+    "passed": 8
   },
   "craft": {
     "ok": true,
@@ -414,8 +439,8 @@
     "infoCount": 0,
     "findings": [],
     "enabled": true,
-    "step": 0.12899999999999778,
-    "samples": 599
+    "step": 0.125,
+    "samples": 557
   },
   "audio": {
     "ok": true,
