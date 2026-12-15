@@ -1,76 +1,82 @@
-# Upload copy — "Usne Mohabbat Ka Taweez Karwaya" Part 1 & Part 2
+# Upload copy (SEO) — "Mohabbat Ka Taweez" Part 1 & Part 2
+
+Keywords come from YouTube search suggestions (Pakistan, Dec 2026). Searched phrases used:
+"kala jadu horror story part 1/2/3", "horror story in urdu hindi", "horror story urdu",
+"bhoot ki kahani", "darawni kahani", "black magic story in urdu", "mohabbat ka taweez",
+"horror story animated in urdu", "horror shorts urdu", "urdu horror stories".
+
+SEO rules used:
+- Main keyword in the first ~40 characters of the title (Shorts shows only the start).
+- "Part 1 / Part 2" in the title: people search "kala jadu horror story part 2".
+- First 2 lines of the description carry the keywords in a normal sentence.
+- Only 5 hashtags (the first 3 show above the title; more than 15 makes YouTube ignore all).
+- Tags: exact searched phrases, under 500 characters.
+- No "real / sachi kahani" claim: the story is fiction.
+
+---
 
 ## PART 1
 
-**Title (YouTube Shorts)**
-Usne Mohabbat Ka Taweez Karwaya… 😨 Part 1 | Horror Story #shorts
-
-**Title (alternate)**
-Raat 3:13 Par Koi Mera Naam Pukarta Tha… | Taweez Horror Story Part 1
+**Title**
+Mohabbat Ka Taweez 😨 Kala Jadu Horror Story Part 1 | Horror Story in Urdu Hindi
 
 **Description**
-Faraz teen saal se mere peeche tha… maine mana kiya, to woh bas muskuraya aur chala gaya.
-Usi raat woh ek baba ke paas gaya — aur baba ne sirf do cheezein maangi: mere baal aur meri tasveer.
+Mohabbat Ka Taweez Part 1 — kala jadu horror story in Urdu Hindi. Ek animated darawni kahani: ek ladki, ek taweez aur raat 3:13 ki awaaz.
 
+Faraz teen saal se mere peeche tha… maine mana kiya, to woh bas muskuraya aur chala gaya.
+Usi raat woh ek baba ke paas gaya — baba ne sirf do cheezein maangi: mere baal aur meri tasveer.
 Teen din baad, har raat theek 3:13 par ek awaaz aati… "Sanaaa…"
-Ammi ne takiye ke neeche se kaala taweez nikaal kar jala diya…
+Ammi ne takiye ke neeche se kaala taweez nikaal kar aag mein jala diya…
 lekin taweez jalne ke baad bhi awaaz band nahi hui.
 
-Taweez to jal gaya tha… phir awaaz kis ki thi? 👀
-Apna jawab comment mein likho — Part 2 jald aa raha hai.
+Taweez to jal gaya tha… phir awaaz kis ki thi? 👀 Comment mein likho!
+▶️ Part 2 dekho: [Part 2 ka link]
 
-🔔 Follow / Subscribe karo @ishqkataweez — ishq, taweez aur dar ki kahaniyan.
+Agar aap ko horror story urdu, bhoot ki kahani, black magic story aur ishq + taweez wali kahaniyan pasand hain to @ishqkataweez ko subscribe / follow karo.
 
-#shorts #horrorstory #taweez #urduhorror #hindihorrorstory #kalajadu #scarystories #ishqkataweez
+#horrorstory #kalajadu #urduhorror #bhootkikahani #shorts
 
 **Pinned comment**
 Taweez jal chuka tha… to 3:13 par Sana ke kamre ke andar se awaaz kis ki thi? 🤔
-Apna guess comment karo 👇 sahi jawab Part 2 mein milega 🔥
+Apna guess likho 👇 jawab Part 2 mein hai 🔥 (Part 2 channel par hai)
 
 **Tags**
-horror story, urdu horror story, hindi horror story, taweez, kala jadu, black magic story, mohabbat ka taweez, love taweez, bhoot ki kahani, darawni kahani, scary story, horror shorts, animated horror story, pakistani horror story, 3:13 am, sana faraz, ishq ka taweez, ishqkataweez, horror story part 1, real horror story urdu
+mohabbat ka taweez, kala jadu horror story, kala jadu horror story part 1, horror story in urdu hindi, horror story urdu, horror story hindi urdu, bhoot ki kahani, darawni kahani, black magic story in urdu, horror story animated in urdu, horror shorts urdu, urdu horror stories, kala jadu ki kahani, taweez horror story, horror story part 1, ishqkataweez
 
 ---
 
 ## PART 2
 
-**Title (YouTube Shorts)**
-Taweez Ek Nahi… DO Bane The 😱 Part 2 | Horror Story #shorts
-
-**Title (alternate)**
-Woh Awaaz Meri Apni Thi… | Mohabbat Ka Taweez Part 2
+**Title**
+Mohabbat Ka Taweez Part 2 😱 Kala Jadu Horror Story | Horror Story in Urdu Hindi
 
 **Description**
+Mohabbat Ka Taweez Part 2 — kala jadu horror story in Urdu Hindi. Taweez ek nahi… DO bane the. Animated darawni kahani ka doosra hissa.
+
 Raat 3:13… awaaz meri almaari se aa rahi thi. Andar mera woh dupatta tha jo teen din se ghaib tha — laal dhaage mein lipta hua.
-
-Maulvi sahab ne dupatta dekha to unka chehra safaid pad gaya:
-"Beti… taweez ek nahi, DO bane the."
-Pehla jalne se jo cheez us mein qaid thi, woh azaad ho gayi… aur doosra Faraz ke paas tha.
-Ammi Faraz ke ghar gayin — par Faraz kal raat se ghar aaya hi nahi.
-
-Us raat phir kisi ne mera naam pukara…
-lekin is baar woh awaaz Faraz ki nahi thi. Woh meri APNI awaaz thi. 😨
+Maulvi sahab ne dekha to bole: "Beti… taweez ek nahi, DO bane the."
+Pehla jalne se jo cheez qaid thi, woh azaad ho gayi… aur doosra Faraz ke paas tha.
+Faraz kal raat se ghar nahi aaya… aur us raat jo awaaz mera naam pukar rahi thi, woh meri APNI thi. 😨
 
 Doosra taweez ab kis ke paas hai? Comment karo — Part 3 ke liye!
-▶️ Part 1 pehle dekho: [Part 1 ka link yahan lagayen]
+▶️ Part 1 pehle dekho: [Part 1 ka link]
 
-🔔 Follow / Subscribe karo @ishqkataweez — ishq, taweez aur dar ki kahaniyan.
+Agar aap ko horror story urdu, bhoot ki kahani, black magic story aur ishq + taweez wali kahaniyan pasand hain to @ishqkataweez ko subscribe / follow karo.
 
-#shorts #horrorstory #taweez #urduhorror #hindihorrorstory #kalajadu #scarystories #ishqkataweez
+#horrorstory #kalajadu #urduhorror #bhootkikahani #shorts
 
 **Pinned comment**
 Doosra taweez ab kis ke paas hai? 👀
-1️⃣ Faraz ke paas
-2️⃣ Sana ke andar
-3️⃣ Kisi teesre ke paas
+1️⃣ Faraz ke paas  2️⃣ Sana ke andar  3️⃣ Kisi teesre ke paas
 Number comment karo 👇 Part 3 jald aa raha hai 🔥
-(Part 1 nahi dekha? Channel par pehle woh dekho)
 
 **Tags**
-horror story, urdu horror story, hindi horror story, taweez, do taweez, kala jadu, black magic story, mohabbat ka taweez, maulvi sahab, bhoot ki kahani, darawni kahani, scary story, horror shorts, animated horror story, pakistani horror story, 3:13 am, apni awaaz, sana faraz, ishqkataweez, horror story part 2
+mohabbat ka taweez part 2, kala jadu horror story, kala jadu horror story part 2, horror story in urdu hindi, horror story urdu, horror story hindi urdu, bhoot ki kahani, darawni kahani, black magic story in urdu, horror story animated in urdu, horror shorts urdu, urdu horror stories, kala jadu ki kahani, do taweez, horror story part 2, ishqkataweez
 
 ---
 
 ## Instagram Reels
-Description + hashtags upar wale hi use karein (#shorts hata dein, #reels #reelsinstagram #horrorreels laga dein).
-Pinned comment bhi wahi chalega.
+- Caption: description ki pehli 2 lines + hook lines + "Part 2 / Part 3 ke liye follow karo".
+- Hashtags (5): #horrorstory #kalajadu #urduhorror #bhootkikahani #horrorreels
+- Instagram search reads the caption text, so keep "kala jadu horror story" and "horror story urdu" in the first line.
+- Pinned comment: same as YouTube.
