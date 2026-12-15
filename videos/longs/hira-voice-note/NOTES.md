@@ -1,0 +1,13 @@
+# Long video #1 — "Uska Aakhri Voice Note" (original story, ~8 min narration)
+
+Status: script done (`lines.json`, 76 lines: hook, 5 chapters). Narration pending.
+
+Voice rules (learned Dec 15 2026):
+- Same voice as the Shorts: gemini-3.8-flash-tts, voice Leda, the Part 2–3 STYLE sentence
+  (`style4.py`), one take per chunk.
+- A 20-line chunk (1,014 characters) came back 11 minutes long: the model followed the script for
+  ~60 s, then made up its own story and looped. So use chunks of about 10 lines (~500 characters,
+  ~1 min) and check every take with whisper + the script before keeping it (keep only if the
+  aligned characters are 85%+ of the chunk and the length is close to 6–7 s per 100 characters).
+- Chunks to make: 0-9, 10-19, 20-29, 30-39, 40-49, 50-59, 60-69, 70-75 (8 takes ≈ 1 day's free quota).
+- Ghost lines (Mehwish's voice notes/call, soft echo): 10, 15, 42, 52, 74.
