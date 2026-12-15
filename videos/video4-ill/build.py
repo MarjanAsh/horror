@@ -48,10 +48,10 @@ FONTFACE = """
 SHOTS = [
     (0,               "q10_third_taweez", 2.0,  461, 1000),
     (WT(0, 4),        "r01_maulvi_black", 1.0,  512, 768),
-    (T(1, 0),         "r01_maulvi_black", 1.6,  512, 600),
+    (T(1, 0),         "r01_maulvi_black", 1.6,  600, 500),
     (T(2, 0),         "r02_open_paper",   1.0,  512, 768),
-    (WT(2, 7),        "r02_open_paper",   1.6,  512, 800),
-    (T(3, 0),         "r02_open_paper",   2.0,  512, 820),
+    (WT(2, 7),        "r02_open_paper",   1.6,  444, 620),
+    (T(3, 0),         "r02_open_paper",   2.0,  440, 600),
     (WT(3, 7),        "s01_sana_fear",    1.0,  512, 700),
     (T(4, 0),         "s04_ammi_face",    1.0,  512, 700),
     (WT(4, 7),        "s04_ammi_face",    1.5,  512, 640),
@@ -59,25 +59,25 @@ SHOTS = [
     (WT(5, 4),        "q08_faraz_sorry",  1.0,  512, 820),
     (WT(5, 6),        "q08_faraz_sorry",  1.8,  250, 700),
     (T(6, 0),         "r03_flashback_pillow", 1.0, 512, 768),
-    (WT(6, 6),        "r03_flashback_pillow", 1.6, 512, 900),
+    (WT(6, 6),        "r03_flashback_pillow", 1.6, 640, 1100),
     (T(7, 0),         "s17_faraz_house",  1.0,  512, 768),
     (WT(7, 5),        "r04_mother_floor", 1.0,  512, 768),
-    (T(8, 0),         "r04_mother_floor", 1.6,  512, 800),
+    (T(8, 0),         "r04_mother_floor", 1.6,  360, 800),
     (T(9, 0),         "r05_mother_confess", 1.0, 512, 768),
-    (WT(9, 5),        "r05_mother_confess", 1.5, 512, 700),
+    (WT(9, 5),        "r05_mother_confess", 1.5, 512, 620),
     (T(10, 0),        "s03_baba_face",    1.0,  512, 700),
     (WT(10, 8),       "s03_baba_face",    1.6,  512, 600),
     (T(11, 0),        "s02_faraz_face",   1.0,  512, 700),
     (WT(11, 3),       "s01_sana_fear",    1.8,  512, 640),
     (T(12, 0),        "q06_maulvi_recite", 1.6, 630, 430),
     (T(13, 0),        "r06_pointing",     1.0,  512, 768),
-    (WT(13, 5),       "r06_pointing",     1.6,  512, 500),
+    (WT(13, 5),       "r06_pointing",     1.6,  560, 640),
     (T(14, 0),        "s13_clock",        1.0,  512, 733),
     (WT(14, 9),       "r07_phone",        1.0,  512, 768),
-    (T(15, 0),        "r07_phone",        1.6,  512, 700),
-    (T(16, 0),        "r07_phone",        2.0,  512, 600),
+    (T(15, 0),        "r07_phone",        1.6,  460, 880),
+    (T(16, 0),        "r07_phone",        2.0,  512, 520),
     (WT(16, 4),       "r08_graveyard_baba", 1.0, 512, 768),
-    (T(17, 0),        "r08_graveyard_baba", 2.2, 512, 700),
+    (T(17, 0),        "r08_graveyard_baba", 3.0, 512, 790),
     (T(18, 0),        "r08_graveyard_baba", 1.3, 512, 768),
 ]
 ENDCARD = T(18, .6)            # dark end card with the question + final part
@@ -118,7 +118,7 @@ def shots_comp():
              f'<div id="end-q" style="position:absolute;left:120px;right:120px;top:700px;text-align:center;font:800 92px/1.1 Poppins;color:#fff">'
              f'KYA SANA <span style="color:{RED}">JAYEGI</span>?</div>'
              f'<div id="end-btn" style="position:absolute;left:290px;width:500px;top:960px;height:96px;border-radius:14px;background:{RED};'
-             f'text-align:center;font:800 44px/96px Poppins;color:#fff">COMMENT • FINAL PART</div>'
+             f'text-align:center;font:800 44px/96px Poppins;color:#fff">COMMENT • PART 5</div>'
              f'<div id="end-h" style="position:absolute;left:0;right:0;top:1100px;text-align:center;font:600 38px Poppins;color:{IVORY};opacity:.8">@ishqkataweez</div>'
              f'</div>\n')
     js += (f'tl.fromTo("#end-q",{{opacity:0,y:30}},{{opacity:1,y:0,duration:.35,ease:"power3.out"}},{ENDCARD + .1});\n'
