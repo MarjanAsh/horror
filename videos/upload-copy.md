@@ -1,4 +1,6 @@
-# Upload copy (SEO) — "Mohabbat Ka Taweez" Part 1, 2 & 3
+# YouTube upload copy (SEO) — "Mohabbat Ka Taweez" Part 1, 2 & 3
+
+The channel is YouTube only: everything here is written for YouTube Shorts.
 
 Keywords come from YouTube search suggestions (Pakistan, Dec 2026). Searched phrases used:
 "kala jadu horror story part 1/2/3", "horror story in urdu hindi", "horror story urdu",
@@ -32,7 +34,7 @@ lekin taweez jalne ke baad bhi awaaz band nahi hui.
 Taweez to jal gaya tha… phir awaaz kis ki thi? 👀 Comment mein likho!
 ▶️ Part 2 dekho: [Part 2 ka link]
 
-Agar aap ko horror story urdu, bhoot ki kahani, black magic story aur ishq + taweez wali kahaniyan pasand hain to @ishqkataweez ko subscribe / follow karo.
+Agar aap ko horror story urdu, bhoot ki kahani, black magic story aur ishq + taweez wali kahaniyan pasand hain to @ishqkataweez ko subscribe karo.
 
 #horrorstory #kalajadu #urduhorror #bhootkikahani #shorts
 
@@ -61,7 +63,7 @@ Faraz kal raat se ghar nahi aaya… aur us raat jo awaaz mera naam pukar rahi th
 Doosra taweez ab kis ke paas hai? Comment karo — Part 3 ke liye!
 ▶️ Part 1 pehle dekho: [Part 1 ka link]
 
-Agar aap ko horror story urdu, bhoot ki kahani, black magic story aur ishq + taweez wali kahaniyan pasand hain to @ishqkataweez ko subscribe / follow karo.
+Agar aap ko horror story urdu, bhoot ki kahani, black magic story aur ishq + taweez wali kahaniyan pasand hain to @ishqkataweez ko subscribe karo.
 
 #horrorstory #kalajadu #urduhorror #bhootkikahani #shorts
 
@@ -94,7 +96,7 @@ Lekin agli subah takiye ke neeche ek TEESRA taweez tha… aur is baar dhaaga kaa
 Teesra taweez kis ne rakha? Comment karo — Part 4 ke liye!
 ▶️ Part 1: [Part 1 ka link]   ▶️ Part 2: [Part 2 ka link]
 
-Agar aap ko horror story urdu, bhoot ki kahani, black magic story aur ishq + taweez wali kahaniyan pasand hain to @ishqkataweez ko subscribe / follow karo.
+Agar aap ko horror story urdu, bhoot ki kahani, black magic story aur ishq + taweez wali kahaniyan pasand hain to @ishqkataweez ko subscribe karo.
 
 #horrorstory #kalajadu #urduhorror #bhootkikahani #shorts
 
@@ -105,11 +107,3 @@ Number comment karo 👇 Part 4 jald aa raha hai 🔥
 
 **Tags**
 mohabbat ka taweez part 3, kala jadu horror story, kala jadu horror story part 3, horror story in urdu hindi, horror story urdu, horror story hindi urdu, bhoot ki kahani, darawni kahani, black magic story in urdu, horror story animated in urdu, horror shorts urdu, urdu horror stories, kala jadu ki kahani, teesra taweez, horror story part 3, ishqkataweez
-
----
-
-## Instagram Reels
-- Caption: description ki pehli 2 lines + hook lines + "Part 2 / Part 3 ke liye follow karo".
-- Hashtags (5): #horrorstory #kalajadu #urduhorror #bhootkikahani #horrorreels
-- Instagram search reads the caption text, so keep "kala jadu horror story" and "horror story urdu" in the first line.
-- Pinned comment: same as YouTube.
