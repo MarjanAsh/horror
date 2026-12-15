@@ -18,7 +18,7 @@ import numpy as np, parselmouth
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-SRC = os.path.join(ROOT, "..", "video1", "audio", "voice_whisper")
+SRC = os.path.join(ROOT, "..", "video1", "audio", "voice_expr")
 SR = 48000
 TEMPO = 1.0
 TARGET = 182.0
