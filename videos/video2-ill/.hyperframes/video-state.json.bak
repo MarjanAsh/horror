@@ -799,5 +799,15 @@
         "attribution": "unversioned"
       }
     ]
+  },
+  "renders": {
+    "latest": {
+      "id": "6df10426-3806-40eb-9547-b66034a02299",
+      "completedAt": 1797328704630,
+      "output": "/home/user/horror/videos/video2-ill/render-raw.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
   }
 }
