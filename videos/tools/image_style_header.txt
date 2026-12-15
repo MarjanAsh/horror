@@ -1,0 +1,21 @@
+ART STYLE (apply to every image, identical across all images):
+Flat 2D vector illustration for a horror story reel. Clean geometric shapes, simple flat colour fills with soft cel shading, thin dark outlines only where needed, a fine film-grain / paper-noise texture over everything, gentle vignette. Faces are drawn in a simple stylised way: almond eyes with big dark-brown irises and a small white highlight, thick dark eyebrows, simple line nose, small mouth, warm brown skin, light rosy cheeks. Palette for day/indoor-lamp scenes: warm muted earth tones - chocolate brown, ochre, mustard, terracotta, deep crimson red accents, cream. Palette for night scenes: desaturated midnight blue and slate with cold moonlight, a single red accent where noted. Setting: a lower-middle-class neighbourhood in Lahore, Pakistan (brick houses, narrow street, ceiling fan, charpai, simple furniture). Cinematic, eerie, moody, never gory.
+FORMAT: portrait 1024x1536 PNG. Keep the main subject inside the central 75% of the width (the sides get cropped). Absolutely NO text, letters, numbers (unless asked), captions, logos or watermarks anywhere in the image.
+
+RECURRING CHARACTERS (keep them looking exactly the same in every image):
+- SANA: Pakistani young woman, 22, long black hair in a single thick braid, small gold nose stud, wears a pink kameez with a mustard-yellow dupatta.
+- FARAZ: Pakistani young man, 24, short neat black hair, round black-framed glasses, thin moustache, wears a plain blue kurta.
+- BABA: old black-magic peer, long white beard, dark hooded black-and-maroon robe, bloodshot red eyes, prayer beads.
+- AMMI: Sana's mother, 50, grey hair under a maroon dupatta, gold-rimmed glasses, olive-green kameez.
+- MAULVI SAHAB: kind elderly Muslim religious scholar, 70, neat long white beard, white prayer cap, white kurta, a calm wise face (a good man, shown respectfully).
+- FARAZ'S MOTHER: Pakistani woman, 52, black-and-grey hair under a plain white dupatta, beige kameez, tired worried face.
+
+
+
+CHARACTER REFERENCE IMAGES from the earlier batch of this same series (download and look at them first if you can, then match these faces, clothes and this exact art style - semi-flat illustrated, warm grain, cinematic lighting):
+- SANA: https://zarkhaiz.duckdns.org/muse-files/a31c0cf5c647d736c9baa6bab8e010c8?exp=1797354263&sig=0a924b5b0f9705ede083908f0894d3fdb32eb9e4
+- FARAZ: https://zarkhaiz.duckdns.org/muse-files/6381430bbbf309df24ebe5150f251fb2?exp=1797354263&sig=f7a67f5c6d511338b52806aae6ac785abc7b6fd3
+- BABA: https://zarkhaiz.duckdns.org/muse-files/8543da78cf9a361138a78dbc44d8718b?exp=1797354263&sig=845c654ba95c343e264d4d1dd498b5a5064f6c4f
+- AMMI: https://zarkhaiz.duckdns.org/muse-files/23e66bf40d911557f0b9acaf428ae1e3?exp=1797354263&sig=400fc9bd9488d465eb6d854cd9be4079f3df697f
+If a link cannot be opened, follow the written character descriptions exactly.
+
