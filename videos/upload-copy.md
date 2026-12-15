@@ -1,4 +1,4 @@
-# Upload copy (SEO) — "Mohabbat Ka Taweez" Part 1 & Part 2
+# Upload copy (SEO) — "Mohabbat Ka Taweez" Part 1, 2 & 3
 
 Keywords come from YouTube search suggestions (Pakistan, Dec 2026). Searched phrases used:
 "kala jadu horror story part 1/2/3", "horror story in urdu hindi", "horror story urdu",
@@ -72,6 +72,39 @@ Number comment karo 👇 Part 3 jald aa raha hai 🔥
 
 **Tags**
 mohabbat ka taweez part 2, kala jadu horror story, kala jadu horror story part 2, horror story in urdu hindi, horror story urdu, horror story hindi urdu, bhoot ki kahani, darawni kahani, black magic story in urdu, horror story animated in urdu, horror shorts urdu, urdu horror stories, kala jadu ki kahani, do taweez, horror story part 2, ishqkataweez
+
+
+---
+
+## PART 3
+
+**Title**
+Mohabbat Ka Taweez Part 3 😱 Kala Jadu Horror Story | Horror Story in Urdu Hindi
+
+**Description**
+Mohabbat Ka Taweez Part 3 — kala jadu horror story in Urdu Hindi. Baba ka thikaana, doosra taweez aur ek teesra raaz. Animated darawni kahani ka teesra hissa.
+
+Maulvi sahab ne kaha: doosra taweez dhoondo… warna woh tumhari jaan bhi le legi.
+Baba ke thikaane par sirf bujhi aag thi, Faraz ki chappal… aur deewar par meri bees tasveerein — har ek ki aankhein kati hui.
+Kone mein Faraz baitha tha, laal dhaaga uski gardan tak… usne aankhein kholin — bilkul safaid — aur MERI awaaz mein bola:
+"Tumne mujhe jalaya tha… ab main tumhe nahi chhodungi." 😨
+Is baar taweez jalaya nahi gaya… behte paani mein bahaya gaya.
+Lekin agli subah takiye ke neeche ek TEESRA taweez tha… aur is baar dhaaga kaala tha.
+
+Teesra taweez kis ne rakha? Comment karo — Part 4 ke liye!
+▶️ Part 1: [Part 1 ka link]   ▶️ Part 2: [Part 2 ka link]
+
+Agar aap ko horror story urdu, bhoot ki kahani, black magic story aur ishq + taweez wali kahaniyan pasand hain to @ishqkataweez ko subscribe / follow karo.
+
+#horrorstory #kalajadu #urduhorror #bhootkikahani #shorts
+
+**Pinned comment**
+Teesra taweez kis ne rakha? 👀
+1️⃣ Baba  2️⃣ Faraz ki Ammi  3️⃣ Ghar ka koi apna
+Number comment karo 👇 Part 4 jald aa raha hai 🔥
+
+**Tags**
+mohabbat ka taweez part 3, kala jadu horror story, kala jadu horror story part 3, horror story in urdu hindi, horror story urdu, horror story hindi urdu, bhoot ki kahani, darawni kahani, black magic story in urdu, horror story animated in urdu, horror shorts urdu, urdu horror stories, kala jadu ki kahani, teesra taweez, horror story part 3, ishqkataweez
 
 ---
 
