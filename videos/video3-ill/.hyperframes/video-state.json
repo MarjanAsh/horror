@@ -1251,5 +1251,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "6c4b3e99-736a-436e-affa-f1a052ae59fd",
+      "completedAt": 1797332069138,
+      "output": "/home/user/horror/videos/video3-ill/render-raw.mp4",
+      "status": "completed",
+      "revision": "0bbd29bf-974b-4630-b155-36f9c22ff78f"
+    },
+    "retainedRevisions": [
+      "0bbd29bf-974b-4630-b155-36f9c22ff78f"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
