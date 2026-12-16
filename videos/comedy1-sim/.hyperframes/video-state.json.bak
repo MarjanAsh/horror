@@ -278,10 +278,33 @@
   },
   "snapshots": {
     "latest": {
-      "revision": null,
-      "id": "e666b461-4a6e-4ee5-bb27-26ae1be6ad9d-12"
+      "revision": "114d12e5-42f8-4297-ac4c-cc8bcc7488ea",
+      "id": "77be485f-263d-4816-8244-9e29e7fa977c-0"
     },
-    "revisions": {},
+    "revisions": {
+      "114d12e5-42f8-4297-ac4c-cc8bcc7488ea": [
+        {
+          "scope": "full",
+          "id": "77be485f-263d-4816-8244-9e29e7fa977c-0",
+          "image": "/tmp/claude-0/s/507081822697/scratchpad/c1snap2/frame-00-at-22.9s.png",
+          "time": 22.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797426092152,
+          "contentHash": "fa324510dea7deeacd2955e08e12205344cc9f52bfbb725bc76dce6b115b042d",
+          "revision": "114d12e5-42f8-4297-ac4c-cc8bcc7488ea",
+          "inputFingerprint": "25752df29e7f3c7bea222819c39aae3f6ae086d13ea8e38c1db1690f914825bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
     "unversioned": [
       {
         "scope": "full",
@@ -543,6 +566,18 @@
         "inputScope": "local-project-files",
         "attribution": "unversioned"
       }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "c16457dd-7cfa-4f86-8a1d-2cde56da4d86",
+      "completedAt": 1797426194776,
+      "output": "/home/user/horror/videos/comedy1-sim/render-raw.mp4",
+      "status": "completed",
+      "revision": "114d12e5-42f8-4297-ac4c-cc8bcc7488ea"
+    },
+    "retainedRevisions": [
+      "114d12e5-42f8-4297-ac4c-cc8bcc7488ea"
     ]
   }
 }

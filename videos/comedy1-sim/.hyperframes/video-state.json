@@ -567,5 +567,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "c16457dd-7cfa-4f86-8a1d-2cde56da4d86",
+      "completedAt": 1797426194776,
+      "output": "/home/user/horror/videos/comedy1-sim/render-raw.mp4",
+      "status": "completed",
+      "revision": "114d12e5-42f8-4297-ac4c-cc8bcc7488ea"
+    },
+    "retainedRevisions": [
+      "114d12e5-42f8-4297-ac4c-cc8bcc7488ea"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
