@@ -1331,5 +1331,15 @@
       ]
     },
     "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "d1b00514-7cd3-4c3d-9352-d033f8c22f3b",
+      "completedAt": 1797409230333,
+      "output": "/home/user/horror/videos/video5-ill/render-raw.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
   }
 }
