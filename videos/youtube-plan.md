@@ -65,3 +65,13 @@ These decide the next stories, titles, thumbnails, posting times.
 | Date (PKT) | Subs | Part 1 | Part 2 | Notes |
 | --- | --- | --- | --- | --- |
 | Wed 16 Dec, 5:24 PM | 2 | 8 views, 1 like, 1 comment (first 25 h) | 11 views, 1 like, 1 comment (first 1.5 h) | Normal for a brand-new channel. Part 2 started faster than Part 1. Titles used on YouTube are the user's own, without the search keywords; suggested adding "Kala Jadu Horror Story" and "Horror Story in Urdu". Next: Part 3 tonight 8 PM, then one part a day. |
+
+## 8. Horror + comedy on one channel (decided Dec 16)
+
+- Keep ONE channel (@ishqkataweez). A second channel would split subscribers, watch hours and the
+  daily voice/image limits, and YPP counts each channel separately.
+- Make the comedy "horror-comedy" where possible: same illustrated look, same world (taweez, baba,
+  bhoot, 3:13 calls), with a funny twist, so the same viewers enjoy both.
+- Mix: about 5 horror shorts + 2 horror-comedy shorts a week; long videos stay horror.
+- Re-check after ~30 days: if comedy viewers never watch the horror videos (Studio → Audience →
+  "Videos growing your audience" / returning viewers), then think about a separate comedy channel.
