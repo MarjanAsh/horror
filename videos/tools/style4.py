@@ -5,6 +5,8 @@ STYLE=("Narrate this in Urdu as a young Pakistani woman telling her own true hor
 "in a hushed, breathy, half-whispered voice that still carries the natural melody of speech: questions rise at the end, "
 "reveals come after a tiny pause and drop low and slow, scared moments tremble slightly, creepy moments slow down. "
 "Keep exactly the same voice and pitch from start to end, at a natural reel-narrator pace. Never drop into a pure whisper: keep the same half-whispered voice on every line, even the scariest ones")
+import os
+if os.environ.get("STYLE_FILE"): STYLE=open(os.environ["STYLE_FILE"]).read().strip()   # optional other style (e.g. comedy)
 TAGGED={0:"[wondering] مجھے آج تک نہیں پتا تھا... [dread, slow] کہ محبت بھی کسی کی جان لے سکتی ہے۔",
 1:"[uneasy] فراز... ہمارے محلے کا لڑکا۔ تین سال سے میرے پیچھے تھا۔",
 2:"[firm] میں نے صاف منع کر دیا۔ [matter-of-fact] میری منگنی ہو چکی تھی۔",

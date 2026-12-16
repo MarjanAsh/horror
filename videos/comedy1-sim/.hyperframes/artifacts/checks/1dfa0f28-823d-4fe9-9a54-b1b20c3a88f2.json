@@ -1,0 +1,322 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/shots/c01_nervous.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/comedy1-sim/compositions/shots.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/shots/c02_shaking_hands.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/comedy1-sim/compositions/shots.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/shots/c03_confused.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/comedy1-sim/compositions/shots.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 3 matching img entries with the same source/start/duration (src=\"assets/shots/c04_confident.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/comedy1-sim/compositions/shots.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/shots/c05_reveal_sim.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/comedy1-sim/compositions/shots.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 14 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/horror/videos/comedy1-sim/compositions/shots.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#captions",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-track-index": "2",
+          "data-track-kind": "captions",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-hf-authored-duration": "26.37"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 214.05,
+          "y": 1152,
+          "width": 651.9,
+          "height": 84
+        },
+        "time": 4.395,
+        "rect": {
+          "left": 214.05,
+          "top": 1152,
+          "right": 865.95,
+          "bottom": 1236,
+          "width": 651.9,
+          "height": 84
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "maathe par paseena",
+        "message": "<div> \"maathe par paseena\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.395,
+        "lastSeen": 19.045,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          4.395,
+          7.325,
+          10.255,
+          19.045
+        ]
+      }
+    ],
+    "duration": 26.37,
+    "samples": [
+      1.465,
+      4.395,
+      7.325,
+      10.255,
+      13.185,
+      16.115,
+      19.045,
+      21.975,
+      24.905,
+      26.337
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.465,
+      7.325,
+      13.185,
+      19.045,
+      24.905
+    ],
+    "checked": 10,
+    "passed": 10
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"@ishqkataweez\" (1 word) is on screen 1.71 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "@ishqkataweez",
+        "selector": "#end-h",
+        "dataAttributes": {},
+        "sourceFile": "compositions/shots.html",
+        "bbox": {
+          "x": 386.05,
+          "y": 1102,
+          "width": 307.89000000000004,
+          "height": 53
+        },
+        "time": 24.667,
+        "words": 1,
+        "seconds": 1.707,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 24.37,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.495,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.62,
+            "opacity": 0.36,
+            "heightPx": 53
+          },
+          {
+            "time": 24.745,
+            "opacity": 0.73,
+            "heightPx": 53
+          },
+          {
+            "time": 24.87,
+            "opacity": 0.8,
+            "heightPx": 53
+          },
+          {
+            "time": 24.995,
+            "opacity": 0.8,
+            "heightPx": 53
+          },
+          {
+            "time": 25.12,
+            "opacity": 0.8,
+            "heightPx": 53
+          },
+          {
+            "time": 25.87,
+            "opacity": 0.8,
+            "heightPx": 53
+          },
+          {
+            "time": 25.995,
+            "opacity": 0.8,
+            "heightPx": 53
+          },
+          {
+            "time": 26.12,
+            "opacity": 0.8,
+            "heightPx": 53
+          },
+          {
+            "time": 26.245,
+            "opacity": 0.8,
+            "heightPx": 53
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 211
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
