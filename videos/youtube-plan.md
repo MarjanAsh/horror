@@ -59,3 +59,9 @@ These decide the next stories, titles, thumbnails, posting times.
   the environment's network secrets, never in chat) would make the weekly schedule reliable.
 - The illustrations are portrait (9:16). For landscape videos the important pictures are remade
   in 16:9 so nothing is cut off.
+
+## 7. Analytics log
+
+| Date (PKT) | Subs | Part 1 | Part 2 | Notes |
+| --- | --- | --- | --- | --- |
+| Wed 16 Dec, 5:24 PM | 2 | 8 views, 1 like, 1 comment (first 25 h) | 11 views, 1 like, 1 comment (first 1.5 h) | Normal for a brand-new channel. Part 2 started faster than Part 1. Titles used on YouTube are the user's own, without the search keywords; suggested adding "Kala Jadu Horror Story" and "Horror Story in Urdu". Next: Part 3 tonight 8 PM, then one part a day. |
