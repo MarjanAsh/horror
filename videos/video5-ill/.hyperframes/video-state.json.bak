@@ -501,8 +501,8 @@
   },
   "snapshots": {
     "latest": {
-      "revision": "ad71e72f-f344-488a-b026-156b37301653",
-      "id": "d8328601-00e7-44ab-aa7e-65f8fefe0fd9-36"
+      "revision": "4d041737-5a98-493c-a39a-07130fb249d9",
+      "id": "11591cc3-bcdc-48a5-8336-23b56a03c1a2-3"
     },
     "revisions": {
       "ad71e72f-f344-488a-b026-156b37301653": [
@@ -1243,6 +1243,88 @@
           "contentHash": "c38eb38f68965fc91d66a0356417cee941f370652d6a3bceeffb7870a2ea11ef",
           "revision": "ad71e72f-f344-488a-b026-156b37301653",
           "inputFingerprint": "98659e3db6183d5d7b688497173fe10bbe1465ab33184199476dfb0601c00041",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "4d041737-5a98-493c-a39a-07130fb249d9": [
+        {
+          "scope": "full",
+          "id": "11591cc3-bcdc-48a5-8336-23b56a03c1a2-0",
+          "image": "/tmp/claude-0/s/507081822697/scratchpad/p5/snap2/frame-00-at-46.8s.png",
+          "time": 46.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797408926529,
+          "contentHash": "e699aece1a5ba16fc457cd4d7f5d3e3062a8c5ddbe9cac8e947a70e26ab5ca4c",
+          "revision": "4d041737-5a98-493c-a39a-07130fb249d9",
+          "inputFingerprint": "7fa0c4a3f988ea1dc3346fab13e778dfacafd57aaa3827b5d6515208ab2209c0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "11591cc3-bcdc-48a5-8336-23b56a03c1a2-1",
+          "image": "/tmp/claude-0/s/507081822697/scratchpad/p5/snap2/frame-01-at-68.9s.png",
+          "time": 68.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797408926530,
+          "contentHash": "f27d617d7a955e741d61247fb7821cc386af21ce5557a694e5729349b2a263e9",
+          "revision": "4d041737-5a98-493c-a39a-07130fb249d9",
+          "inputFingerprint": "7fa0c4a3f988ea1dc3346fab13e778dfacafd57aaa3827b5d6515208ab2209c0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "11591cc3-bcdc-48a5-8336-23b56a03c1a2-2",
+          "image": "/tmp/claude-0/s/507081822697/scratchpad/p5/snap2/frame-02-at-82.4s.png",
+          "time": 82.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797408926530,
+          "contentHash": "ac669cbdf4889bb7d1d250601306391460816d05a185cf0588c0773241fce07c",
+          "revision": "4d041737-5a98-493c-a39a-07130fb249d9",
+          "inputFingerprint": "7fa0c4a3f988ea1dc3346fab13e778dfacafd57aaa3827b5d6515208ab2209c0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "11591cc3-bcdc-48a5-8336-23b56a03c1a2-3",
+          "image": "/tmp/claude-0/s/507081822697/scratchpad/p5/snap2/frame-03-at-88.5s.png",
+          "time": 88.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797408926530,
+          "contentHash": "0799ddc68ac59ceeef387c056df32a0634ea4b2a10c82d4fb16d2f6b0240bd3f",
+          "revision": "4d041737-5a98-493c-a39a-07130fb249d9",
+          "inputFingerprint": "7fa0c4a3f988ea1dc3346fab13e778dfacafd57aaa3827b5d6515208ab2209c0",
           "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }

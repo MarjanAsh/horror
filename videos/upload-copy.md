@@ -1,4 +1,4 @@
-# YouTube upload copy (SEO) — "Mohabbat Ka Taweez" Part 1–4
+# YouTube upload copy (SEO) — "Mohabbat Ka Taweez" Part 1–5
 
 The channel is YouTube only: everything here is written for YouTube Shorts.
 
@@ -139,3 +139,36 @@ Number comment karo 👇 FINAL PART jald aa raha hai 🔥
 
 **Tags**
 mohabbat ka taweez part 4, kala jadu horror story, kala jadu horror story part 4, horror story in urdu hindi, horror story urdu, horror story hindi urdu, bhoot ki kahani, darawni kahani, black magic story in urdu, horror story animated in urdu, horror shorts urdu, urdu horror stories, kala jadu ki kahani, wapsi ka taweez, qabristan horror story, ishqkataweez
+
+
+---
+
+## PART 5 (FINAL)
+
+**Title**
+Mohabbat Ka Taweez Part 5 FINAL 😱 Kala Jadu Horror Story | Horror Story in Urdu Hindi
+
+**Description**
+Mohabbat Ka Taweez Part 5 (FINAL PART) — kala jadu horror story in Urdu Hindi. Qabristan, Baba ki aag aur aakhri faisla. Animated darawni kahani ka aakhri hissa.
+
+Main qabristan gayi… lekin akeli nahi. Ek purani qabar par aag jal rahi thi, aur Baba ke haath mein meri tasveer thi.
+"Jadu wapas nahi jata beti… kisi ki jaan leta hai."
+Tabhi Faraz nange paon aaya: "Is ki jagah meri jaan le lo… zabardasti maine ki thi." 😨
+Maulvi sahab ki dua par aag neeli ho gayi… aur Baba ke apne taweez uske gale mein lipat gaye.
+Zabardasti ki mohabbat… kisi ki jaan bhi le sakti hai.
+Lekin kal raat 3:13 par… phone phir baja.
+
+Kahani khatam… ya abhi baaki hai? Comment karo!
+▶️ Part 1: [Part 1 ka link]   ▶️ Part 2: [Part 2 ka link]   ▶️ Part 3: [Part 3 ka link]   ▶️ Part 4: [Part 4 ka link]
+
+Agar aap ko horror story urdu, bhoot ki kahani, black magic story aur ishq + taweez wali kahaniyan pasand hain to @ishqkataweez ko subscribe karo.
+
+#horrorstory #kalajadu #urduhorror #bhootkikahani #shorts
+
+**Pinned comment**
+Kahani khatam… ya abhi baaki hai? 👀
+1️⃣ Khatam ho gayi  2️⃣ 3:13 wali call kis ki thi? Season 2 chahiye!  3️⃣ Faraz wapas aayega
+Number comment karo 👇 Poori kahani (Part 1–5) ek hi video mein jald aa rahi hai 🔥
+
+**Tags**
+mohabbat ka taweez part 5, mohabbat ka taweez final part, kala jadu horror story, kala jadu horror story part 5, horror story in urdu hindi, horror story urdu, horror story hindi urdu, bhoot ki kahani, darawni kahani, black magic story in urdu, horror story animated in urdu, horror shorts urdu, urdu horror stories, qabristan horror story, ishqkataweez

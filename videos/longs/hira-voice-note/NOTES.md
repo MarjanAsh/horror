@@ -15,3 +15,6 @@ Voice rules (learned Dec 15 2026):
 Log:
 - Dec 16 2026, 11:41 PKT run: no chunk made. Yesterday's free quota (10/day) was already used up by
   Part 4 and the failed 20-line test; it resets about 1 PM PKT. Chunks done so far: none.
+- Dec 16 2026, 1:07 PM PKT: quota reset; 1 request used for the Part 5 Short. The other ~9 are kept
+  for the user today; whatever is still unused is banked here by the Dec 17 11:41 PKT run (before
+  the 1 PM reset).
