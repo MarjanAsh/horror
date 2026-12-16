@@ -81,10 +81,10 @@ mohabbat ka taweez part 2, kala jadu horror story, kala jadu horror story part 2
 ## PART 3
 
 **Title**
-Mohabbat Ka Taweez Part 3 😱 Kala Jadu Horror Story | Horror Story in Urdu Hindi
+Faraz Ne MERI Awaaz Mein Bola… 😱 Kala Jadu Horror Story Part 3 | Horror Story in Urdu
 
 **Description**
-Mohabbat Ka Taweez Part 3 — kala jadu horror story in Urdu Hindi. Baba ka thikaana, doosra taweez aur ek teesra raaz. Animated darawni kahani ka teesra hissa.
+Mohabbat Ka Taweez Part 3 — kala jadu horror story in Urdu Hindi. Faraz ne meri awaaz mein kaha: "Tumne mujhe jalaya tha…" Baba ka thikaana, doosra taweez aur ek teesra raaz. Animated darawni kahani ka teesra hissa.
 
 Maulvi sahab ne kaha: doosra taweez dhoondo… warna woh tumhari jaan bhi le legi.
 Baba ke thikaane par sirf bujhi aag thi, Faraz ki chappal… aur deewar par meri bees tasveerein — har ek ki aankhein kati hui.
