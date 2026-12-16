@@ -17,7 +17,7 @@ LINES = json.load(open(os.path.join(HERE, "lines.json")))
 DUR = json.load(open(os.path.join(HERE, "timing.json")))
 
 # ---- line timing -------------------------------------------------------------
-GAP = {3: .3, 7: .4, 9: .35, 11: .25, 12: .4, 14: .45, 16: .25, 17: .3, 18: .45}
+GAP = {3: .35, 5: .4, 8: .35, 9: .3, 12: .45, 14: .6, 15: .35, 16: .5, 17: .35, 18: .6, 19: .45}
 start, t = [], 0.3
 for i, d in enumerate(DUR):
     t += GAP.get(i, 0.18) if i else 0
@@ -46,50 +46,53 @@ FONTFACE = """
 # (time, image, scale, focus_x, focus_y) - focus in the image's own pixels (1024x1536).
 # The focus point is framed at the centre-ish of the screen; scale 1 = whole picture.
 SHOTS = [
-    (0,               "q10_third_taweez", 2.0,  461, 1000),
-    (WT(0, 4),        "r01_maulvi_black", 1.0,  512, 768),
-    (T(1, 0),         "r01_maulvi_black", 1.6,  600, 500),
-    (T(2, 0),         "r02_open_paper",   1.0,  512, 768),
-    (WT(2, 7),        "r02_open_paper",   1.6,  444, 620),
-    (T(3, 0),         "r02_open_paper",   2.0,  440, 600),
-    (WT(3, 7),        "s01_sana_fear",    1.0,  512, 700),
-    (T(4, 0),         "s04_ammi_face",    1.0,  512, 700),
-    (WT(4, 7),        "s04_ammi_face",    1.5,  512, 640),
-    (T(5, 0),         "s01_sana_fear",    1.6,  512, 640),
-    (WT(5, 4),        "q08_faraz_sorry",  1.0,  512, 820),
-    (WT(5, 6),        "q08_faraz_sorry",  1.8,  250, 700),
-    (T(6, 0),         "r03_flashback_pillow", 1.0, 512, 768),
-    (WT(6, 6),        "r03_flashback_pillow", 1.6, 640, 1100),
-    (T(7, 0),         "s17_faraz_house",  1.0,  512, 768),
-    (WT(7, 5),        "r04_mother_floor", 1.0,  512, 768),
-    (T(8, 0),         "r04_mother_floor", 1.6,  360, 800),
-    (T(9, 0),         "r05_mother_confess", 1.0, 512, 768),
-    (WT(9, 5),        "r05_mother_confess", 1.5, 512, 620),
-    (T(10, 0),        "s03_baba_face",    1.0,  512, 700),
-    (WT(10, 8),       "s03_baba_face",    1.6,  512, 600),
-    (T(11, 0),        "s02_faraz_face",   1.0,  512, 700),
-    (WT(11, 3),       "s01_sana_fear",    1.8,  512, 640),
-    (T(12, 0),        "q06_maulvi_recite", 1.6, 630, 430),
-    (T(13, 0),        "r06_pointing",     1.0,  512, 768),
-    (WT(13, 5),       "r06_pointing",     1.6,  560, 640),
-    (T(14, 0),        "s13_clock",        1.0,  512, 733),
-    (WT(14, 9),       "r07_phone",        1.0,  512, 768),
-    (T(15, 0),        "r07_phone",        1.6,  460, 880),
-    (T(16, 0),        "r07_phone",        2.0,  512, 520),
-    (WT(16, 4),       "r08_graveyard_baba", 1.0, 512, 768),
-    (T(17, 0),        "r08_graveyard_baba", 3.0, 512, 790),
-    (T(18, 0),        "r08_graveyard_baba", 1.3, 512, 768),
+    (0,               "t01_graveyard_walk", 1.0,  512, 768),
+    (WT(0, 5),        "t01_graveyard_walk", 2.0,  778, 600),
+    (T(1, 0),         "t02_fire_grave",   1.0,  512, 768),
+    (WT(1, 7),        "t02_fire_grave",   1.8,  512, 820),
+    (T(2, 0),         "t03_baba_fire",    1.0,  512, 768),
+    (WT(2, 9),        "t03_baba_fire",    2.0,  536, 563),
+    (T(3, 0),         "t03_baba_fire",    1.8,  392, 460),
+    (WT(3, 7),        "t03_baba_fire",    2.6,  392, 440),
+    (T(4, 0),         "t04_photo_flames", 1.0,  512, 768),
+    (WT(4, 4),        "t04_photo_flames", 1.5,  480, 1000),
+    (T(5, 0),         "t05_faraz_barefoot", 1.0, 512, 768),
+    (WT(5, 5),        "t05_faraz_barefoot", 1.6, 478, 1100),
+    (T(6, 0),         "t05_faraz_barefoot", 2.0, 478, 340),
+    (T(7, 0),         "t05_faraz_barefoot", 2.5, 478, 330),
+    (T(8, 0),         "t06_maulvi_dua",   1.0,  512, 768),
+    (WT(8, 6),        "t06_maulvi_dua",   1.6,  410, 420),
+    (T(9, 0),         "t07_blue_fire",    1.0,  512, 768),
+    (WT(9, 7),        "t07_blue_fire",    1.8,  341, 380),
+    (T(10, 0),        "t07b_blue_fire",   1.0,  512, 768),
+    (WT(10, 9),       "t07b_blue_fire",   2.0,  256, 512),
+    (T(11, 0),        "t07_blue_fire",    1.25, 560, 820),
+    (T(12, 0),        "t08_ashes",        1.0,  512, 768),
+    (WT(12, 9),       "t08b_ashes_close", 2.0,  341, 785),
+    (T(13, 0),        "t08b_ashes_close", 1.6,  410, 1140),
+    (WT(13, 8),       "t08b_ashes_close", 2.2,  410, 1130),
+    (T(14, 0),        "t09_leaving",      1.0,  512, 768),
+    (WT(14, 8),       "t09_leaving",      1.7,  480, 560),
+    (T(15, 0),        "t10_bride_peace",  1.0,  512, 768),
+    (WT(15, 7),       "t10_bride_peace",  1.6,  444, 480),
+    (T(16, 0),        "t10_bride_peace",  1.8,  614, 1100),
+    (T(17, 0),        "t10_bride_peace",  2.2,  444, 470),
+    (WT(17, 5),       "t03_baba_fire",    2.4,  536, 563),
+    (WT(17, 10),      "t04_photo_flames", 1.8,  410, 800),
+    (T(18, 0),        "s13_clock",        1.0,  512, 733),
+    (WT(18, 9),       "t11_phone_313",    1.0,  512, 768),
+    (T(19, 0),        "t11_phone_313",    1.8,  392, 450),
 ]
-ENDCARD = T(18, .6)            # dark end card with the question + final part
+ENDCARD = T(19, .55)           # dark end card: the story is over... or is it?
 
 # (time, colour, peak) - quick light flashes on the scares (like lightning)
-FLASHES = [(WT(3, 7), "#fff", .55), (WT(9, 5), RED, .4), (WT(11, 3), RED, .5), (WT(14, 9), "#fff", .6),
-           (WT(17, 3), RED, .6)]
+FLASHES = [(WT(3, 9), RED, .45), (WT(9, 3), "#7fb8ff", .6), (WT(9, 8), "#fff", .5), (WT(11, 6), "#fff", .5),
+           (WT(18, 9), "#fff", .6)]
 # (time, word, size) - big red words that punch in over the picture
-POPS = [(WT(1, 2), "WAPSI", 190), (WT(3, 7), "MERA", 220), (WT(11, 3), "YA TUM", 200), (WT(17, 3), "AKELI", 200)]
+POPS = [(WT(3, 9), "JAAN", 220), (WT(7, 5), "ZABARDASTI", 130), (WT(9, 3), "NEELI", 200), (WT(12, 9), "RAAKH", 210)]
 COUNT = []
 # (time, text) - small time stamp, top-left
-STAMPS = [(T(0, 0), "SUBAH"), (T(7, 0), "USI DIN"), (T(14, 0), "RAAT 3:13 AM")]
+STAMPS = [(T(0, 0), "USI RAAT"), (T(14, 0), "KUCH DIN BAAD"), (T(16, 0), "AAJ"), (T(18, 0), "RAAT 3:13 AM")]
 
 def frame_xy(s, fx, fy):
     tx = min(0, max(W - W * s, W / 2 - fx * s))
@@ -115,10 +118,10 @@ def shots_comp():
     ed = round(END - ENDCARD, 3)
     body += (f'<div id="endcard" class="clip" data-start="{ENDCARD}" data-duration="{ed}" style="position:absolute;inset:0;'
              f'background:radial-gradient(ellipse at 50% 45%,#3a0d14 0%,#12060a 55%,#050304 100%)">'
-             f'<div id="end-q" style="position:absolute;left:120px;right:120px;top:700px;text-align:center;font:800 92px/1.1 Poppins;color:#fff">'
-             f'KYA SANA <span style="color:{RED}">JAYEGI</span>?</div>'
+             f'<div id="end-q" style="position:absolute;left:120px;right:120px;top:590px;text-align:center;font:800 92px/1.1 Poppins;color:#fff">'
+             f'KAHANI KHATAM...<br>YA <span style="color:{RED}">BAAKI</span>?</div>'
              f'<div id="end-btn" style="position:absolute;left:290px;width:500px;top:960px;height:96px;border-radius:14px;background:{RED};'
-             f'text-align:center;font:800 44px/96px Poppins;color:#fff">COMMENT • PART 5</div>'
+             f'text-align:center;font:800 44px/96px Poppins;color:#fff">COMMENT KARO</div>'
              f'<div id="end-h" style="position:absolute;left:0;right:0;top:1100px;text-align:center;font:600 38px Poppins;color:{IVORY};opacity:.8">@ishqkataweez</div>'
              f'</div>\n')
     js += (f'tl.fromTo("#end-q",{{opacity:0,y:30}},{{opacity:1,y:0,duration:.35,ease:"power3.out"}},{ENDCARD + .1});\n'
@@ -266,8 +269,9 @@ window.__timelines["main"] = tl;
 """
 open(os.path.join(HERE, "index.html"), "w").write(index)
 json.dump({"start": start, "dur": DUR, "end": END, "cuts": cuts,
-           "clock": [T(14, 0), DUR[14]], "t313a": WT(14, 9), "tvoice": T(17, 0), "aag": None,
-           "tcheekh": WT(3, 7), "andar": T(9, 0), "tandar": WT(11, 3), "tcta": ENDCARD,
-           "stings": [[WT(1, 2), .6], [WT(17, 3), .9]]},
+           "clock": [T(18, 0), DUR[18]], "t313a": WT(18, 9), "tvoice": T(3, 0),
+           "aag": [T(1, 0), round(T(5, 0) - T(1, 0), 3)],
+           "tcheekh": WT(9, 8), "andar": T(13, 0), "tandar": WT(11, 6), "tcta": ENDCARD,
+           "stings": [[WT(9, 3), .8], [WT(12, 9), .6], [WT(7, 5), .5]]},
           open(os.path.join(HERE, "schedule.json"), "w"), indent=1)
 print("END", END, "shots", len(cuts) - 1)
