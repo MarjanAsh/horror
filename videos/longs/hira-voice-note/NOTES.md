@@ -11,3 +11,7 @@ Voice rules (learned Dec 15 2026):
   aligned characters are 85%+ of the chunk and the length is close to 6–7 s per 100 characters).
 - Chunks to make: 0-9, 10-19, 20-29, 30-39, 40-49, 50-59, 60-69, 70-75 (8 takes ≈ 1 day's free quota).
 - Ghost lines (Mehwish's voice notes/call, soft echo): 10, 15, 42, 52, 74.
+
+Log:
+- Dec 16 2026, 11:41 PKT run: no chunk made. Yesterday's free quota (10/day) was already used up by
+  Part 4 and the failed 20-line test; it resets about 1 PM PKT. Chunks done so far: none.
