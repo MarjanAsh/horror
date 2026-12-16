@@ -18,3 +18,5 @@ Log:
 - Dec 16 2026, 1:07 PM PKT: quota reset; 1 request used for the Part 5 Short. The other ~9 are kept
   for the user today; whatever is still unused is banked here by the Dec 17 11:41 PKT run (before
   the 1 PM reset).
+- Dec 16 2026: landscape images h01–h05 done (`images/`, brief in `image_brief.md`) for lines 0–23.
+  Next image batches: Saima's house (24–30), Nasreen aunty / roof (31–55), confession and ending (56–75).
