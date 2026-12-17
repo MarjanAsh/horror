@@ -25,4 +25,4 @@ Log:
   Chunk 10-19 came back 41.6 s but only 84% matched (just under 85%) → rejected, redo.
   Still to make: 10-19, 30-39, 40-49, 50-59, 60-69, 70-75 (6 takes).
 - Dec 17 2026: landscape image batch L2 (h06–h11: Saima's house, Nasreen's mehndi welcome, roof stairs)
-  queued on codex for lines 24–36.
+  done and verified for lines 24–36. Next batch: roof scene with Nasreen (37–55), then confession and ending (56–75).
