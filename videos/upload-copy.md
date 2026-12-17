@@ -114,7 +114,7 @@ mohabbat ka taweez part 3, kala jadu horror story, kala jadu horror story part 3
 ## PART 4
 
 **Title**
-Mohabbat Ka Taweez Part 4 😱 Kala Jadu Horror Story | Horror Story in Urdu Hindi
+Taweez Mein Sirf MERA Naam Tha… 😱 Kala Jadu Horror Story Part 4 | Horror Story in Urdu
 
 **Description**
 Mohabbat Ka Taweez Part 4 — kala jadu horror story in Urdu Hindi. Kaale dhaage wala teesra taweez, ek "wapsi ka taweez"… aur raat 3:13 ki ek call. Animated darawni kahani ka chautha hissa.
