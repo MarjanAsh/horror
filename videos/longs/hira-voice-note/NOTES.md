@@ -20,3 +20,9 @@ Log:
   the 1 PM reset).
 - Dec 16 2026: landscape images h01–h05 done (`images/`, brief in `image_brief.md`) for lines 0–23.
   Next image batches: Saima's house (24–30), Nasreen aunty / roof (31–55), confession and ending (56–75).
+- Dec 17 2026, 11:41 PKT run (`tools/bank_long.py`): only 3 requests were left before the 1 PM reset.
+  KEPT `voice/c00-09.wav` (47.2 s, 91% match) and `voice/c20-29.wav` (47.4 s, 96% match).
+  Chunk 10-19 came back 41.6 s but only 84% matched (just under 85%) → rejected, redo.
+  Still to make: 10-19, 30-39, 40-49, 50-59, 60-69, 70-75 (6 takes).
+- Dec 17 2026: landscape image batch L2 (h06–h11: Saima's house, Nasreen's mehndi welcome, roof stairs)
+  queued on codex for lines 24–36.
