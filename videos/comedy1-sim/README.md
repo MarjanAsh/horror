@@ -17,7 +17,7 @@ Tum ne kya socha tha? Comment mein batao 👇
 
 #shorts #funnyshorts #urducomedy #pakistanicomedy #simcard
 
-**Tags:** funny shorts urdu, pakistani funny shorts, urdu comedy, double meaning joke clean, sim card funny,
+**Tags:** funny shorts urdu, pakistani funny shorts, urdu comedy, sim card funny, sim card comedy, twist ending funny,
 pehli baar funny, funny reels pakistan, hindi urdu comedy shorts, ishqkataweez
 
 **Pinned comment:** Sach batao… tum ne pehle kya socha tha? 😏👇
