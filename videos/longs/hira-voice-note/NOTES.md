@@ -26,3 +26,9 @@ Log:
   Still to make: 10-19, 30-39, 40-49, 50-59, 60-69, 70-75 (6 takes).
 - Dec 17 2026: landscape image batch L2 (h06–h11: Saima's house, Nasreen's mehndi welcome, roof stairs)
   done and verified for lines 24–36. Next batch: roof scene with Nasreen (37–55), then confession and ending (56–75).
+- Dec 18 2026, 11:41 PKT run: only 1 request was left before the reset. Chunk 10-19 failed again
+  (81 s, 0% match: the model went off-script). Next run: split it into 10-14 and 15-19 (it holds the
+  two ghost lines 10 and 15). Still to make: 10-14, 15-19, 30-39, 40-49, 50-59, 60-69, 70-75.
+- Dec 18 2026: landscape batch L3 done and verified: h12–h18 (still rooftop + red bangle, the call,
+  Nasreen with lantern, parapet edge, lantern out + faint Mehwish, Ahmed's torch, Nasreen pulled up)
+  for lines 37–55. Next batch: confession and ending (56–75).
