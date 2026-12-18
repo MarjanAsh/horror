@@ -4,11 +4,12 @@ Same joke format as a reference reel the user shared (an epic "did you know" fac
 power, then: none of it hurts as much as a small, embarrassing heartbreak), but our own lines, our
 own objects (a storm and an earthquake instead of a saw and a hammer), our own twist (a wedding
 card in front of the whole canteen + "zaroor aana Bilal bhai") and our recurring character Bilal
-from comedy #1. 1080×1920, 32.9 s. Voice: Leda (`style.txt` via `STYLE_FILE` with
-`../tools/style4.py`); the take ran on past the script after 28.5 s, so line 6 was cut there; lines
-0 and 3 pitch-matched in `audio/voices_leda.py`. Mix (`audio/mix.py`): room tone, whooshes,
-thunder, earthquake rumble, ding on the card, sad trombone after "bhai", boing on the end card.
-QA: DECODE_OK, −15.0 LUFS, peak −2.0 dBFS, caption sync median 0.057 s (94% within 0.3 s).
+from comedy #1. 1080×1920, 35.1 s. Voice: the channel's own series voice (Leda, the half-whispered
+`tools/style4.py` STYLE of the horror Parts 2–5; the user asked for this voice instead of a separate comedy
+style). The take began with 35 s of babble, so it was cut at 35.3 s before splitting (92% of the script
+matched, pitch 182–207 Hz, no correction). Mix (`audio/mix.py`): room tone, whooshes, thunder, earthquake
+rumble, ding on the card, sad trombone after "bhai", boing on the end card.
+QA: DECODE_OK, −15.1 LUFS, peak −1.2 dBFS, caption sync median 0.069 s (84% within 0.3 s).
 Final: `comedy2-card-short.mp4`.
 
 ## YouTube copy
