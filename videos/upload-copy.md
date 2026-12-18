@@ -146,7 +146,7 @@ mohabbat ka taweez part 4, kala jadu horror story, kala jadu horror story part 4
 ## PART 5 (FINAL)
 
 **Title**
-Mohabbat Ka Taweez Part 5 FINAL 😱 Kala Jadu Horror Story | Horror Story in Urdu Hindi
+Baba Ke Haath Mein MERI Tasveer… 😱 Kala Jadu Horror Story Part 5 FINAL | Horror Story in Urdu
 
 **Description**
 Mohabbat Ka Taweez Part 5 (FINAL PART) — kala jadu horror story in Urdu Hindi. Qabristan, Baba ki aag aur aakhri faisla. Animated darawni kahani ka aakhri hissa.
