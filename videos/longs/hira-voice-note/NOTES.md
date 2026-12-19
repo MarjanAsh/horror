@@ -32,3 +32,13 @@ Log:
 - Dec 18 2026: landscape batch L3 done and verified: h12–h18 (still rooftop + red bangle, the call,
   Nasreen with lantern, parapet edge, lantern out + faint Mehwish, Ahmed's torch, Nasreen pulled up)
   for lines 37–55. Next batch: confession and ending (56–75).
+- Dec 19 2026, 11:41 PKT run: 5 takes before the quota ran out (10-14, 15-19, 30-39, 40-49, 50-59).
+  All matched the script (85–94%) but were 57–93 s long: Gemini now adds ~33–45 s of babble before
+  the script (or after it, on 30-39). New `tools/crop_take.py` keeps only the scripted part (found by
+  whisper word timestamps); `bank_long.py` now does this automatically. KEPT after cropping:
+  c10-14 (25.1 s, 92%), c15-19 (23.3 s, 84.5%: transcript checked by eye, misses are whisper
+  spelling such as "voice note" in English), c30-39 (47.5 s, 95%), c40-49 (47.6 s, 92%),
+  c50-59 (53.7 s, 91%). Banked so far: 0-59. Still to make: 60-69, 70-75 (2 takes).
+- Dec 19 2026: landscape batch L4 done and verified: h19–h26 (Ahmed asks, Nasreen cries, the gold
+  memory, rooftop struggle memory, torch falls, police station, bangle on the grave, new voice
+  note). All images for lines 0–75 are now done (h01–h26).

@@ -1,7 +1,7 @@
 """Bank narration for a long video in ~10-line chunks with the approved Leda voice.
 usage: python3 bank_long.py STORY_DIR CHUNKS (e.g. 0-9,10-19)
 Each take is checked with whisper against its lines; kept (voice/cAA-BB.wav) only if 85%+ of the
-characters match and the length is sane. Stops at the first quota error (HTTP 429)."""
+characters match and the length is sane; a take padded with babble is cropped (crop_take.py) first. Stops at the first quota error (HTTP 429)."""
 import json, os, subprocess, sys, re, wave, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 story, chunks = sys.argv[1], sys.argv[2].split(",")
@@ -29,6 +29,19 @@ for ch in chunks:
     m = re.search(r"matched chars (\d+) of (\d+)", s)
     pct = int(m.group(1)) / int(m.group(2)) if m else 0
     sane = 4.0 <= dur / chars * 100 <= 11.0
+    if pct >= .80 and not sane and dur / chars * 100 > 11.0:
+        # Gemini often adds babble before/after the script: keep only the scripted part and re-check
+        crop = os.path.join(tmp, f"crop_{a}.wav")
+        subprocess.run([sys.executable, os.path.join(HERE, "crop_take.py"), take, sub, crop], capture_output=True)
+        if os.path.exists(crop):
+            s = subprocess.run([sys.executable, os.path.join(HERE, "split4.py"), crop, os.path.join(tmp, f"csplit_{a}"), sub],
+                               capture_output=True, text=True).stdout
+            m = re.search(r"matched chars (\d+) of (\d+)", s)
+            pct = int(m.group(1)) / int(m.group(2)) if m else 0
+            dur = wave.open(crop).getnframes() / wave.open(crop).getframerate()
+            sane = 4.0 <= dur / chars * 100 <= 11.0
+            take = crop
+            print(f"  cropped to the scripted part: {dur:.1f}s")
     print(f"  {ch}: {dur:.1f}s for {chars} chars ({dur / chars * 100:.1f}s/100), match {pct:.0%}", "KEEP" if pct >= .85 and sane else "REJECT")
     if pct >= .85 and sane:
         os.replace(take, out)
