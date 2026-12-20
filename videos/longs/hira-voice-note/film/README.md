@@ -6,9 +6,10 @@ red bangle and Nasreen aunty's confession; the ghost saves Hira and the truth co
 a new voice note ("ab meri ek dost ko tumhari zaroorat hai").
 
 - Voice: the channel's series voice (Leda, default half-whispered `tools/style4.py` STYLE), banked in
-  nine chunks (`../voice/`), split per line (`audio/voice_src/`), pauses tightened and pitch evened to
-  about 200 Hz (`audio/voices_leda.py`, originals in `audio/voice_prefix/`). Ghost lines 10, 15, 42, 52
-  and 74 are thin and echoed.
+  nine chunks (`../voice/`), split per line (`audio/voice_src/`), processed exactly like Parts 2–5
+  (`audio/voices_leda.py`: natural pauses, no pitch shifting). Chunks c20-29 and c50-59 were re-voiced
+  because they came out too high. Ghost lines 10, 15, 42, 52 and 74 get the series' soft echo.
+  (`audio/voice_prefix/` holds an abandoned pitch-shift experiment; not used.)
 - Pictures: 26 landscape illustrations `assets/shots/h01…h26` (1536×1024), 104 shots with a slow push.
 - `build.py` writes the compositions and `schedule.json`. It includes a title card after the hook,
   voice-note cards on the ghost messages, time stamps, flashes, captions (ghost lines in pale-blue
