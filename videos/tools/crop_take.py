@@ -19,8 +19,18 @@ last = norm(lines[-1][0])[-24:]
 raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", take, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"])
 a = np.frombuffer(raw, np.int16).astype("float32") / 32768
 m = WhisperModel("small", device="cpu", compute_type="int8")
-segs, _ = m.transcribe(a, language="ur", word_timestamps=True)
-words = [(w.start, w.end, norm(w.word)) for s in segs for w in s.words if norm(w.word)]
+# transcribe in overlapping 30 s windows: on one long pass whisper can skip half a minute of speech
+words, step, win, total = [], 25.0, 30.0, len(a) / 16000
+t = 0.0
+while t < total:
+    seg = a[int(t * 16000):int(min(total, t + win) * 16000)]
+    segs, _ = m.transcribe(seg, language="ur", word_timestamps=True, vad_filter=False)
+    keep_to = t + step if t + win < total else total + 1
+    words += [(t + w.start, t + w.end, norm(w.word)) for s in segs for w in s.words
+              if norm(w.word) and t + w.start < keep_to]
+    if t + win >= total:
+        break
+    t += step
 
 def best(target, from_start):
     """index of the word where a window of words best matches target"""

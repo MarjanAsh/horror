@@ -29,7 +29,7 @@ for ch in chunks:
     m = re.search(r"matched chars (\d+) of (\d+)", s)
     pct = int(m.group(1)) / int(m.group(2)) if m else 0
     sane = 4.0 <= dur / chars * 100 <= 11.0
-    if pct >= .80 and not sane and dur / chars * 100 > 11.0:
+    if pct >= .65 and not sane and dur / chars * 100 > 11.0:
         # Gemini often adds babble before/after the script: keep only the scripted part and re-check
         crop = os.path.join(tmp, f"crop_{a}.wav")
         subprocess.run([sys.executable, os.path.join(HERE, "crop_take.py"), take, sub, crop], capture_output=True)

@@ -42,3 +42,8 @@ Log:
 - Dec 19 2026: landscape batch L4 done and verified: h19–h26 (Ahmed asks, Nasreen cries, the gold
   memory, rooftop struggle memory, torch falls, police station, bangle on the grave, new voice
   note). All images for lines 0–75 are now done (h01–h26).
+- Dec 20 2026, 11:41 PKT run: c70-75 KEPT (auto-cropped to 26.3 s, 94%). c60-69: auto-crop picked
+  the wrong place (one long whisper pass skipped 30 s of speech); cropped by hand at 32.6 s →
+  45.4 s, 92.5%, all 10 lines in order. `crop_take.py` now transcribes in 30 s windows and finds the
+  same start by itself. NARRATION COMPLETE: 0-9, 10-14, 15-19, 20-29, 30-39, 40-49, 50-59, 60-69,
+  70-75 (voice/). Images complete (h01–h26). Next: assemble the landscape video.
