@@ -1,4 +1,4 @@
-# Long video #1: "Uska Aakhri Voice Note" (landscape 1920×1080, 5:43)
+# Long video #1: "Uska Aakhri Voice Note" (landscape 1920×1080, 5:57)
 
 Original story: Hira, seven days before her wedding to Ahmed, gets voice notes at 2:22 a.m. from the
 number of Mehwish, Ahmed's first fiancée who "slipped" off his family's roof a year ago. The roof, the

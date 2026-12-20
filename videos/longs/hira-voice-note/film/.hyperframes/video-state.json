@@ -1731,13 +1731,15 @@
   },
   "renders": {
     "latest": {
-      "id": "c88f3f3b-14ab-4e3f-a244-52667c62b03a",
-      "completedAt": 1797766326082,
+      "id": "acbb451d-7429-4574-b6c0-35d6958aff0e",
+      "completedAt": 1797777521433,
       "output": "/home/user/horror/videos/longs/hira-voice-note/film/render-raw.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "be3fa895-997e-4379-a871-656927c1c311"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "be3fa895-997e-4379-a871-656927c1c311"
+    ]
   },
   "pendingArtifactCleanup": []
 }
