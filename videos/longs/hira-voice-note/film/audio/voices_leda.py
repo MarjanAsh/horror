@@ -24,8 +24,8 @@ SR = 48000
 TEMPO = 1.0
 TARGET = 182.0
 PITCH = {}   # the series half-whisper take came out even (182-207 Hz)
-SHORTEN = True    # long takes have slow pauses: tighten anything over MAXGAP
-MAXGAP, KEEPGAP, XF = 0.55, 0.38, 0.02
+SHORTEN = False   # keep the take's natural pauses, as in Parts 2-5
+MAXGAP, KEEPGAP, XF = 0.36, 0.26, 0.02
 LEAD, TAIL = 0.04, 0.12
 
 def decode(path, sr=SR):
@@ -93,8 +93,8 @@ os.makedirs(os.path.join(HERE, "voice"), exist_ok=True)
 for i in range(NLINES):
     x = decode(os.path.join(SRC, f"l{i:02d}.wav"))
     if i in GHOST:                               # the call: a soft echo, nothing else
-        # Mehwish's voice note: same voice, thinner and far away with a soft echo
-        y = ff(x, "highpass=f=180,lowpass=f=6500,apad=pad_dur=0.6,aecho=0.8:0.7:70|140|260:0.32|0.2|0.1")   # far-away, airy, soft echo
+        # Mehwish's voice note: same voice with the series' soft echo (as in Parts 2-3)
+        y = ff(x, "apad=pad_dur=0.5,aecho=0.8:0.6:90|180:0.25|0.12")   # far-away, airy, soft echo
     else:
         y = shorten_pauses(x) if SHORTEN else x
         r = TARGET / PITCH[i] if i in PITCH else 1.0

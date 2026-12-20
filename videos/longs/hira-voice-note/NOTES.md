@@ -47,3 +47,13 @@ Log:
   45.4 s, 92.5%, all 10 lines in order. `crop_take.py` now transcribes in 30 s windows and finds the
   same start by itself. NARRATION COMPLETE: 0-9, 10-14, 15-19, 20-29, 30-39, 40-49, 50-59, 60-69,
   70-75 (voice/). Images complete (h01–h26). Next: assemble the landscape video.
+
+## Dec 20 (evening): voice fixed to match Parts 2–5
+User: "long video ki awaz theek kro, poorani videos mein jo chal rahi hai wohi kro".
+- Removed my extra rubberband pitch-shift of 32 lines; the voice now uses the takes as they came,
+  like the old parts.
+- `voices_leda.py` back to the Parts 2–5 settings: SHORTEN = False (natural pauses), MAXGAP 0.36,
+  and the ghost lines get the same soft echo used in Parts 2–3.
+- Re-voiced the two highest chunks (c20-29 was 223 Hz → 206 Hz; c50-59 was 224 Hz → 192 Hz) with
+  fresh takes; c60-69 (220 Hz) is kept as is (the quota ran out). Old Parts sit at 180–217 Hz, median 192.
+- New length 5:57 (voice 313.9 s).
