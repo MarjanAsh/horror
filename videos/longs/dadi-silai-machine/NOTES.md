@@ -18,3 +18,8 @@ Log:
 - Dec 20 2026: image batch S1 done and verified: s01–s07 (machine at 3:03, red frock on the pillow,
   arrival at the old house, saas's warning, store room opens, wheel turns, peeking at 3 AM) for
   lines 0–17. Next batches: frocks + pregnancy (18–35), Jannat Bua + taweez (36–52), ending (53–75).
+- Dec 21 2026: daily credit check. Gemini TTS quota was already used up (spent on re-voicing two chunks of
+  "Uska Aakhri Voice Note" the day before), so 50-59, 60-69, 70-75 are still to make. Image batch S2 done and
+  verified: s08–s16 (bulb on, frock on the pillow, saas drops the cup, frock in the chulha, second frock,
+  good news, growing frocks, night at the machine, Dadi's ghost) for lines 18–35.
+  Next batches: Jannat Bua + taweez (36–52), ending (53–75).
