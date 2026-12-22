@@ -57,3 +57,6 @@ User: "long video ki awaz theek kro, poorani videos mein jo chal rahi hai wohi k
 - Re-voiced the two highest chunks (c20-29 was 223 Hz → 206 Hz; c50-59 was 224 Hz → 192 Hz) with
   fresh takes; c60-69 (220 Hz) is kept as is (the quota ran out). Old Parts sit at 180–217 Hz, median 192.
 - New length 5:57 (voice 313.9 s).
+- Dec 22 2026: spare quota made a fresh take of chunk 60-69 at 187 Hz (92% match), saved as
+  `voice/c60-69_alt.wav`. The rendered film still uses the old 220 Hz take; to switch, split this take into
+  voice_src l60–l69, then run voices_leda, build, mix and render again.

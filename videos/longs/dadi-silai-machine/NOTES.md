@@ -23,3 +23,9 @@ Log:
   verified: s08–s16 (bulb on, frock on the pillow, saas drops the cup, frock in the chulha, second frock,
   good news, growing frocks, night at the machine, Dadi's ghost) for lines 18–35.
   Next batches: Jannat Bua + taweez (36–52), ending (53–75).
+- Dec 22 2026: NARRATION COMPLETE. Banked c50-59 (second try, cropped, 60.0 s, 89%), c60-69 (43.1 s, 92%),
+  c70-75 (26.6 s, 93%). c10-19 was replaced with a fresh take (180 Hz, 94%; the old one sat at 218 Hz,
+  too high next to the others). Chunk pitch now 178–203 Hz, like Parts 2–5.
+  Image batch S3 done and verified: s17–s25 (Jannat Bua, Dadi sewing, the first baby girl, the Baba's
+  taweez, Dadi's grief, the pillow opened, the machine wakes the house, saas in the store room, the
+  thread pulls the saas) for lines 36–52. Last batch: ending (53–75).
