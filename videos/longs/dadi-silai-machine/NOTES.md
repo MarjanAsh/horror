@@ -29,3 +29,7 @@ Log:
   Image batch S3 done and verified: s17–s25 (Jannat Bua, Dadi sewing, the first baby girl, the Baba's
   taweez, Dadi's grief, the pillow opened, the machine wakes the house, saas in the store room, the
   thread pulls the saas) for lines 36–52. Last batch: ending (53–75).
+- Dec 23 2026: IMAGES COMPLETE. Batch S4 done and verified: s26–s34 (saas confesses, taweez burns,
+  the machine falls silent, saas holds the baby, red frock in the jhoola, Dadi's farewell, five years
+  later, black thread in the machine, black frock on Amna's pillow) for lines 53–75. 34 images in all.
+  Narration + images are both banked; next step is assembling the landscape film (like hira-voice-note/film).
