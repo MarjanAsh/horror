@@ -23,5 +23,6 @@ Images: brief in `image_brief.md`.
 Log:
 - Dec 23 2026: script written. Banked c00-09 (47.0 s, 93%, 172 Hz). The TTS quota ran out after that;
   still to make: 10-19 … 100-107.
-- Image batch K1 (k01–k09, hook + arrival + odd roommate, lines 0–24) queued on codex
-  (task 4c57606e21f0bc98bde799879dd3b370); download and verify on the next run.
+- Image batch K1 done and verified: k01–k09 (two beds hook, hostel gate, warden's keys, room 13 door, the
+  window bed, Sidra smiles, studying together, empty plate in the mess, power cut) for lines 0–26.
+  Next batches: register + old fire (27–61), truth + second fire (62–84), confession + cliffhanger (85–107).
