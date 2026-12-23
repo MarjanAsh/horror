@@ -3195,5 +3195,16 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "2c8a3bf8-1c5e-4160-8446-dde4e1a154d2",
+      "completedAt": 1798033744016,
+      "output": "/home/user/horror/videos/longs/dadi-silai-machine/film/render-raw.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
 }

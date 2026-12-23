@@ -19,6 +19,6 @@ later the machine runs again, with black thread.
   burning taweez, ghost swells, heartbeats, stings, soft whooshes on cuts. Set to −15 LUFS.
 
 Run: `python3 audio/voices_leda.py && python3 build.py && python3 audio/mix.py && npx hyperframes render -o render-raw.mp4`,
-then mux (crf 21, maxrate 4M). The mp4 is gitignored (over GitHub's limit); it is sent directly.
+then mux (crf 21, maxrate 4M; audio through `alimiter=limit=0.70` so the AAC peak stays below 0 dBFS). QA: DECODE_OK, −15.3 LUFS, peak −0.5 dBFS, caption sync median 0.048 s (92% within 0.3 s). The mp4 is gitignored (over GitHub's limit); it is sent directly.
 
 YouTube copy: `../YOUTUBE.md`.
