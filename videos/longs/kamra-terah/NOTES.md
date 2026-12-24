@@ -26,3 +26,10 @@ Log:
 - Image batch K1 done and verified: k01–k09 (two beds hook, hostel gate, warden's keys, room 13 door, the
   window bed, Sidra smiles, studying together, empty plate in the mess, power cut) for lines 0–26.
   Next batches: register + old fire (27–61), truth + second fire (62–84), confession + cliffhanger (85–107).
+- Dec 24 2026: banked c10-19 (49.7 s, 95%, 171 Hz), c30-39 (45.6 s, 91%, 210 Hz), c40-49 (53.1 s, 94%, 215 Hz),
+  c50-59 (55.3 s, 91%, 183 Hz), c70-79 (41.8 s, 94%, 212 Hz), c80-89 (48.8 s, 95%, 185 Hz). c10-19 and
+  c40-49 were marked REJECT only for pace (11.1 s/100 chars, limit 11.0); both match the script, so they
+  were kept by hand. c20-29 and c60-69 went off-script (0%), so redo them; 90-99 and 100-107 are not made
+  yet. If spare quota allows, re-voice c30, c40 and c70 (210–215 Hz, at the top of the series range).
+  Image batch K2 (k10–k18) failed on codex ("model not supported with a ChatGPT account", a Codex
+  setting on the VPS); resubmit with a new key once codex works.
