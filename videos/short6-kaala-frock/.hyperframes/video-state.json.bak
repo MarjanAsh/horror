@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "historyId": "3d9a3da4-1ad1-4604-ae05-839b4578d99d",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/41/41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00"
+    },
+    "CLAUDE.md": {
+      "hash": "a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/a5/a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812"
+    },
+    "assets/fonts/poppins-600.woff2": {
+      "hash": "f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/f4/f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149"
+    },
+    "assets/fonts/poppins-800.woff2": {
+      "hash": "60bf0aba6526436f3930c58c12047687fbb6bff4dd180cce4613458ed3439ea2",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/60/60bf0aba6526436f3930c58c12047687fbb6bff4dd180cce4613458ed3439ea2"
+    },
+    "compositions/captions.html": {
+      "hash": "122bf9e24bf0b74c010659a38bd673d84add6a2b28524bc433f6af12d4d2bfad",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/12/122bf9e24bf0b74c010659a38bd673d84add6a2b28524bc433f6af12d4d2bfad"
+    },
+    "compositions/shots.html": {
+      "hash": "620f2020f8fbc587c4be341a060bc0153352aad1e4456a8efeea500d5e843c71",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/62/620f2020f8fbc587c4be341a060bc0153352aad1e4456a8efeea500d5e843c71"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "3cb6d701b2885ace45b02962ab965bf6bbfdfd4723bfdaf9c03f9adca867aade",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/3c/3cb6d701b2885ace45b02962ab965bf6bbfdfd4723bfdaf9c03f9adca867aade"
+    },
+    "meta.json": {
+      "hash": "537d11690b878c74cecfbe54019a705d21137888cd72be4babcbbd045da0cc60",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/53/537d11690b878c74cecfbe54019a705d21137888cd72be4babcbbd045da0cc60"
+    },
+    "package.json": {
+      "hash": "00a999532e6aa0b0efc812c808a64047f3740a70944bf84aa4d11098d059725b",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/00/00a999532e6aa0b0efc812c808a64047f3740a70944bf84aa4d11098d059725b"
+    },
+    "schedule.json": {
+      "hash": "e70d213c5a6e023105f6c7ebd01adcbb35cad74f58ad220ed778cc136ad54193",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/e7/e70d213c5a6e023105f6c7ebd01adcbb35cad74f58ad220ed778cc136ad54193"
+    },
+    "short.json": {
+      "hash": "a024e462d07dfe464fa39cae3698dc4ed0655d68edb79beeb657be73e30bec58",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/a0/a024e462d07dfe464fa39cae3698dc4ed0655d68edb79beeb657be73e30bec58"
+    },
+    "timing.json": {
+      "hash": "486b9cdb83188e334b69619bb0dad13243b341bcc447523147269f76f5b31719",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/48/486b9cdb83188e334b69619bb0dad13243b341bcc447523147269f76f5b31719"
+    },
+    "words.json": {
+      "hash": "1b4360fda2d05b8c28943d181ba67d7e1513951bc23b4bac7ef2f697d5d5f35c",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/1b/1b4360fda2d05b8c28943d181ba67d7e1513951bc23b4bac7ef2f697d5d5f35c"
+    },
+    "assets/audio/mix.wav": {
+      "hash": "17cb94ff1cc39ca0e226b6d907fb8067dd480e6ecf9b1a986ffccd19fe76d72a",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/17/17cb94ff1cc39ca0e226b6d907fb8067dd480e6ecf9b1a986ffccd19fe76d72a"
+    },
+    "assets/shots/s31_dadi_farewell.png": {
+      "hash": "7f93102a52c1672e81a559fea401eb61d00b67a6e381ca1e57618a529ac7c2a0",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/7f/7f93102a52c1672e81a559fea401eb61d00b67a6e381ca1e57618a529ac7c2a0"
+    },
+    "assets/shots/s32_five_years_later.png": {
+      "hash": "619394958b14017b22a14a6050a8f8be60539bb3937f0608a8551d9553635d7b",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/61/619394958b14017b22a14a6050a8f8be60539bb3937f0608a8551d9553635d7b"
+    },
+    "assets/shots/s33_black_thread.png": {
+      "hash": "8609814e18a21665f541f9ac821f586f8afd5f776b3969720e930eb57b5fcc08",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/86/8609814e18a21665f541f9ac821f586f8afd5f776b3969720e930eb57b5fcc08"
+    },
+    "assets/shots/s34_black_frock.png": {
+      "hash": "698f1b853de291c80f3ee232186d9ed805e4c3099793605a50815810e9040a67",
+      "content": "/root/.cache/hyperframes/history/3d9a3da4-1ad1-4604-ae05-839b4578d99d/blobs/69/698f1b853de291c80f3ee232186d9ed805e4c3099793605a50815810e9040a67"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "0858b50a-90d1-415d-96d0-a30d80cb46c8"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "0858b50a-90d1-415d-96d0-a30d80cb46c8",
+        "scope": "project",
+        "report": "/home/user/horror/videos/short6-kaala-frock/.hyperframes/artifacts/checks/0858b50a-90d1-415d-96d0-a30d80cb46c8.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "faces": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798199129944,
+        "contentHash": "63e621bda4134a399cc40a1925238dac01bc2d56ca4393cafbfbff264adb7458",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "87b95992-3577-413d-a06f-e445e73763cb-12"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-0",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-00-at-0.9s.png",
+        "time": 0.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157527,
+        "contentHash": "4120581c7d5798cab3dede57587e731d5a44b4bb1e978bb0ab856466deb00205",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-1",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-01-at-1.7s.png",
+        "time": 1.7,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157527,
+        "contentHash": "b4a7ea2c6967f7588df4b64ceb212ce7f630d118f365fce959387c385cd7aa4e",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-2",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-02-at-4.5s.png",
+        "time": 4.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157527,
+        "contentHash": "5dd739b040b43f5376e8b1e80ef8eb21d8eac598125d6f6f5e77e9fe19a76b73",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-3",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-03-at-6.86s.png",
+        "time": 6.86,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157527,
+        "contentHash": "aa731ac5dd8958f46bef0672ed23468177e236c0047290f51f1f186174264ed5",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-4",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-04-at-9.07s.png",
+        "time": 9.07,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157527,
+        "contentHash": "dbcaf32e678e1ecdd5bbeffe5820c7afb6f068944f59f3106b6c55df98213c8b",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-5",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-05-at-11.03s.png",
+        "time": 11.03,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157527,
+        "contentHash": "dc1c08cf54578514cbfa57d070ff2dcb9cfaece53c61875de2afd09f1a31ef83",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-6",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-06-at-13.86s.png",
+        "time": 13.86,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157527,
+        "contentHash": "a633a97260741580a1ecf4ab3b45b1bdaf1cabfde40d9adf1dec60063daf1a6c",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-7",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-07-at-16.97s.png",
+        "time": 16.97,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157527,
+        "contentHash": "08d8fd7cabf055d3193430269a6e9f32d15e2dd273d1ecc325531355822697cd",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-8",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-08-at-19.57s.png",
+        "time": 19.57,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157527,
+        "contentHash": "35bdb08e3b4a38756dac340cc1026610ab806b9ca929cc58071959be0dd79a19",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-9",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-09-at-22.53s.png",
+        "time": 22.53,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157527,
+        "contentHash": "a484a8988823592e7a46cf18489396554fd5f9daf403cb920965043927f0c100",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-10",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-10-at-25.38s.png",
+        "time": 25.38,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157528,
+        "contentHash": "0a8cb3ecb920987ec3cdaaf646873c45f7168e7ccf0ffe9a2d0917f66dc3da11",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-11",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-11-at-27.9s.png",
+        "time": 27.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157528,
+        "contentHash": "f6981a3d9ea7a8963e8e400b636f2db616f3fe48c4cc23c6b96dc6e358248ff1",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "87b95992-3577-413d-a06f-e445e73763cb-12",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short6-kaala-frock/frame-12-at-31.82s.png",
+        "time": 31.82,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199157528,
+        "contentHash": "dd2fa299dfffa41a406e5267bf5594034a095c786d4f8eec87d306c758a78aeb",
+        "revision": null,
+        "inputFingerprint": "68b4b762d09ad6488da912665c5a266b4864c3ad58da961caa665ff863b84c06",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "058ee211-8951-4785-9962-a96a62094497",
+      "completedAt": 1798199561631,
+      "output": "/home/user/horror/videos/short6-kaala-frock/render-raw.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  }
+}

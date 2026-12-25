@@ -38,3 +38,4 @@ Log:
   Pitch check: c60-69 (218 Hz) is a little above the series range (180–217 Hz). Re-voice it and c30/c40/c70
   (210–215 Hz) if spare quota allows; the film is otherwise buildable once c100-107 is in.
   Codex images: K2 retried, failed again with the same model error; still blocked.
+- Dec 25 2026 (later): c100-107 banked (32.5 s, 90%). NARRATION COMPLETE (all 11 chunks).

@@ -1,7 +1,7 @@
 import sys, re, subprocess, numpy as np
 from faster_whisper import WhisperModel
 vid, cap = sys.argv[1], sys.argv[2]
-shows = sorted(float(x) for x in re.findall(r'tl\.fromTo\("#cap\d+",\{opacity:0[^)]*\},([0-9.]+)\)', open(cap).read()))
+shows = sorted(float(x) for x in re.findall(r'tl\.fromTo\("#cap\d+",\{opacity:0[^}]*\},\{[^}]*\},([0-9.]+)\)', open(cap).read()))
 raw = subprocess.run(["ffmpeg","-v","error","-i",vid,"-ac","1","-ar","16000","-f","s16le","-"],capture_output=True).stdout
 a = np.frombuffer(raw, np.int16).astype(np.float32)/32768
 m = WhisperModel("small", device="cpu", compute_type="int8")

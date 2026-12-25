@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "historyId": "ef2951d5-e095-4852-889b-a7c9bd646bd3",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/41/41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00"
+    },
+    "CLAUDE.md": {
+      "hash": "a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/a5/a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812"
+    },
+    "assets/fonts/poppins-600.woff2": {
+      "hash": "f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/f4/f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149"
+    },
+    "assets/fonts/poppins-800.woff2": {
+      "hash": "60bf0aba6526436f3930c58c12047687fbb6bff4dd180cce4613458ed3439ea2",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/60/60bf0aba6526436f3930c58c12047687fbb6bff4dd180cce4613458ed3439ea2"
+    },
+    "compositions/captions.html": {
+      "hash": "48544c05071d4ba3fa84f5699439aeb6ac5c6205d9cc709ae196f081b209481b",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/48/48544c05071d4ba3fa84f5699439aeb6ac5c6205d9cc709ae196f081b209481b"
+    },
+    "compositions/shots.html": {
+      "hash": "65ace5b16daf986e7cd6ba115f6213be18bdff6a170f5e00e99123281ff0bb58",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/65/65ace5b16daf986e7cd6ba115f6213be18bdff6a170f5e00e99123281ff0bb58"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "988a1eea21fb4979770ec96d849c2c84f0c16e0cd087b967a963c47761c7c6d0",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/98/988a1eea21fb4979770ec96d849c2c84f0c16e0cd087b967a963c47761c7c6d0"
+    },
+    "meta.json": {
+      "hash": "ecc1eae5102c1895bdcc9e36b1a5530f34444f23208aa0039594503b6a6914eb",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/ec/ecc1eae5102c1895bdcc9e36b1a5530f34444f23208aa0039594503b6a6914eb"
+    },
+    "package.json": {
+      "hash": "1ed3bbec74b106f85b478dc83937f74b6e8fd6292fd9fecc50958bea3c55ae04",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/1e/1ed3bbec74b106f85b478dc83937f74b6e8fd6292fd9fecc50958bea3c55ae04"
+    },
+    "schedule.json": {
+      "hash": "f6e93d7eabd75c3e5e92f7978b3c308637981f41bcd90a0661f912efbeae8222",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/f6/f6e93d7eabd75c3e5e92f7978b3c308637981f41bcd90a0661f912efbeae8222"
+    },
+    "short.json": {
+      "hash": "c4a4ae4554f997d431fa661f76b55c2b0f3ee4cf0bff0428adb35299953c20a3",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/c4/c4a4ae4554f997d431fa661f76b55c2b0f3ee4cf0bff0428adb35299953c20a3"
+    },
+    "timing.json": {
+      "hash": "e4f13ed34616603d0bee1de3499082afdd55a8dbcc6afc6401301fa7fa13806c",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/e4/e4f13ed34616603d0bee1de3499082afdd55a8dbcc6afc6401301fa7fa13806c"
+    },
+    "words.json": {
+      "hash": "874e1a7f7a495d45bc00196261ae614a76dcc79f77afcdfff347536bd6a0bf28",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/87/874e1a7f7a495d45bc00196261ae614a76dcc79f77afcdfff347536bd6a0bf28"
+    },
+    "assets/audio/mix.wav": {
+      "hash": "7355af439abeded0b2b217120d1642fddd94e5e91bf1badf1e2975d08778f7f1",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/73/7355af439abeded0b2b217120d1642fddd94e5e91bf1badf1e2975d08778f7f1"
+    },
+    "assets/shots/s01_machine_303.png": {
+      "hash": "64d39086f8f2231e4a6a3fca788022726c646e2656b96f79e686fd3bcec4144a",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/64/64d39086f8f2231e4a6a3fca788022726c646e2656b96f79e686fd3bcec4144a"
+    },
+    "assets/shots/s02_red_frock_pillow.png": {
+      "hash": "6dae87a5e0b470f7f28d68c9b1f13c59657dbfbeb484db3b8faa2cf63106345b",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/6d/6dae87a5e0b470f7f28d68c9b1f13c59657dbfbeb484db3b8faa2cf63106345b"
+    },
+    "assets/shots/s06_wheel_turns.png": {
+      "hash": "88e846009aceb05226aa0159103a956eb07a26fa6d53f1110a09d1ae679307cb",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/88/88e846009aceb05226aa0159103a956eb07a26fa6d53f1110a09d1ae679307cb"
+    },
+    "assets/shots/s09_frock_pillow_morning.png": {
+      "hash": "5c15a615483ceda03a9039b830a9835d48c9fb427c564423913eedca0ed39120",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/5c/5c15a615483ceda03a9039b830a9835d48c9fb427c564423913eedca0ed39120"
+    },
+    "assets/shots/s14_growing_frocks.png": {
+      "hash": "3c01e4a39fd5ea2d710f64a134792e387b7b58964011129bf6d67c32d80ff153",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/3c/3c01e4a39fd5ea2d710f64a134792e387b7b58964011129bf6d67c32d80ff153"
+    },
+    "assets/shots/s15_night_at_machine.png": {
+      "hash": "56d2751867e3644fb598da1b699e69f2c3dc0ff90ba36536258d8480fbefcafe",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/56/56d2751867e3644fb598da1b699e69f2c3dc0ff90ba36536258d8480fbefcafe"
+    },
+    "assets/shots/s16_dadi_ghost.png": {
+      "hash": "cd489bca09ac98806e795f0412a9b3e2c31d9782e2fba8e6c4356b52c157ef9e",
+      "content": "/root/.cache/hyperframes/history/ef2951d5-e095-4852-889b-a7c9bd646bd3/blobs/cd/cd489bca09ac98806e795f0412a9b3e2c31d9782e2fba8e6c4356b52c157ef9e"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "2c20317c-8aed-4f9f-ab3f-ceade36a44c0"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "2c20317c-8aed-4f9f-ab3f-ceade36a44c0",
+        "scope": "project",
+        "report": "/home/user/horror/videos/short5-laal-frock/.hyperframes/artifacts/checks/2c20317c-8aed-4f9f-ab3f-ceade36a44c0.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "faces": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798199121882,
+        "contentHash": "6194c8c5bae6c6b1570d48d1b32cf90381c545effdb9d82d8556785e768f44fb",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-15"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-0",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-00-at-0.9s.png",
+        "time": 0.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "aef28832d4275db2dfbdb31fab463567361b01c75a9e9db63ef2f6b19e90bfea",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-1",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-01-at-1.51s.png",
+        "time": 1.51,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "eb90d5d07fa2c66018cea103b9bc4218de0a949730349d76f6d9c0f77597cb7f",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-2",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-02-at-3.9s.png",
+        "time": 3.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "ab0e3c303a8b9264e5eb15624e9df6360fbf874bd43f9a6a7954d1ba34b24710",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-3",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-03-at-5.83s.png",
+        "time": 5.83,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "d1357f84c1fbcd810ca7d629850537566346b05f27953e9295c86c003cd8d39b",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-4",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-04-at-7.48s.png",
+        "time": 7.48,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "ec60098c6b51ee42dbe1537f893bf7026e1821ca4764f6d7474de3eb1ccdf2b4",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-5",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-05-at-8.75s.png",
+        "time": 8.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "b3ec04e6cbcf151088b4cd3a8549a7d1cb8addfed914b634b01cc2b6846409c7",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-6",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-06-at-10.88s.png",
+        "time": 10.88,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "871e91f650deadc6634bcd9ad5378cef1da4ae19845ab706b6c9c554e30489a0",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-7",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-07-at-13.85s.png",
+        "time": 13.85,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "7e39458da003c4489c499280f56ae83eb2ac4c5b5dd4ee0ad34094064e21cc99",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-8",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-08-at-17.33s.png",
+        "time": 17.33,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "ad68d61e02aea5152fb3759d747519733357d9eb06224ea20e0fefd9d61410b0",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-9",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-09-at-20.94s.png",
+        "time": 20.94,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "91a2c40cdaeac178e08335201eee26b8f9c7482e4c564fd86978c13e33f60dcf",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-10",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-10-at-24.24s.png",
+        "time": 24.24,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "b075078cfceda75113aa806938cf043360f4c531ce9a1e0a1de8f5fc783afab6",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-11",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-11-at-27.66s.png",
+        "time": 27.66,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "6de7aa8ec4ec4d2cce94cc5b6ffd344dee4c7ec551b301d07e79e37bb37ad492",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-12",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-12-at-30.9s.png",
+        "time": 30.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "22207056888a31e34049a3466e10496bffaa68bc6535e6160adf928f8be87a5e",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-13",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-13-at-34.05s.png",
+        "time": 34.05,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "111b345a7951d3d6f30317182e62a8838ca1ce07ad002e9212605098b524e2ba",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-14",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-14-at-37.76s.png",
+        "time": 37.76,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "ba32f29c0dea5b6f07e0ab1f53e16ec09a02a462f4d8282c4f0fb8eb0fa34e73",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "618d699d-7dd9-4e83-a7de-476fc5f3e83e-15",
+        "image": "/tmp/claude-0/s/507081822697/scratchpad/sn_short5-laal-frock/frame-15-at-42.4s.png",
+        "time": 42.4,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798199148405,
+        "contentHash": "e15c1fcbd5283cfb2e7cbe6176894b88614dd68024fb7dcb32990f80111664e6",
+        "revision": null,
+        "inputFingerprint": "47293ffbcd27124c6fddf57aa7555ea105ff267adf60ee0d57e2878049b4fa3c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "2a5b56cf-303c-4cf4-a1d8-0c317e6962a3",
+      "completedAt": 1798199333599,
+      "output": "/home/user/horror/videos/short5-laal-frock/render-raw.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
