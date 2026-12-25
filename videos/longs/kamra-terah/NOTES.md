@@ -33,3 +33,8 @@ Log:
   yet. If spare quota allows, re-voice c30, c40 and c70 (210–215 Hz, at the top of the series range).
   Image batch K2 (k10–k18) failed on codex ("model not supported with a ChatGPT account", a Codex
   setting on the VPS); resubmit with a new key once codex works.
+- Dec 25 2026: banked c20-29 (47.3 s, 89%, 204 Hz), c60-69 (40.5 s, 96%, 218 Hz), c90-99 (42.4 s, 92%, 210 Hz).
+  c100-107 failed twice (68%, then 0%) before the quota ran out: it is the ONLY chunk still missing.
+  Pitch check: c60-69 (218 Hz) is a little above the series range (180–217 Hz). Re-voice it and c30/c40/c70
+  (210–215 Hz) if spare quota allows; the film is otherwise buildable once c100-107 is in.
+  Codex images: K2 retried, failed again with the same model error; still blocked.
