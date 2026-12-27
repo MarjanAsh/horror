@@ -21,3 +21,4 @@ Images: brief in `image_brief.md`.
 
 Log:
 - Dec 26 2026: script written (narration starts on the next daily run; today's quota was already used).
+- Dec 27 2026: ALL 10 chunks banked (90-97% match; pitch 181-207 Hz, within the series range). NARRATION COMPLETE. 50-59 needed one retry (first take 0%). Images still blocked: codex create mode fails with the model error.
