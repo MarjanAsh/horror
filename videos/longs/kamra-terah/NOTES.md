@@ -39,3 +39,4 @@ Log:
   (210–215 Hz) if spare quota allows; the film is otherwise buildable once c100-107 is in.
   Codex images: K2 retried, failed again with the same model error; still blocked.
 - Dec 25 2026 (later): c100-107 banked (32.5 s, 90%). NARRATION COMPLETE (all 11 chunks).
+- Dec 28 2026: re-voiced high chunks, kept only the lower takes: c60-69 218->200 Hz, c40-49 215->204, c70-79 212->189. c100-107 (215), c30-39 (210) and c90-99 (210) keep their old takes (new takes rejected); the old high takes are backed up in voice_hi/. Codex create mode is still failing (model error).
