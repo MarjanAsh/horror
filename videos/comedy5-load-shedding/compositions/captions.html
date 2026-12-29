@@ -1,0 +1,57 @@
+<template>
+<style>
+@font-face{font-family:'Poppins';font-weight:800;src:url('assets/fonts/poppins-800.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('assets/fonts/poppins-600.woff2') format('woff2')}
+
+#root{position:absolute;inset:0;pointer-events:none}
+.cap{position:absolute;left:0;right:0;top:1160px;text-align:center;font:800 60px/1.15 Poppins;color:#fff;padding:0 140px;
+ -webkit-text-stroke:2px #000;paint-order:stroke fill;text-shadow:0 3px 12px rgba(0,0,0,.95)}
+.cap .hl{color:#ff2e3f;-webkit-text-stroke:7px #000;text-shadow:0 0 14px #000,0 3px 12px #000}
+</style>
+<div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+<div id="caps" class="clip" data-start="0" data-duration="21.08" style="position:absolute;inset:0">
+<div id="cap0" class="cap" style="opacity:0">Raat ke teen</div><div id="cap1" class="cap" style="opacity:0">baje...</div><div id="cap2" class="cap" style="opacity:0">achanak saari <span class="hl">battiyan</span></div><div id="cap3" class="cap" style="opacity:0">bujh gayin.</div><div id="cap4" class="cap" style="opacity:0">Andhere mein...</div><div id="cap5" class="cap" style="opacity:0">ek <span class="hl">safed saaya</span>...</div><div id="cap6" class="cap" style="opacity:0">meri taraf aaya.</div><div id="cap7" class="cap" style="opacity:0">Maine aankhein band</div><div id="cap8" class="cap" style="opacity:0">kar lin...</div><div id="cap9" class="cap" style="opacity:0">aur woh <span class="hl">bola</span>...</div><div id="cap10" class="cap" style="opacity:0">Bhai...</div><div id="cap11" class="cap" style="opacity:0"><span class="hl">UPS</span> kidhar hai?</div><div id="cap12" class="cap" style="opacity:0">Mera phone do</div><div id="cap13" class="cap" style="opacity:0">percent par hai.</div><div id="cap14" class="cap" style="opacity:0">Pakistan mein...</div><div id="cap15" class="cap" style="opacity:0">bhoot bhi load</div><div id="cap16" class="cap" style="opacity:0">shedding se darte</div><div id="cap17" class="cap" style="opacity:0">hain.</div>
+</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#cap0",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},0.3);
+tl.set("#cap0",{opacity:0},1.050);
+tl.fromTo("#cap1",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},1.06);
+tl.set("#cap1",{opacity:0},1.450);
+tl.fromTo("#cap2",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},1.46);
+tl.set("#cap2",{opacity:0},3.370);
+tl.fromTo("#cap3",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},3.38);
+tl.set("#cap3",{opacity:0},4.075);
+tl.fromTo("#cap4",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},4.145);
+tl.set("#cap4",{opacity:0},4.815);
+tl.fromTo("#cap5",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},4.825);
+tl.set("#cap5",{opacity:0},6.295);
+tl.fromTo("#cap6",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},6.305);
+tl.set("#cap6",{opacity:0},7.471);
+tl.fromTo("#cap7",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},7.541);
+tl.set("#cap7",{opacity:0},8.271);
+tl.fromTo("#cap8",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},8.281);
+tl.set("#cap8",{opacity:0},8.971);
+tl.fromTo("#cap9",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},8.981);
+tl.set("#cap9",{opacity:0},10.397);
+tl.fromTo("#cap10",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},11.327);
+tl.set("#cap10",{opacity:0},11.817);
+tl.fromTo("#cap11",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},11.827);
+tl.set("#cap11",{opacity:0},13.037);
+tl.fromTo("#cap12",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},13.047);
+tl.set("#cap12",{opacity:0},13.757);
+tl.fromTo("#cap13",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},13.767);
+tl.set("#cap13",{opacity:0},14.982);
+tl.fromTo("#cap14",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},16.232);
+tl.set("#cap14",{opacity:0},16.902);
+tl.fromTo("#cap15",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},16.912);
+tl.set("#cap15",{opacity:0},17.742);
+tl.fromTo("#cap16",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},17.752);
+tl.set("#cap16",{opacity:0},18.542);
+tl.fromTo("#cap17",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},18.552);
+tl.set("#cap17",{opacity:0},18.976);
+
+window.__timelines["captions"] = tl;
+</script>
+</template>
