@@ -24,8 +24,8 @@ SR = 48000
 TEMPO = 1.0
 TARGET = 182.0
 PITCH = {}   # the series half-whisper take came out even (182-207 Hz)
-SHORTEN = False   # the whisper take is already at a natural pace; keep its pauses
-MAXGAP, KEEPGAP, XF = 0.36, 0.26, 0.02
+SHORTEN = True    # this take paused long inside lines; trim only the long pauses (no speed or pitch change)
+MAXGAP, KEEPGAP, XF = 0.6, 0.4, 0.02
 LEAD, TAIL = 0.04, 0.12
 
 def decode(path, sr=SR):
