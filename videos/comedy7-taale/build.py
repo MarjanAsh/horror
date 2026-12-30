@@ -41,21 +41,21 @@ FONTFACE = """
 # ---- shot list -----------------------------------------------------------------
 # (time, image, scale, focus_x, focus_y) - focus in the image's own pixels (1024x1536).
 # The focus point is framed at the centre-ish of the screen; scale 1 = whole picture.
-SHOTS = [   # focus points get set from the images once they arrive
-    (0,               "j01_five_locks",       1.0,  512, 768),
-    (WT(0, 7),        "j01_five_locks",       1.45, 512, 700),
+SHOTS = [
+    (0,               "j01_five_locks",       1.0,  512, 700),
+    (WT(0, 7),        "j01_five_locks",       1.45, 600, 640),
     (T(1, 0),         "j02_window_grill",     1.0,  512, 768),
-    (WT(1, 4),        "j02_window_grill",     1.45, 512, 700),
+    (WT(1, 4),        "j02_window_grill",     1.5,  520, 680),
     (T(2, 0),         "j03_cctv",             1.0,  512, 768),
-    (WT(2, 3),        "j03_cctv",             1.5,  512, 768),
+    (WT(2, 3),        "j03_cctv",             1.5,  500, 760),
     (T(3, 0),         "j04_key_pillow",       1.0,  512, 768),
-    (WT(3, 2),        "j04_key_pillow",       1.45, 512, 768),
-    (T(4, 0),         "j05_safe_sleep",       1.0,  512, 768),
-    (T(5, 0),         "j05_safe_sleep",       1.5,  512, 768),
+    (WT(3, 2),        "j04_key_pillow",       1.45, 400, 820),
+    (T(4, 0),         "j05_safe_sleep",       1.15, 420, 1000),
+    (T(5, 0),         "j05_safe_sleep",       1.55, 360, 960),
     (T(6, 0),         "j06_ghost_wall",       1.0,  512, 768),
-    (WT(6, 4),        "j06_ghost_wall",       1.45, 512, 768),
-    (T(6, 1.0, .05),  "j07_ghost_bed",        1.1,  512, 768),
-    (T(6, 1.0, .7),   "j07_ghost_bed",        1.5,  512, 768),
+    (WT(6, 4),        "j06_ghost_wall",       1.6,  620, 700),
+    (T(6, 1.0, .05),  "j07_ghost_bed",        1.15, 500, 950),
+    (T(6, 1.0, .7),   "j07_ghost_bed",        1.55, 500, 940),
 ]
 ENDCARD = T(6, 1.0, 1.3)       # end card: so who is in the quilt?
 
