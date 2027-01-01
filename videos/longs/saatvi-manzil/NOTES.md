@@ -1,0 +1,28 @@
+# Long video #5: "Saatvi Manzil" (original story, about 7–8 min of narration)
+
+Status: script done (`lines.json`, 95 lines). Original story for YouTube (no "real story" claim).
+Themes match the channel: a child ghost, a buried truth, a poor woman's courage, justice, a cliffhanger.
+
+Story: Nargis, a widow with two children, takes a night cleaning job at "Noor Heights", a new six-floor
+plaza in Gulberg. The old watchman Raheem Baba warns her never to take the lift alone, and a woman in an old
+chaadar waits at the gate every night. At 3 AM the lift goes up on its own to a floor "7" that has no button,
+and comes back with a child's muddy footprints and a small blue plastic chappal. The woman at the gate,
+Zubaida, knows the chappal: it belongs to her son Basheer (12), a labourer on the building who vanished three
+years ago ("bhaag gaya hoga"). Nargis rides the lift to the 7th floor: a half-built, demolished storey of bare
+rebar and wind. Basheer tells her he fell from there; Seth sahab saw it, tore down the illegal 7th floor so the
+plan would pass, and buried him under the basement floor. Raheem Baba admits what he saw that night (no
+ambulance, only the Seth's car and a cement mixer all night). Nargis finds the newer patch of floor and
+"Basheer" scratched on the basement wall; a reporter finds old plans and photos with seven floors. The police
+dig up the floor and the second blue chappal. The Seth is jailed, Basheer is buried in his village, and
+Zubaida no longer has to stand at the gate. Cliffhanger: a year later the plaza reopens under a new name and
+Raheem Baba calls: the lift went up on its own again, to 8, and the new plan has only seven floors.
+
+Sections: hook (0-2), the job and the warning (3-14), the lift and the chappal (15-30), Zubaida (31-42),
+the seventh floor (43-60), the proof (61-75), justice and peace (76-85), cliffhanger (86-94).
+
+Voice: same as every video (Leda, default `tools/style4.py` STYLE), banked with `tools/bank_long.py`
+in about 10-line chunks; process like Parts 2–5. Ghost lines (Basheer, soft echo): 51, 54, 55, 56, 57, 58, 83.
+Images: brief in `image_brief.md`.
+
+Log:
+- Jan 1 2027: script written (95 lines, 4,791 Urdu characters). Narration could not start: the TTS quota was already used up (HTTP 429 on the first chunk); it resets at 08:00 UTC. Images: codex create still blocked (not retried today).
