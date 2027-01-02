@@ -1,0 +1,53 @@
+<template>
+<style>
+@font-face{font-family:'Poppins';font-weight:800;src:url('assets/fonts/poppins-800.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('assets/fonts/poppins-600.woff2') format('woff2')}
+
+#root{position:absolute;inset:0;overflow:hidden;background:#050304}
+</style>
+<div id="root" data-composition-id="shots" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div id="shots-wrap" style="position:absolute;inset:0"><div id="sh0" class="clip" data-start="0" data-duration="2.277" style="position:absolute;inset:0;overflow:hidden"><div id="sh0-cam" style="position:absolute;left:0;top:0;width:1080px;height:1920px"><img src="assets/shots/w01_red_glow.png" alt="" style="position:absolute;left:-100px;top:0;width:1280px;height:1920px"></div></div>
+<div id="sh1" class="clip" data-start="2.277" data-duration="2.377" style="position:absolute;inset:0;overflow:hidden"><div id="sh1-cam" style="position:absolute;left:0;top:0;width:1080px;height:1920px"><img src="assets/shots/w01_red_glow.png" alt="" style="position:absolute;left:-100px;top:0;width:1280px;height:1920px"></div></div>
+<div id="sh2" class="clip" data-start="4.654" data-duration="1.62" style="position:absolute;inset:0;overflow:hidden"><div id="sh2-cam" style="position:absolute;left:0;top:0;width:1080px;height:1920px"><img src="assets/shots/w02_corner.png" alt="" style="position:absolute;left:-100px;top:0;width:1280px;height:1920px"></div></div>
+<div id="sh3" class="clip" data-start="6.274" data-duration="2.73" style="position:absolute;inset:0;overflow:hidden"><div id="sh3-cam" style="position:absolute;left:0;top:0;width:1080px;height:1920px"><img src="assets/shots/w02_corner.png" alt="" style="position:absolute;left:-100px;top:0;width:1280px;height:1920px"></div></div>
+<div id="sh4" class="clip" data-start="9.004" data-duration="2.2" style="position:absolute;inset:0;overflow:hidden"><div id="sh4-cam" style="position:absolute;left:0;top:0;width:1080px;height:1920px"><img src="assets/shots/w03_heater_reveal.png" alt="" style="position:absolute;left:-100px;top:0;width:1280px;height:1920px"></div></div>
+<div id="sh5" class="clip" data-start="11.204" data-duration="1.053" style="position:absolute;inset:0;overflow:hidden"><div id="sh5-cam" style="position:absolute;left:0;top:0;width:1080px;height:1920px"><img src="assets/shots/w03_heater_reveal.png" alt="" style="position:absolute;left:-100px;top:0;width:1280px;height:1920px"></div></div>
+<div id="sh6" class="clip" data-start="12.257" data-duration="0.6" style="position:absolute;inset:0;overflow:hidden"><div id="sh6-cam" style="position:absolute;left:0;top:0;width:1080px;height:1920px"><img src="assets/shots/w04_share_heater.png" alt="" style="position:absolute;left:-100px;top:0;width:1280px;height:1920px"></div></div>
+<div id="sh7" class="clip" data-start="12.857" data-duration="0.753" style="position:absolute;inset:0;overflow:hidden"><div id="sh7-cam" style="position:absolute;left:0;top:0;width:1080px;height:1920px"><img src="assets/shots/w04_share_heater.png" alt="" style="position:absolute;left:-100px;top:0;width:1280px;height:1920px"></div></div>
+</div><div id="over" class="clip" data-start="0" data-duration="13.61" data-layout-ignore style="position:absolute;inset:0;pointer-events:none"><div id="st0" style="position:absolute;left:110px;top:300px;font:600 30px Poppins;letter-spacing:.06em;color:#fff;opacity:0;text-shadow:0 2px 8px rgba(0,0,0,.9)">RAAT 3:00 AM</div><div id="pop0" style="position:absolute;left:0;right:0;top:560px;text-align:center;font:800 140px/1 Poppins;color:#ff2e3f;-webkit-text-stroke:5px #1a0306;paint-order:stroke fill;text-shadow:0 8px 30px rgba(0,0,0,.7);opacity:0">MOONGPHALI!</div><div id="fx" style="position:absolute;inset:0;background:#fff;opacity:0"></div><div id="wm" style="position:absolute;right:140px;top:1600px;font:600 26px Poppins;color:#fff;opacity:.6;text-shadow:0 2px 6px #000">@ishqkataweez</div></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.set("#sh0-cam",{transformOrigin:"0 0",scale:1.0,x:0,y:0},0);
+tl.to("#sh0-cam",{scale:1.07,x:-37.8,y:-134.4,duration:2.257,ease:"none"},0);
+tl.set("#sh1-cam",{transformOrigin:"0 0",scale:1.35,x:-378.0,y:-570.4},2.277);
+tl.to("#sh1-cam",{scale:1.445,x:-480.6,y:-671.3,duration:2.357,ease:"none"},2.277);
+tl.set("#sh2-cam",{transformOrigin:"0 0",scale:1.0,x:0,y:0},4.654);
+tl.to("#sh2-cam",{scale:1.07,x:-37.8,y:-134.4,duration:1.600,ease:"none"},4.654);
+tl.set("#sh3-cam",{transformOrigin:"0 0",scale:1.45,x:-330.0,y:-586.0},6.274);
+tl.to("#sh3-cam",{scale:1.552,x:-391.2,y:-688.0,duration:2.710,ease:"none"},6.274);
+tl.set("#sh4-cam",{transformOrigin:"0 0",scale:1.0,x:0,y:0},9.004);
+tl.to("#sh4-cam",{scale:1.07,x:-37.8,y:-134.4,duration:2.180,ease:"none"},9.004);
+tl.set("#sh5-cam",{transformOrigin:"0 0",scale:1.35,x:-84.4,y:-570.4},11.204);
+tl.to("#sh5-cam",{scale:1.445,x:-128.3,y:-671.3,duration:1.033,ease:"none"},11.204);
+tl.set("#sh6-cam",{transformOrigin:"0 0",scale:1.0,x:0,y:0},12.257);
+tl.to("#sh6-cam",{scale:1.07,x:-37.8,y:-134.4,duration:0.580,ease:"none"},12.257);
+tl.set("#sh7-cam",{transformOrigin:"0 0",scale:1.2,x:-15.0,y:-384.0},12.857);
+tl.to("#sh7-cam",{scale:1.284,x:-53.9,y:-500.2,duration:0.733,ease:"none"},12.857);
+tl.to("#shots-wrap",{x:-26,y:14,duration:.04,ease:"none"},9.004);
+tl.to("#shots-wrap",{x:22,y:-18,duration:.04,ease:"none"},9.044);
+tl.to("#shots-wrap",{x:-16,y:10,duration:.04,ease:"none"},9.084);
+tl.to("#shots-wrap",{x:12,y:-8,duration:.04,ease:"none"},9.124);
+tl.to("#shots-wrap",{x:-6,y:4,duration:.04,ease:"none"},9.164);
+tl.to("#shots-wrap",{x:0,y:0,duration:.04,ease:"none"},9.204);
+tl.set("#st0",{opacity:.9},0.0);
+tl.set("#st0",{opacity:0},13.61);
+tl.fromTo("#pop0",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.12,ease:"expo.out"},11.204);
+tl.to("#pop0",{opacity:0,duration:.1},11.954);
+tl.set("#fx",{background:"#fff",opacity:0.6},9.004);
+tl.to("#fx",{opacity:0,duration:.25,ease:"power2.out"},9.074);
+tl.set("#wm",{opacity:0},13.61);
+
+window.__timelines["shots"] = tl;
+</script>
+</template>

@@ -1,0 +1,37 @@
+<template>
+<style>
+@font-face{font-family:'Poppins';font-weight:800;src:url('assets/fonts/poppins-800.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('assets/fonts/poppins-600.woff2') format('woff2')}
+
+#root{position:absolute;inset:0;pointer-events:none}
+.cap{position:absolute;left:0;right:0;top:1160px;text-align:center;font:800 60px/1.15 Poppins;color:#fff;padding:0 140px;
+ -webkit-text-stroke:2px #000;paint-order:stroke fill;text-shadow:0 3px 12px rgba(0,0,0,.95)}
+.cap .hl{color:#ff2e3f;-webkit-text-stroke:7px #000;text-shadow:0 0 14px #000,0 3px 12px #000}
+</style>
+<div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+<div id="caps" class="clip" data-start="0" data-duration="9.44" style="position:absolute;inset:0">
+<div id="cap0" class="cap" style="opacity:0">Raat ke teen</div><div id="cap1" class="cap" style="opacity:0">baje...</div><div id="cap2" class="cap" style="opacity:0"><span class="hl">fridge</span> se awaaz</div><div id="cap3" class="cap" style="opacity:0">aayi.</div><div id="cap4" class="cap" style="opacity:0">Andar <span class="hl">koi</span> tha...</div><div id="cap5" class="cap" style="opacity:0">Bhoot ko bhi...</div><div id="cap6" class="cap" style="opacity:0">Ammi ki <span class="hl">biryani</span></div><div id="cap7" class="cap" style="opacity:0">pasand hai.</div>
+</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#cap0",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},0.25);
+tl.set("#cap0",{opacity:0},1.100);
+tl.fromTo("#cap1",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},1.11);
+tl.set("#cap1",{opacity:0},1.700);
+tl.fromTo("#cap2",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},1.71);
+tl.set("#cap2",{opacity:0},3.080);
+tl.fromTo("#cap3",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},3.09);
+tl.set("#cap3",{opacity:0},3.859);
+tl.fromTo("#cap4",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},3.929);
+tl.set("#cap4",{opacity:0},5.383);
+tl.fromTo("#cap5",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},5.453);
+tl.set("#cap5",{opacity:0},6.163);
+tl.fromTo("#cap6",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},6.173);
+tl.set("#cap6",{opacity:0},7.163);
+tl.fromTo("#cap7",{opacity:0,y:10},{opacity:1,y:0,duration:.08,ease:"power2.out"},7.173);
+tl.set("#cap7",{opacity:0},8.193);
+
+window.__timelines["captions"] = tl;
+</script>
+</template>

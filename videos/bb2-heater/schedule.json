@@ -1,0 +1,43 @@
+{
+ "start": [
+  0.25,
+  4.654,
+  9.004
+ ],
+ "dur": [
+  4.054,
+  3.9,
+  3.103
+ ],
+ "end": 13.61,
+ "cuts": [
+  0,
+  2.277,
+  4.654,
+  6.274,
+  9.004,
+  11.204,
+  12.257,
+  12.857,
+  13.61
+ ],
+ "reveal": null,
+ "thunder": null,
+ "powerdown": null,
+ "boing": null,
+ "ding": 11.204,
+ "sting": 4.654,
+ "buzz": null,
+ "fireworks": null,
+ "creak": null,
+ "rumble": 0.05,
+ "throw": null,
+ "smack": null,
+ "flee": null,
+ "ticks": [
+  6.274,
+  7.194
+ ],
+ "tboing": 12.307,
+ "click": null
+}
